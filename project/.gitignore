@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Production build & Capacitor synced build artifacts
+dist/
+android/app/src/main/assets/public/
+
+# Environment variables (keep .env.example tracked)
+.env
+.env.local
+
+# Android / Gradle build outputs
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/captures/
+*.iml
+
+# Python virtualenvs & cache
+backend-python/__pycache__/
+backend-python/.venv/
+backend-python/venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
