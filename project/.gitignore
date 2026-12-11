@@ -4,6 +4,7 @@ node_modules/
 # Production build & Capacitor synced build artifacts
 dist/
 .vite/
+*.tsbuildinfo
 android/app/src/main/assets/public/
 
 # Environment variables (keep .env.example tracked)
