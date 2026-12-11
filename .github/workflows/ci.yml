@@ -1,0 +1,86 @@
+name: RetinaOCT U-Net CI (Web, Tests & Android)
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  web-and-tests:
+    name: Typecheck, Vitest Unit Tests & Web Build
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: project
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: project/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run Vitest unit tests
+        run: npm test -- --reporter=verbose
+
+      - name: TypeScript check & Vite production build
+        run: npm run build
+
+      - name: Upload Web dist artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: retinaoct-web-dist
+          path: project/dist
+
+  android-build:
+    name: Capacitor Android Unit Tests & Debug APK
+    needs: web-and-tests
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: project/package-lock.json
+
+      - name: Setup Java 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Install dependencies & sync Capacitor Android
+        working-directory: project
+        run: |
+          npm ci
+          npm run build
+          npx cap sync android
+
+      - name: Run Android Gradle tests & build Debug APK
+        working-directory: project/android
+        run: |
+          chmod +x gradlew
+          ./gradlew testDebugUnitTest assembleDebug --no-daemon
+
+      - name: Upload Android Debug APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: retinaoct-android-debug-apk
+          path: project/android/app/build/outputs/apk/debug/app-debug.apk

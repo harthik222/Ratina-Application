@@ -55,16 +55,34 @@ export function loadCloudConfig(): CloudDbConfig {
     if (!raw) return DEFAULT_CONFIG;
     const parsed = JSON.parse(raw) as Partial<CloudDbConfig>;
     return {
-      firebaseApiKey: parsed.firebaseApiKey?.trim() || DEFAULT_CONFIG.firebaseApiKey,
-      firebaseAuthDomain: parsed.firebaseAuthDomain?.trim() || DEFAULT_CONFIG.firebaseAuthDomain,
-      firebaseProjectId: parsed.firebaseProjectId?.trim() || DEFAULT_CONFIG.firebaseProjectId,
+      firebaseApiKey:
+        parsed.firebaseApiKey !== undefined
+          ? parsed.firebaseApiKey.trim()
+          : DEFAULT_CONFIG.firebaseApiKey,
+      firebaseAuthDomain:
+        parsed.firebaseAuthDomain !== undefined
+          ? parsed.firebaseAuthDomain.trim()
+          : DEFAULT_CONFIG.firebaseAuthDomain,
+      firebaseProjectId:
+        parsed.firebaseProjectId !== undefined
+          ? parsed.firebaseProjectId.trim()
+          : DEFAULT_CONFIG.firebaseProjectId,
       firebaseStorageBucket:
-        parsed.firebaseStorageBucket?.trim() || DEFAULT_CONFIG.firebaseStorageBucket,
+        parsed.firebaseStorageBucket !== undefined
+          ? parsed.firebaseStorageBucket.trim()
+          : DEFAULT_CONFIG.firebaseStorageBucket,
       firebaseMessagingSenderId:
-        parsed.firebaseMessagingSenderId?.trim() || DEFAULT_CONFIG.firebaseMessagingSenderId,
-      firebaseAppId: parsed.firebaseAppId?.trim() || DEFAULT_CONFIG.firebaseAppId,
+        parsed.firebaseMessagingSenderId !== undefined
+          ? parsed.firebaseMessagingSenderId.trim()
+          : DEFAULT_CONFIG.firebaseMessagingSenderId,
+      firebaseAppId:
+        parsed.firebaseAppId !== undefined
+          ? parsed.firebaseAppId.trim()
+          : DEFAULT_CONFIG.firebaseAppId,
       firebaseMeasurementId:
-        parsed.firebaseMeasurementId?.trim() || DEFAULT_CONFIG.firebaseMeasurementId,
+        parsed.firebaseMeasurementId !== undefined
+          ? parsed.firebaseMeasurementId.trim()
+          : DEFAULT_CONFIG.firebaseMeasurementId,
       pythonUnetUrl: parsed.pythonUnetUrl?.trim() || DEFAULT_CONFIG.pythonUnetUrl,
       engineMode: parsed.engineMode ?? DEFAULT_CONFIG.engineMode,
     };
