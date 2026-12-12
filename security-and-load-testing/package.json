@@ -1,0 +1,13 @@
+{
+  "name": "retinaoct-security-and-load-testing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Defensive SAST/DAST Audit, API Inventory, Baseline/Load Testing & Excel Reporter for RetinaOCT U-Net",
+  "scripts": {
+    "audit": "node scripts/runAudit.mjs",
+    "load:baseline": "node scripts/runBaselineLoad.mjs"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0"
+  }
+}

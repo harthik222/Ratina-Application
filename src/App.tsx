@@ -7,6 +7,7 @@ import {
   Eye,
   FileText,
   History,
+  LayoutDashboard,
   LogOut,
   Monitor,
   Moon,
@@ -19,6 +20,7 @@ import {
 } from 'lucide-react';
 import { AuthPages } from './components/AuthPages';
 import { BenchmarksView } from './components/BenchmarksView';
+import { DashboardView } from './components/DashboardView';
 import { HistoryView } from './components/HistoryView';
 import { LandingPage } from './components/LandingPage';
 import { PatientsView } from './components/PatientsView';
@@ -44,7 +46,14 @@ import {
 import { getCurrentPlatform } from './services/platform';
 import type { DbStatus, OctScanRecord, PatientRecord, UserProfile } from './types/oct';
 
-type NavTab = 'studio' | 'reports' | 'patients' | 'history' | 'benchmarks' | 'settings';
+type NavTab =
+  | 'dashboard'
+  | 'studio'
+  | 'reports'
+  | 'patients'
+  | 'history'
+  | 'benchmarks'
+  | 'settings';
 type AppScreen = 'landing' | 'login' | 'register' | 'workspace';
 
 export default function App() {
@@ -57,7 +66,7 @@ export default function App() {
   );
   const [authNotice, setAuthNotice] = useState<string | null>(null);
 
-  const [activeTab, setActiveTab] = useState<NavTab>('studio');
+  const [activeTab, setActiveTab] = useState<NavTab>('dashboard');
   const [patients, setPatients] = useState<PatientRecord[]>([]);
   const [scans, setScans] = useState<OctScanRecord[]>([]);
   const [dbStatus, setDbStatus] = useState<DbStatus>({
@@ -149,7 +158,7 @@ export default function App() {
     setUser(profile);
     setAuthNotice(warning ?? null);
     setScreen('workspace');
-    setActiveTab('studio');
+    setActiveTab('dashboard');
   };
 
   const handleEnterDemo = () => {
@@ -157,7 +166,7 @@ export default function App() {
     setUser(demo);
     setAuthNotice(null);
     setScreen('workspace');
-    setActiveTab('studio');
+    setActiveTab('dashboard');
   };
 
   const handleSignOut = async () => {
@@ -202,6 +211,7 @@ export default function App() {
     shortLabel: string;
     icon: typeof ScanEye;
   }[] = [
+    { id: 'dashboard', label: t.navDashboard, shortLabel: t.navDashboardShort, icon: LayoutDashboard },
     { id: 'studio', label: t.navStudio, shortLabel: t.navStudioShort, icon: ScanEye },
     { id: 'reports', label: t.navReports, shortLabel: t.navReportsShort, icon: FileText },
     { id: 'patients', label: t.navPatients, shortLabel: t.navPatientsShort, icon: Users },
@@ -382,6 +392,17 @@ export default function App() {
 
         {/* Active View */}
         <main className="mx-auto w-full max-w-7xl flex-1 p-4 lg:p-6">
+          {activeTab === 'dashboard' && (
+            <DashboardView
+              platform={platform}
+              user={user}
+              dbStatus={dbStatus}
+              patients={patients}
+              scans={scans}
+              onNavigate={(tab) => setActiveTab(tab)}
+              onOpenReport={handleOpenReport}
+            />
+          )}
           {activeTab === 'studio' && (
             <SegmentationStudio
               platform={platform}
@@ -430,7 +451,7 @@ export default function App() {
       </div>
 
       {/* Bottom Mobile / Android Tab Bar */}
-      <nav className="safe-bottom no-print theme-bottom-nav fixed inset-x-0 bottom-0 z-40 grid grid-cols-6 border-t border-slate-800 bg-[#090f1d]/95 backdrop-blur-md lg:hidden">
+      <nav className="safe-bottom no-print theme-bottom-nav fixed inset-x-0 bottom-0 z-40 flex overflow-x-auto border-t border-slate-800 bg-[#090f1d]/95 backdrop-blur-md lg:hidden">
         {navItems.map((item) => {
           const Icon = item.icon;
           const active = activeTab === item.id;
@@ -439,7 +460,7 @@ export default function App() {
               key={item.id}
               type="button"
               onClick={() => setActiveTab(item.id)}
-              className={`flex flex-col items-center justify-center gap-1 py-2.5 text-[10px] font-medium transition ${
+              className={`flex min-w-[58px] flex-1 flex-col items-center justify-center gap-1 py-2.5 text-[10px] font-medium transition ${
                 active ? 'text-cyan-400' : 'text-slate-400'
               }`}
             >

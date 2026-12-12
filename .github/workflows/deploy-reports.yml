@@ -1,0 +1,59 @@
+name: Deploy Reports to GitHub Pages
+
+on:
+  workflow_call:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy-reports:
+    name: Publish Web + Latest & Historical Test Reports to GitHub Pages
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: package-lock.json
+
+      - name: Build Web App & Merge Archived Reports
+        run: |
+          npm ci
+          npx vite build --base="/${{ github.event.repository.name }}/"
+          mkdir -p _site
+          cp -r dist/* _site/
+          git fetch origin reports-archive:refs/remotes/origin/reports-archive 2>/dev/null || true
+          if git rev-parse --verify origin/reports-archive >/dev/null 2>&1; then
+            git archive origin/reports-archive | tar -x -C _site || true
+          fi
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: Upload Pages Artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy Reports & Site to GitHub Pages
+        id: deploy
+        uses: actions/deploy-pages@v4
+
+      - name: Print Live Report URL
+        run: |
+          echo "Live Report URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/reports/latest/execution-report.html" >> $GITHUB_STEP_SUMMARY

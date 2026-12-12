@@ -1,0 +1,142 @@
+name: Android Appium E2E & Pages Reporting
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: '0 2 * * *'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  android-appium-e2e:
+    name: Build APK, Start Emulator & Run 510 Appium Tests
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Stage 1 - Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Stage 2 - Setup Java 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: package-lock.json
+
+      - name: Stage 3 - Setup Android SDK 35 & Build Tools
+        run: |
+          SDK_ROOT="${ANDROID_HOME:-/usr/local/lib/android/sdk}"
+          echo "ANDROID_HOME=$SDK_ROOT" >> $GITHUB_ENV
+          echo "ANDROID_SDK_ROOT=$SDK_ROOT" >> $GITHUB_ENV
+          SDKMANAGER=$(find "$SDK_ROOT/cmdline-tools" -name sdkmanager -type f 2>/dev/null | head -n 1)
+          yes | "$SDKMANAGER" --sdk_root="$SDK_ROOT" --licenses >/dev/null || true
+          "$SDKMANAGER" --sdk_root="$SDK_ROOT" "platforms;android-35" "build-tools;35.0.0" "build-tools;34.0.0"
+
+      - name: Stage 4 & 5 - Install Dependencies, Sync Capacitor & Build Debug APK
+        run: |
+          npm ci
+          npm run build
+          npx cap sync android
+          cd android
+          chmod +x gradlew
+          ./gradlew assembleDebug --no-daemon
+
+      - name: Install Appium Automation & Global Appium Server
+        working-directory: appium-automation
+        run: |
+          npm install
+          npm install -g appium@2
+          appium driver install uiautomator2
+
+      - name: Stage 6 to 17 - Boot Android Emulator, Start Appium & Execute 510 Tests
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          emulator-options: -no-snapshot-save -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim
+          disable-animations: true
+          script: |
+            echo "Stage 7 - Verifying Emulator Readiness"
+            adb devices -l
+            echo "Stage 8 - Installing APK"
+            adb install -r android/app/build/outputs/apk/debug/app-debug.apk
+            echo "Stage 9 - Starting Appium Server"
+            mkdir -p "appium-automation/Test Results/Logs"
+            appium --allow-insecure chromedriver_autodownload > "appium-automation/Test Results/Logs/appium-server.log" 2>&1 &
+            APPIUM_PID=$!
+            for i in $(seq 1 20); do
+              if curl -sf http://127.0.0.1:4723/status >/dev/null; then
+                echo "Stage 10 - Appium Server Healthy"
+                break
+              fi
+              sleep 2
+            done
+            curl -sf http://127.0.0.1:4723/status
+            cd appium-automation
+            ANDROID_DEVICE_NAME="Pixel 6 Emulator" ANDROID_PLATFORM_VERSION="14" npm run test:appium
+            kill $APPIUM_PID 2>/dev/null || true
+
+      - name: Stage 18 - Upload Appium Test Artifacts (30 Days)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: android-appium-test-results
+          path: appium-automation/Test Results/
+          retention-days: 30
+
+      - name: Stage 20 - Archive Historical Appium Reports
+        if: always() && github.event_name != 'pull_request'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          WORK=$(mktemp -d)
+          git fetch origin reports-archive:refs/remotes/origin/reports-archive 2>/dev/null || true
+          if git rev-parse --verify origin/reports-archive >/dev/null 2>&1; then
+            git worktree add "$WORK" origin/reports-archive
+          else
+            git worktree add --orphan -b reports-archive "$WORK"
+          fi
+          mkdir -p "$WORK/reports/latest" "$WORK/reports/history/build-${{ github.run_number }}"
+          cp -r "appium-automation/Test Results/HTML/." "$WORK/reports/latest/" 2>/dev/null || true
+          cp -r "appium-automation/Test Results/Summary/." "$WORK/reports/latest/" 2>/dev/null || true
+          cp -r "appium-automation/Test Results/Screenshots" "$WORK/reports/latest/" 2>/dev/null || true
+          cp -r "appium-automation/Test Results/Logs" "$WORK/reports/latest/" 2>/dev/null || true
+          cp -r "$WORK/reports/latest/." "$WORK/reports/history/build-${{ github.run_number }}/" 2>/dev/null || true
+          cd "$WORK"
+          git add -A
+          git commit -m "Archive Appium reports build-${{ github.run_number }}" || true
+          git push origin HEAD:reports-archive || true
+
+      - name: Stage 21 - Publish GitHub Actions Summary
+        if: always()
+        run: |
+          if [ -f "appium-automation/Test Results/Summary/summary.md" ]; then
+            cat "appium-automation/Test Results/Summary/summary.md" >> $GITHUB_STEP_SUMMARY
+          fi
+          echo "" >> $GITHUB_STEP_SUMMARY
+          echo "**Live Report URL:** https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/reports/latest/execution-report.html" >> $GITHUB_STEP_SUMMARY
+
+  publish-pages-reports:
+    name: Stage 19 - Publish Reports to GitHub Pages
+    needs: android-appium-e2e
+    if: always() && github.event_name != 'pull_request'
+    uses: ./.github/workflows/deploy-reports.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

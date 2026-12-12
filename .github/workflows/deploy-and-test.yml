@@ -1,0 +1,168 @@
+name: Live GitHub Pages Deploy + Selenium E2E
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-deploy
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    name: Build, Static Check & Deploy to GitHub Pages
+    runs-on: ubuntu-latest
+    outputs:
+      page_url: ${{ steps.deployment.outputs.page_url }}
+      build_status: ${{ steps.build.outcome }}
+      deploy_status: ${{ steps.deployment.outcome }}
+
+    steps:
+      - name: Stage 1 - Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: package-lock.json
+
+      - name: Stage 2 - Install Dependencies
+        run: npm ci
+
+      - name: Stage 4 - Static Analysis & Unit Tests
+        run: |
+          npx tsc -b --noEmit
+          npm test
+
+      - name: Stage 3 - Build Application for GitHub Pages
+        id: build
+        run: |
+          npx vite build --base="/${{ github.event.repository.name }}/"
+          mkdir -p _site
+          cp -r dist/* _site/
+          git fetch origin reports-archive:refs/remotes/origin/reports-archive 2>/dev/null || true
+          if git rev-parse --verify origin/reports-archive >/dev/null 2>&1; then
+            git archive origin/reports-archive | tar -x -C _site || true
+          fi
+
+      - name: Stage 5 - Configure GitHub Pages
+        if: github.event_name != 'pull_request'
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: Upload Pages Artifact
+        if: github.event_name != 'pull_request'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        if: github.event_name != 'pull_request'
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+  selenium-live-e2e:
+    name: Verify Live Deployment & Run 470 Selenium E2E Tests
+    needs: build-and-deploy
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: selenium-automation/package.json
+
+      - name: Setup Chrome for Headless Selenium
+        uses: browser-actions/setup-chrome@v1
+
+      - name: Stage 6 & 7 - Wait & Validate Live Deployment (HTTP 200, CSS & JS)
+        env:
+          BASE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+        run: |
+          echo "BASE_URL=$BASE_URL" >> $GITHUB_ENV
+          for i in $(seq 1 12); do
+            CODE=$(curl -s -o index_check.html -w "%{http_code}" "$BASE_URL" || true)
+            if [ "$CODE" = "200" ] && grep -q 'id="root"' index_check.html; then
+              echo "Live deployment returned HTTP 200 and rendered root container."
+              break
+            fi
+            echo "Attempt $i: HTTP $CODE, waiting 5s..."
+            sleep 5
+          done
+          test "$CODE" = "200"
+          CSS_PATH=$(grep -oE 'assets/[^"]+\.css' index_check.html | head -n 1)
+          JS_PATH=$(grep -oE 'assets/[^"]+\.js' index_check.html | head -n 1)
+          test -n "$CSS_PATH" && test -n "$JS_PATH"
+          CSS_CODE=$(curl -s -o /dev/null -w "%{http_code}" "${BASE_URL}${CSS_PATH}")
+          JS_CODE=$(curl -s -o /dev/null -w "%{http_code}" "${BASE_URL}${JS_PATH}")
+          echo "CSS=$CSS_CODE JS=$JS_CODE"
+          test "$CSS_CODE" = "200" && test "$JS_CODE" = "200"
+
+      - name: Install Selenium Automation Dependencies
+        working-directory: selenium-automation
+        run: npm install
+
+      - name: Stage 8, 9 & 10 - Run Selenium E2E Suite & Generate Excel/HTML Reports
+        working-directory: selenium-automation
+        env:
+          BASE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+          BUILD_STATUS: PASS
+          DEPLOYMENT_STATUS: PASS
+        run: npm run test:e2e
+
+      - name: Stage 11 - Upload All Selenium Artifacts (30 Days)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: selenium-e2e-test-results
+          path: selenium-automation/Test Results/
+          retention-days: 30
+
+      - name: Stage 12 - Publish GitHub Actions Summary
+        if: always()
+        run: |
+          if [ -f "selenium-automation/Test Results/Summary/summary.md" ]; then
+            cat "selenium-automation/Test Results/Summary/summary.md" >> $GITHUB_STEP_SUMMARY
+          else
+            echo "Selenium summary not generated." >> $GITHUB_STEP_SUMMARY
+          fi
+
+      - name: Stage 13 - Archive Historical Selenium Results
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          WORK=$(mktemp -d)
+          git fetch origin reports-archive:refs/remotes/origin/reports-archive 2>/dev/null || true
+          if git rev-parse --verify origin/reports-archive >/dev/null 2>&1; then
+            git worktree add "$WORK" origin/reports-archive
+          else
+            git worktree add --orphan -b reports-archive "$WORK"
+          fi
+          mkdir -p "$WORK/reports/selenium/latest" "$WORK/reports/selenium/history/build-${{ github.run_number }}"
+          cp -r "selenium-automation/Test Results/HTML/." "$WORK/reports/selenium/latest/" 2>/dev/null || true
+          cp -r "selenium-automation/Test Results/Summary/." "$WORK/reports/selenium/latest/" 2>/dev/null || true
+          cp -r "selenium-automation/Test Results/Screenshots" "$WORK/reports/selenium/latest/" 2>/dev/null || true
+          cp -r "selenium-automation/Test Results/Logs" "$WORK/reports/selenium/latest/" 2>/dev/null || true
+          cp -r "$WORK/reports/selenium/latest/." "$WORK/reports/selenium/history/build-${{ github.run_number }}/" 2>/dev/null || true
+          cd "$WORK"
+          git add -A
+          git commit -m "Archive Selenium reports build-${{ github.run_number }}" || true
+          git push origin HEAD:reports-archive || true

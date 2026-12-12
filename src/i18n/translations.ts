@@ -18,12 +18,14 @@ export interface TranslationStrings {
   appTitle: string;
   appSubtitle: string;
   unifiedBadge: string;
+  navDashboard: string;
   navStudio: string;
   navPatients: string;
   navHistory: string;
   navReports: string;
   navBenchmarks: string;
   navSettings: string;
+  navDashboardShort: string;
   navStudioShort: string;
   navPatientsShort: string;
   navHistoryShort: string;
@@ -85,12 +87,14 @@ const EN: TranslationStrings = {
   appTitle: 'RetinaOCT U-Net',
   appSubtitle: 'Enhanced Preprocessing + U-Net Architecture · Shared Cross-Platform Database',
   unifiedBadge: 'Unified Web & Android',
+  navDashboard: 'Dashboard',
   navStudio: 'OCT Studio',
   navPatients: 'Patients',
   navHistory: 'Scan Archive',
   navReports: 'Reports',
   navBenchmarks: 'Benchmarks',
   navSettings: 'Settings & Cloud',
+  navDashboardShort: 'Home',
   navStudioShort: 'Studio',
   navPatientsShort: 'Patients',
   navHistoryShort: 'Archive',
@@ -155,12 +159,14 @@ const TA: TranslationStrings = {
   appTitle: 'RetinaOCT U-Net',
   appSubtitle: 'மேம்பட்ட முன்செயலாக்கம் + U-Net கட்டமைப்பு · பகிரப்பட்ட தரவுத்தளம்',
   unifiedBadge: 'இணையம் & ஆண்ட்ராய்டு',
+  navDashboard: 'டாஷ்போர்டு',
   navStudio: 'OCT ஆய்வுக்கூடம்',
   navPatients: 'நோயாளிகள்',
   navHistory: 'ஸ்கேன் பதிவுகள்',
   navReports: 'அறிக்கைகள்',
   navBenchmarks: 'செயல்திறன்',
   navSettings: 'அமைப்புகள் & கிளவுட்',
+  navDashboardShort: 'முகப்பு',
   navStudioShort: 'ஆய்வு',
   navPatientsShort: 'நோயாளி',
   navHistoryShort: 'பதிவு',
@@ -213,12 +219,14 @@ const HI: TranslationStrings = {
   ...EN,
   appSubtitle: 'उन्नत प्रीप्रोसेसिंग + U-Net आर्किटेक्चर · साझा क्रॉस-प्लेटफ़ॉर्म डेटाबेस',
   unifiedBadge: 'वेब और एंड्रॉइड एकीकृत',
+  navDashboard: 'डैशबोर्ड',
   navStudio: 'OCT स्टूडियो',
   navPatients: 'मरीज़',
   navHistory: 'स्कैन संग्रह',
   navReports: 'रिपोर्ट्स',
   navBenchmarks: 'बेंचमार्क',
   navSettings: 'सेटिंग्स और क्लाउड',
+  navDashboardShort: 'होम',
   navStudioShort: 'स्टूडियो',
   navPatientsShort: 'मरीज़',
   navHistoryShort: 'संग्रह',
@@ -262,12 +270,14 @@ const HI: TranslationStrings = {
 const TE: TranslationStrings = {
   ...EN,
   unifiedBadge: 'వెబ్ & ఆండ్రాయిడ్',
+  navDashboard: 'డ్యాష్‌బోర్డ్',
   navStudio: 'OCT స్టూడియో',
   navPatients: 'రోగులు',
   navHistory: 'స్కాన్ ఆర్కైవ్',
   navReports: 'నివేదికలు',
   navBenchmarks: 'బెంచ్‌మార్క్‌లు',
   navSettings: 'సెట్టింగ్‌లు & క్లౌడ్',
+  navDashboardShort: 'హోమ్',
   navStudioShort: 'స్టూడియో',
   navPatientsShort: 'రోగులు',
   navHistoryShort: 'ఆర్కైవ్',
@@ -304,12 +314,14 @@ const ES: TranslationStrings = {
   ...EN,
   appSubtitle: 'Preprocesamiento Avanzado + Arquitectura U-Net · Base de Datos Compartida',
   unifiedBadge: 'Web y Android Unificados',
+  navDashboard: 'Panel',
   navStudio: 'Estudio OCT',
   navPatients: 'Pacientes',
   navHistory: 'Archivo de Escaneos',
   navReports: 'Informes',
   navBenchmarks: 'Métricas',
   navSettings: 'Ajustes y Nube',
+  navDashboardShort: 'Inicio',
   navStudioShort: 'Estudio',
   navPatientsShort: 'Pacientes',
   navHistoryShort: 'Archivo',

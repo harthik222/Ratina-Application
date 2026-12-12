@@ -1,0 +1,111 @@
+name: Security Review, SAST, Dependency Scan & Baseline Load CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pull-requests: read
+  security-events: write
+
+jobs:
+  security-and-load-review:
+    name: SAST, Secret Scan, Dependency Audit & Baseline Load Test
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Auto-Detect Technology Stack
+        run: |
+          echo "Detected Frontend/Runtime: package.json (React/Vite/TypeScript + Capacitor)"
+          test -f backend-python/unet_server.py && echo "Detected Optional Backend: FastAPI (Python)"
+          test -f firestore.rules && echo "Detected Cloud DB Rules: Firebase Cloud Firestore"
+
+      - name: Dependency Review (Pull Requests)
+        if: github.event_name == 'pull_request'
+        uses: actions/dependency-review-action@v4
+        continue-on-error: true
+
+      - name: Run Gitleaks Secret Scan
+        uses: gitleaks/gitleaks-action@v2
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Run Trivy Filesystem Vulnerability Scan
+        uses: aquasecurity/trivy-action@master
+        continue-on-error: true
+        with:
+          scan-type: fs
+          scan-ref: .
+          format: table
+          severity: CRITICAL,HIGH,MEDIUM
+
+      - name: Run Semgrep Static Analysis
+        uses: returntocorp/semgrep-action@v1
+        continue-on-error: true
+        with:
+          config: auto
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: package-lock.json
+
+      - name: Install Dependencies & Run Unit Tests
+        run: |
+          npm ci
+          npm test
+          npm run build
+
+      - name: Install Security & Load Audit Dependencies
+        working-directory: security-and-load-testing
+        run: npm install
+
+      - name: Run Baseline Load Test (100 Virtual Users against Local Preview)
+        run: |
+          npx vite preview --host 127.0.0.1 --port 4173 &
+          PREVIEW_PID=$!
+          sleep 3
+          TARGET_URL="http://127.0.0.1:4173/" VUS=100 DURATION_SEC=15 node security-and-load-testing/scripts/runBaselineLoad.mjs
+          kill $PREVIEW_PID 2>/dev/null || true
+
+      - name: Generate Security Audit, Endpoint Inventory & Excel Reports
+        working-directory: security-and-load-testing
+        run: npm run audit
+
+      - name: Enforce Critical Vulnerability Gate
+        run: |
+          node -e "
+            const fs = require('fs');
+            const summary = fs.readFileSync('Vulnerability Test Results/executive-summary.md', 'utf8');
+            const m = summary.match(/\*\*Critical:\*\*\s*(\d+)/);
+            const critical = m ? Number(m[1]) : 0;
+            console.log('Critical vulnerabilities found:', critical);
+            if (critical > 0) process.exit(1);
+          "
+
+      - name: Upload Vulnerability Test Results Artifacts (30 Days)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: vulnerability-and-load-test-results
+          path: Vulnerability Test Results/
+          retention-days: 30
+
+      - name: Publish Security & Load Summary
+        if: always()
+        run: |
+          cat "Vulnerability Test Results/executive-summary.md" >> $GITHUB_STEP_SUMMARY
+          echo "" >> $GITHUB_STEP_SUMMARY
+          cat "Vulnerability Test Results/performance-report.md" >> $GITHUB_STEP_SUMMARY
