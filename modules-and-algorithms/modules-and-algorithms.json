@@ -1,0 +1,93 @@
+{
+  "project": "RetinaOCT U-Net (Web & Android)",
+  "modules": {
+    "frontendCore": [
+      { "name": "react", "version": "^19.1.1", "purpose": "Declarative UI across Web and Android WebView" },
+      { "name": "react-dom", "version": "^19.1.1", "purpose": "DOM renderer" },
+      { "name": "typescript", "version": "^5.8.3", "purpose": "Static type safety" },
+      { "name": "vite", "version": "^7.1.5", "purpose": "Bundler and dev server" },
+      { "name": "tailwindcss", "version": "^4.1.13", "purpose": "Responsive utility CSS and dark/light theme" },
+      { "name": "lucide-react", "version": "^0.544.0", "purpose": "Vector UI icons" }
+    ],
+    "cloudAndDatabase": [
+      { "name": "firebase", "version": "^13.5.0", "purpose": "Firebase Auth, Cloud Firestore real-time DB & Analytics" }
+    ],
+    "androidMobile": [
+      { "name": "@capacitor/core", "version": "^7.4.3", "purpose": "Web/Android runtime bridge" },
+      { "name": "@capacitor/android", "version": "^7.4.3", "purpose": "Android Gradle native container" },
+      { "name": "@capacitor/camera", "version": "^7.0.2", "purpose": "Camera & Gallery OCT scan capture" },
+      { "name": "@capacitor/status-bar", "version": "^7.0.2", "purpose": "Theme-synced Android status bar" },
+      { "name": "@capacitor/app", "version": "^7.0.2", "purpose": "Android app lifecycle events" }
+    ],
+    "pythonDeepLearningHook": [
+      { "name": "fastapi", "version": ">=0.115.0", "purpose": "Inference API server" },
+      { "name": "tensorflow", "version": ">=2.16.0", "purpose": "Keras U-Net .h5 model execution" },
+      { "name": "opencv-python-headless", "version": ">=4.10.0", "purpose": "Bilateral filter, CLAHE, Sobel-Y" },
+      { "name": "numpy", "version": ">=1.26.0", "purpose": "Array image processing" }
+    ],
+    "testingSecurityAndDevOps": [
+      { "name": "vitest", "version": "^3.2.4", "purpose": "Unit tests" },
+      { "name": "selenium-webdriver", "version": "^4.30.0", "purpose": "470 Live Web E2E tests" },
+      { "name": "webdriverio", "version": "^9.12.0", "purpose": "510 Appium Android E2E tests" },
+      { "name": "exceljs", "version": "^4.4.0", "purpose": "Excel report generation (.xlsx)" }
+    ]
+  },
+  "algorithms": [
+    {
+      "id": "ALG-01",
+      "name": "Luminance Grayscale Conversion",
+      "stage": "Input Normalization",
+      "sourceFile": "src/engine/octPipeline.ts",
+      "details": "0.299*R + 0.587*G + 0.114*B at 384x224"
+    },
+    {
+      "id": "ALG-02",
+      "name": "Edge-Preserving Bilateral Speckle Denoising",
+      "stage": "Preprocessing",
+      "sourceFile": "src/engine/octPipeline.ts",
+      "details": "3x3 neighborhood, rangeSigma = 24 + strength*32, Gaussian intensity kernel"
+    },
+    {
+      "id": "ALG-03",
+      "name": "Percentile Min-Max Intensity Normalization",
+      "stage": "Preprocessing",
+      "sourceFile": "src/engine/octPipeline.ts",
+      "details": "256-bin histogram 1.5%-99.0% stretch to [0, 255]"
+    },
+    {
+      "id": "ALG-04",
+      "name": "Tile-Based CLAHE Contrast Enhancement",
+      "stage": "Preprocessing",
+      "sourceFile": "src/engine/octPipeline.ts",
+      "details": "6x4 tile grid, clipLimit = (count/256)*2.6, 0.42/0.58 blend"
+    },
+    {
+      "id": "ALG-05",
+      "name": "Vertical Sobel-Y Boundary Enhancement",
+      "stage": "Preprocessing",
+      "sourceFile": "src/engine/octPipeline.ts",
+      "details": "I + 0.35 * |I[y+1,x] - I[y-1,x]|"
+    },
+    {
+      "id": "ALG-06",
+      "name": "Multi-Scale U-Net-Inspired 6-Layer Retinal Segmentation",
+      "stage": "Segmentation",
+      "sourceFile": "src/engine/octPipeline.ts",
+      "details": "ILM/RPE anchor scoring, moving-average smoothing (r=7, r=5), anatomical fraction refinement, 3.15 um/px thickness"
+    },
+    {
+      "id": "ALG-07",
+      "name": "TensorFlow/Keras U-Net Encoder-Decoder",
+      "stage": "Optional Python Inference",
+      "sourceFile": "backend-python/unet_server.py",
+      "details": "4-level encoder-decoder with skip connections (64..1024..64) + OpenCV preprocessing"
+    },
+    {
+      "id": "ALG-08",
+      "name": "Pathology Classification & Dice/IoU Evaluation",
+      "stage": "Diagnostics & Metrics",
+      "sourceFile": "src/engine/octPipeline.ts",
+      "details": "RNFL thinning (Glaucoma), INL/ONL thickening (DR Edema), RPE slope > 0.34 (AMD), Dice/IoU/Accuracy/Precision/Recall/F1"
+    }
+  ]
+}
