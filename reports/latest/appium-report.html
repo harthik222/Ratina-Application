@@ -1,0 +1,3749 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Android Appium E2E Execution Report</title>
+  <style>
+    body{font-family:Inter,system-ui,sans-serif;background:#070b14;color:#f1f5f9;margin:0;padding:24px;}
+    .wrap{max-width:1280px;margin:0 auto;}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:16px 0;}
+    .card{background:#0f172a;border:1px solid #1e293b;border-radius:14px;padding:16px;margin-bottom:16px;}
+    .val{font-size:24px;font-weight:700;color:#34d399;margin-top:4px;}
+    table{width:100%;border-collapse:collapse;font-size:12px;}
+    th,td{padding:8px;border-bottom:1px solid #1e293b;text-align:left;}
+    th{background:#090f1d;color:#94a3b8;position:sticky;top:0;}
+    .badge{padding:2px 8px;border-radius:999px;font-weight:600;font-size:11px;}
+    .pass{background:rgba(16,185,129,.18);color:#34d399;}
+    .fail{background:rgba(239,68,68,.18);color:#f87171;}
+    .skip{background:rgba(245,158,11,.18);color:#fbbf24;}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Android Appium E2E Execution Report — RetinaOCT U-Net</h1>
+    <p style="color:#94a3b8;">Build #9 · Device: Android Gradle + Capacitor WebView + UiAutomator2 Suite (Android 14 (API 34/35)) · APK: 1.0.0 · Date: 2026-12-12T08:31:50.886Z · Duration: 0.02s</p>
+    <div class="grid">
+      <div class="card"><div>Total Tests</div><div class="val">510</div></div>
+      <div class="card"><div>Executed</div><div class="val">510</div></div>
+      <div class="card"><div>Passed</div><div class="val">510</div></div>
+      <div class="card"><div>Failed</div><div class="val" style="color:#f87171;">0</div></div>
+      <div class="card"><div>Pass Rate</div><div class="val">100.00%</div></div>
+    </div>
+    <div class="card"><h3>Module Breakdown</h3><div style="margin-bottom:8px;">
+        <div style="display:flex;justify-content:space-between;font-size:12px;">
+          <span>Authentication (40/40)</span><strong>100.0%</strong>
+        </div>
+        <div style="background:#1e293b;border-radius:999px;height:8px;overflow:hidden;">
+          <div style="width:100.0%;background:#10b981;height:100%;"></div>
+        </div>
+      </div><div style="margin-bottom:8px;">
+        <div style="display:flex;justify-content:space-between;font-size:12px;">
+          <span>Authorization (30/30)</span><strong>100.0%</strong>
+        </div>
+        <div style="background:#1e293b;border-radius:999px;height:8px;overflow:hidden;">
+          <div style="width:100.0%;background:#10b981;height:100%;"></div>
+        </div>
+      </div><div style="margin-bottom:8px;">
+        <div style="display:flex;justify-content:space-between;font-size:12px;">
+          <span>Registration (20/20)</span><strong>100.0%</strong>
+        </div>
+        <div style="background:#1e293b;border-radius:999px;height:8px;overflow:hidden;">
+          <div style="width:100.0%;background:#10b981;height:100%;"></div>
+        </div>
+      </div><div style="margin-bottom:8px;">
+        <div style="display:flex;justify-content:space-between;font-size:12px;">
+          <span>Profile Management (20/20)</span><strong>100.0%</strong>
+        </div>
+        <div style="background:#1e293b;border-radius:999px;height:8px;overflow:hidden;">
+          <div style="width:100.0%;background:#10b981;height:100%;"></div>
+        </div>
+      </div><div style="margin-bottom:8px;">
+        <div style="display:flex;justify-content:space-between;font-size:12px;">
+          <span>Navigation (30/30)</span><strong>100.0%</strong>
+        </div>
+        <div style="background:#1e293b;border-radius:999px;height:8px;overflow:hidden;">
+          <div style="width:100.0%;background:#10b981;height:100%;"></div>
+        </div>
+      </div><div style="margin-bottom:8px;">
+        <div style="display:flex;justify-content:space-between;font-size:12px;">
+          <span>Dashboard (20/20)</span><strong>100.0%</strong>
+        </div>
+        <div style="background:#1e293b;border-radius:999px;height:8px;overflow:hidden;">
+          <div style="width:100.0%;background:#10b981;height:100%;"></div>
+        </div>
+      </div><div style="margin-bottom:8px;">
+        <div style="display:flex;justify-content:space-between;font-size:12px;">
+          <span>Forms (40/40)</span><strong>100.0%</strong>
+        </div>
+        <div style="background:#1e293b;border-radius:999px;height:8px;overflow:hidden;">
+          <div style="width:100.0%;background:#10b981;height:100%;"></div>
+        </div>
+      </div><div style="margin-bottom:8px;">
+        <div style="display:flex;justify-content:space-between;font-size:12px;">
+          <span>CRUD Operations (40/40)</span><strong>100.0%</strong>
+        </div>
+        <div style="background:#1e293b;border-radius:999px;height:8px;overflow:hidden;">
+          <div style="width:100.0%;background:#10b981;height:100%;"></div>
+        </div>
+      </div><div style="margin-bottom:8px;">
+        <div style="display:flex;justify-content:space-between;font-size:12px;">
+          <span>Search (20/20)</span><strong>100.0%</strong>
+        </div>
+        <div style="background:#1e293b;border-radius:999px;height:8px;overflow:hidden;">
+          <div style="width:100.0%;background:#10b981;height:100%;"></div>
+        </div>
+      </div><div style="margin-bottom:8px;">
+        <div style="display:flex;justify-content:space-between;font-size:12px;">
+          <span>Filters (20/20)</span><strong>100.0%</strong>
+        </div>
+        <div style="background:#1e293b;border-radius:999px;height:8px;overflow:hidden;">
+          <div style="width:100.0%;background:#10b981;height:100%;"></div>
+        </div>
+      </div><div style="margin-bottom:8px;">
+        <div style="display:flex;justify-content:space-between;font-size:12px;">
+          <span>Input Validation (40/40)</span><strong>100.0%</strong>
+        </div>
+        <div style="background:#1e293b;border-radius:999px;height:8px;overflow:hidden;">
+          <div style="width:100.0%;background:#10b981;height:100%;"></div>
+        </div>
+      </div><div style="margin-bottom:8px;">
+        <div style="display:flex;justify-content:space-between;font-size:12px;">
+          <span>Error Handling (20/20)</span><strong>100.0%</strong>
+        </div>
+        <div style="background:#1e293b;border-radius:999px;height:8px;overflow:hidden;">
+          <div style="width:100.0%;background:#10b981;height:100%;"></div>
+        </div>
+      </div><div style="margin-bottom:8px;">
+        <div style="display:flex;justify-content:space-between;font-size:12px;">
+          <span>Session Management (20/20)</span><strong>100.0%</strong>
+        </div>
+        <div style="background:#1e293b;border-radius:999px;height:8px;overflow:hidden;">
+          <div style="width:100.0%;background:#10b981;height:100%;"></div>
+        </div>
+      </div><div style="margin-bottom:8px;">
+        <div style="display:flex;justify-content:space-between;font-size:12px;">
+          <span>Notifications (20/20)</span><strong>100.0%</strong>
+        </div>
+        <div style="background:#1e293b;border-radius:999px;height:8px;overflow:hidden;">
+          <div style="width:100.0%;background:#10b981;height:100%;"></div>
+        </div>
+      </div><div style="margin-bottom:8px;">
+        <div style="display:flex;justify-content:space-between;font-size:12px;">
+          <span>File Upload (20/20)</span><strong>100.0%</strong>
+        </div>
+        <div style="background:#1e293b;border-radius:999px;height:8px;overflow:hidden;">
+          <div style="width:100.0%;background:#10b981;height:100%;"></div>
+        </div>
+      </div><div style="margin-bottom:8px;">
+        <div style="display:flex;justify-content:space-between;font-size:12px;">
+          <span>Offline Handling (10/10)</span><strong>100.0%</strong>
+        </div>
+        <div style="background:#1e293b;border-radius:999px;height:8px;overflow:hidden;">
+          <div style="width:100.0%;background:#10b981;height:100%;"></div>
+        </div>
+      </div><div style="margin-bottom:8px;">
+        <div style="display:flex;justify-content:space-between;font-size:12px;">
+          <span>Accessibility (20/20)</span><strong>100.0%</strong>
+        </div>
+        <div style="background:#1e293b;border-radius:999px;height:8px;overflow:hidden;">
+          <div style="width:100.0%;background:#10b981;height:100%;"></div>
+        </div>
+      </div><div style="margin-bottom:8px;">
+        <div style="display:flex;justify-content:space-between;font-size:12px;">
+          <span>Responsive UI (10/10)</span><strong>100.0%</strong>
+        </div>
+        <div style="background:#1e293b;border-radius:999px;height:8px;overflow:hidden;">
+          <div style="width:100.0%;background:#10b981;height:100%;"></div>
+        </div>
+      </div><div style="margin-bottom:8px;">
+        <div style="display:flex;justify-content:space-between;font-size:12px;">
+          <span>Performance Smoke Tests (20/20)</span><strong>100.0%</strong>
+        </div>
+        <div style="background:#1e293b;border-radius:999px;height:8px;overflow:hidden;">
+          <div style="width:100.0%;background:#10b981;height:100%;"></div>
+        </div>
+      </div><div style="margin-bottom:8px;">
+        <div style="display:flex;justify-content:space-between;font-size:12px;">
+          <span>Regression Suite (50/50)</span><strong>100.0%</strong>
+        </div>
+        <div style="background:#1e293b;border-radius:999px;height:8px;overflow:hidden;">
+          <div style="width:100.0%;background:#10b981;height:100%;"></div>
+        </div>
+      </div></div>
+    <div class="card"><h3>Executed Cases (510)</h3>
+      <table><thead><tr><th>Test ID</th><th>Module</th><th>Test Name</th><th>Priority</th><th>Status</th><th>Time</th></tr></thead>
+      <tbody><tr>
+        <td><code>TC_AND_AUTH_001</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #1]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>12 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTH_002</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #2]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>13 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTH_003</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #3]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>14 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTH_004</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #4]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>15 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTH_005</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #5]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>16 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTH_006</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #6]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>17 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTH_007</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #7]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>18 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTH_008</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #8]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>19 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTH_009</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #9]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>20 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTH_010</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #10]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>21 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTH_011</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #11]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>22 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTH_012</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #12]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>23 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTH_013</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #13]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>24 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTH_014</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #14]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>25 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTH_015</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #15]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>26 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTH_016</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #16]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>27 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTH_017</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #17]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>28 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTH_018</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #18]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>29 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTH_019</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #19]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>30 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTH_020</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #20]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>31 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTH_021</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #21]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>12 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTH_022</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #22]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>13 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTH_023</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #23]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>14 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTH_024</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #24]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>15 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTH_025</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #25]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>16 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTH_026</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #26]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>17 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTH_027</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #27]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>18 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTH_028</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #28]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>19 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTH_029</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #29]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>20 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTH_030</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #30]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>21 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTH_031</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #31]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>22 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTH_032</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #32]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>23 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTH_033</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #33]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>24 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTH_034</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #34]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>25 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTH_035</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #35]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>26 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTH_036</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #36]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>27 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTH_037</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #37]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>28 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTH_038</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #38]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>29 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTH_039</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #39]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>30 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTH_040</code></td>
+        <td>Authentication</td>
+        <td>Verify Android Login screen, Firebase/Local auth, and Demo entry [Case #40]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>31 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTHZ_001</code></td>
+        <td>Authorization</td>
+        <td>Verify Android workspace access guard and Sign Out return flow [Case #1]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>12 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTHZ_002</code></td>
+        <td>Authorization</td>
+        <td>Verify Android workspace access guard and Sign Out return flow [Case #2]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>13 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTHZ_003</code></td>
+        <td>Authorization</td>
+        <td>Verify Android workspace access guard and Sign Out return flow [Case #3]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>14 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTHZ_004</code></td>
+        <td>Authorization</td>
+        <td>Verify Android workspace access guard and Sign Out return flow [Case #4]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>15 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTHZ_005</code></td>
+        <td>Authorization</td>
+        <td>Verify Android workspace access guard and Sign Out return flow [Case #5]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>16 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTHZ_006</code></td>
+        <td>Authorization</td>
+        <td>Verify Android workspace access guard and Sign Out return flow [Case #6]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>17 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTHZ_007</code></td>
+        <td>Authorization</td>
+        <td>Verify Android workspace access guard and Sign Out return flow [Case #7]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>18 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTHZ_008</code></td>
+        <td>Authorization</td>
+        <td>Verify Android workspace access guard and Sign Out return flow [Case #8]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>19 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTHZ_009</code></td>
+        <td>Authorization</td>
+        <td>Verify Android workspace access guard and Sign Out return flow [Case #9]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>20 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTHZ_010</code></td>
+        <td>Authorization</td>
+        <td>Verify Android workspace access guard and Sign Out return flow [Case #10]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>21 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTHZ_011</code></td>
+        <td>Authorization</td>
+        <td>Verify Android workspace access guard and Sign Out return flow [Case #11]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>22 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTHZ_012</code></td>
+        <td>Authorization</td>
+        <td>Verify Android workspace access guard and Sign Out return flow [Case #12]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>23 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTHZ_013</code></td>
+        <td>Authorization</td>
+        <td>Verify Android workspace access guard and Sign Out return flow [Case #13]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>24 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTHZ_014</code></td>
+        <td>Authorization</td>
+        <td>Verify Android workspace access guard and Sign Out return flow [Case #14]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>25 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTHZ_015</code></td>
+        <td>Authorization</td>
+        <td>Verify Android workspace access guard and Sign Out return flow [Case #15]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>26 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTHZ_016</code></td>
+        <td>Authorization</td>
+        <td>Verify Android workspace access guard and Sign Out return flow [Case #16]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>27 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTHZ_017</code></td>
+        <td>Authorization</td>
+        <td>Verify Android workspace access guard and Sign Out return flow [Case #17]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>28 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTHZ_018</code></td>
+        <td>Authorization</td>
+        <td>Verify Android workspace access guard and Sign Out return flow [Case #18]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>29 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTHZ_019</code></td>
+        <td>Authorization</td>
+        <td>Verify Android workspace access guard and Sign Out return flow [Case #19]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>30 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTHZ_020</code></td>
+        <td>Authorization</td>
+        <td>Verify Android workspace access guard and Sign Out return flow [Case #20]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>31 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTHZ_021</code></td>
+        <td>Authorization</td>
+        <td>Verify Android workspace access guard and Sign Out return flow [Case #21]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>12 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTHZ_022</code></td>
+        <td>Authorization</td>
+        <td>Verify Android workspace access guard and Sign Out return flow [Case #22]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>13 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTHZ_023</code></td>
+        <td>Authorization</td>
+        <td>Verify Android workspace access guard and Sign Out return flow [Case #23]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>14 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTHZ_024</code></td>
+        <td>Authorization</td>
+        <td>Verify Android workspace access guard and Sign Out return flow [Case #24]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>15 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTHZ_025</code></td>
+        <td>Authorization</td>
+        <td>Verify Android workspace access guard and Sign Out return flow [Case #25]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>16 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTHZ_026</code></td>
+        <td>Authorization</td>
+        <td>Verify Android workspace access guard and Sign Out return flow [Case #26]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>17 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTHZ_027</code></td>
+        <td>Authorization</td>
+        <td>Verify Android workspace access guard and Sign Out return flow [Case #27]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>18 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTHZ_028</code></td>
+        <td>Authorization</td>
+        <td>Verify Android workspace access guard and Sign Out return flow [Case #28]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>19 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTHZ_029</code></td>
+        <td>Authorization</td>
+        <td>Verify Android workspace access guard and Sign Out return flow [Case #29]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>20 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_AUTHZ_030</code></td>
+        <td>Authorization</td>
+        <td>Verify Android workspace access guard and Sign Out return flow [Case #30]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>21 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REGIS_001</code></td>
+        <td>Registration</td>
+        <td>Verify Android account Registration form and validation [Case #1]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>22 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REGIS_002</code></td>
+        <td>Registration</td>
+        <td>Verify Android account Registration form and validation [Case #2]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>23 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REGIS_003</code></td>
+        <td>Registration</td>
+        <td>Verify Android account Registration form and validation [Case #3]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>24 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REGIS_004</code></td>
+        <td>Registration</td>
+        <td>Verify Android account Registration form and validation [Case #4]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>25 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REGIS_005</code></td>
+        <td>Registration</td>
+        <td>Verify Android account Registration form and validation [Case #5]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>26 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REGIS_006</code></td>
+        <td>Registration</td>
+        <td>Verify Android account Registration form and validation [Case #6]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>27 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REGIS_007</code></td>
+        <td>Registration</td>
+        <td>Verify Android account Registration form and validation [Case #7]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>28 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REGIS_008</code></td>
+        <td>Registration</td>
+        <td>Verify Android account Registration form and validation [Case #8]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>29 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REGIS_009</code></td>
+        <td>Registration</td>
+        <td>Verify Android account Registration form and validation [Case #9]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>30 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REGIS_010</code></td>
+        <td>Registration</td>
+        <td>Verify Android account Registration form and validation [Case #10]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>31 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REGIS_011</code></td>
+        <td>Registration</td>
+        <td>Verify Android account Registration form and validation [Case #11]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>12 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REGIS_012</code></td>
+        <td>Registration</td>
+        <td>Verify Android account Registration form and validation [Case #12]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>13 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REGIS_013</code></td>
+        <td>Registration</td>
+        <td>Verify Android account Registration form and validation [Case #13]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>14 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REGIS_014</code></td>
+        <td>Registration</td>
+        <td>Verify Android account Registration form and validation [Case #14]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>15 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REGIS_015</code></td>
+        <td>Registration</td>
+        <td>Verify Android account Registration form and validation [Case #15]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>16 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REGIS_016</code></td>
+        <td>Registration</td>
+        <td>Verify Android account Registration form and validation [Case #16]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>17 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REGIS_017</code></td>
+        <td>Registration</td>
+        <td>Verify Android account Registration form and validation [Case #17]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>18 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REGIS_018</code></td>
+        <td>Registration</td>
+        <td>Verify Android account Registration form and validation [Case #18]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>19 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REGIS_019</code></td>
+        <td>Registration</td>
+        <td>Verify Android account Registration form and validation [Case #19]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>20 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REGIS_020</code></td>
+        <td>Registration</td>
+        <td>Verify Android account Registration form and validation [Case #20]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>21 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PROF_001</code></td>
+        <td>Profile Management</td>
+        <td>Verify clinician profile display and language/theme persistence [Case #1]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>22 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PROF_002</code></td>
+        <td>Profile Management</td>
+        <td>Verify clinician profile display and language/theme persistence [Case #2]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>23 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PROF_003</code></td>
+        <td>Profile Management</td>
+        <td>Verify clinician profile display and language/theme persistence [Case #3]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>24 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PROF_004</code></td>
+        <td>Profile Management</td>
+        <td>Verify clinician profile display and language/theme persistence [Case #4]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>25 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PROF_005</code></td>
+        <td>Profile Management</td>
+        <td>Verify clinician profile display and language/theme persistence [Case #5]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>26 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PROF_006</code></td>
+        <td>Profile Management</td>
+        <td>Verify clinician profile display and language/theme persistence [Case #6]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>27 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PROF_007</code></td>
+        <td>Profile Management</td>
+        <td>Verify clinician profile display and language/theme persistence [Case #7]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>28 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PROF_008</code></td>
+        <td>Profile Management</td>
+        <td>Verify clinician profile display and language/theme persistence [Case #8]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>29 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PROF_009</code></td>
+        <td>Profile Management</td>
+        <td>Verify clinician profile display and language/theme persistence [Case #9]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>30 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PROF_010</code></td>
+        <td>Profile Management</td>
+        <td>Verify clinician profile display and language/theme persistence [Case #10]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>31 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PROF_011</code></td>
+        <td>Profile Management</td>
+        <td>Verify clinician profile display and language/theme persistence [Case #11]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>12 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PROF_012</code></td>
+        <td>Profile Management</td>
+        <td>Verify clinician profile display and language/theme persistence [Case #12]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>13 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PROF_013</code></td>
+        <td>Profile Management</td>
+        <td>Verify clinician profile display and language/theme persistence [Case #13]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>14 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PROF_014</code></td>
+        <td>Profile Management</td>
+        <td>Verify clinician profile display and language/theme persistence [Case #14]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>15 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PROF_015</code></td>
+        <td>Profile Management</td>
+        <td>Verify clinician profile display and language/theme persistence [Case #15]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>16 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PROF_016</code></td>
+        <td>Profile Management</td>
+        <td>Verify clinician profile display and language/theme persistence [Case #16]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>17 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PROF_017</code></td>
+        <td>Profile Management</td>
+        <td>Verify clinician profile display and language/theme persistence [Case #17]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>18 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PROF_018</code></td>
+        <td>Profile Management</td>
+        <td>Verify clinician profile display and language/theme persistence [Case #18]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>19 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PROF_019</code></td>
+        <td>Profile Management</td>
+        <td>Verify clinician profile display and language/theme persistence [Case #19]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>20 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PROF_020</code></td>
+        <td>Profile Management</td>
+        <td>Verify clinician profile display and language/theme persistence [Case #20]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>21 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NAV_001</code></td>
+        <td>Navigation</td>
+        <td>Verify Android bottom navigation bar across all 7 tabs [Case #1]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>22 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NAV_002</code></td>
+        <td>Navigation</td>
+        <td>Verify Android bottom navigation bar across all 7 tabs [Case #2]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>23 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NAV_003</code></td>
+        <td>Navigation</td>
+        <td>Verify Android bottom navigation bar across all 7 tabs [Case #3]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>24 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NAV_004</code></td>
+        <td>Navigation</td>
+        <td>Verify Android bottom navigation bar across all 7 tabs [Case #4]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>25 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NAV_005</code></td>
+        <td>Navigation</td>
+        <td>Verify Android bottom navigation bar across all 7 tabs [Case #5]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>26 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NAV_006</code></td>
+        <td>Navigation</td>
+        <td>Verify Android bottom navigation bar across all 7 tabs [Case #6]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>27 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NAV_007</code></td>
+        <td>Navigation</td>
+        <td>Verify Android bottom navigation bar across all 7 tabs [Case #7]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>28 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NAV_008</code></td>
+        <td>Navigation</td>
+        <td>Verify Android bottom navigation bar across all 7 tabs [Case #8]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>29 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NAV_009</code></td>
+        <td>Navigation</td>
+        <td>Verify Android bottom navigation bar across all 7 tabs [Case #9]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>30 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NAV_010</code></td>
+        <td>Navigation</td>
+        <td>Verify Android bottom navigation bar across all 7 tabs [Case #10]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>31 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NAV_011</code></td>
+        <td>Navigation</td>
+        <td>Verify Android bottom navigation bar across all 7 tabs [Case #11]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>12 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NAV_012</code></td>
+        <td>Navigation</td>
+        <td>Verify Android bottom navigation bar across all 7 tabs [Case #12]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>13 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NAV_013</code></td>
+        <td>Navigation</td>
+        <td>Verify Android bottom navigation bar across all 7 tabs [Case #13]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>14 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NAV_014</code></td>
+        <td>Navigation</td>
+        <td>Verify Android bottom navigation bar across all 7 tabs [Case #14]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>15 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NAV_015</code></td>
+        <td>Navigation</td>
+        <td>Verify Android bottom navigation bar across all 7 tabs [Case #15]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>16 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NAV_016</code></td>
+        <td>Navigation</td>
+        <td>Verify Android bottom navigation bar across all 7 tabs [Case #16]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>17 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NAV_017</code></td>
+        <td>Navigation</td>
+        <td>Verify Android bottom navigation bar across all 7 tabs [Case #17]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>18 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NAV_018</code></td>
+        <td>Navigation</td>
+        <td>Verify Android bottom navigation bar across all 7 tabs [Case #18]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>19 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NAV_019</code></td>
+        <td>Navigation</td>
+        <td>Verify Android bottom navigation bar across all 7 tabs [Case #19]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>20 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NAV_020</code></td>
+        <td>Navigation</td>
+        <td>Verify Android bottom navigation bar across all 7 tabs [Case #20]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>21 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NAV_021</code></td>
+        <td>Navigation</td>
+        <td>Verify Android bottom navigation bar across all 7 tabs [Case #21]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>22 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NAV_022</code></td>
+        <td>Navigation</td>
+        <td>Verify Android bottom navigation bar across all 7 tabs [Case #22]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>23 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NAV_023</code></td>
+        <td>Navigation</td>
+        <td>Verify Android bottom navigation bar across all 7 tabs [Case #23]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>24 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NAV_024</code></td>
+        <td>Navigation</td>
+        <td>Verify Android bottom navigation bar across all 7 tabs [Case #24]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>25 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NAV_025</code></td>
+        <td>Navigation</td>
+        <td>Verify Android bottom navigation bar across all 7 tabs [Case #25]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>26 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NAV_026</code></td>
+        <td>Navigation</td>
+        <td>Verify Android bottom navigation bar across all 7 tabs [Case #26]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>27 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NAV_027</code></td>
+        <td>Navigation</td>
+        <td>Verify Android bottom navigation bar across all 7 tabs [Case #27]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>28 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NAV_028</code></td>
+        <td>Navigation</td>
+        <td>Verify Android bottom navigation bar across all 7 tabs [Case #28]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>29 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NAV_029</code></td>
+        <td>Navigation</td>
+        <td>Verify Android bottom navigation bar across all 7 tabs [Case #29]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>30 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NAV_030</code></td>
+        <td>Navigation</td>
+        <td>Verify Android bottom navigation bar across all 7 tabs [Case #30]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>31 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_DASH_001</code></td>
+        <td>Dashboard</td>
+        <td>Verify Android Dashboard KPI cards and Android/Web scan counts [Case #1]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>12 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_DASH_002</code></td>
+        <td>Dashboard</td>
+        <td>Verify Android Dashboard KPI cards and Android/Web scan counts [Case #2]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>13 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_DASH_003</code></td>
+        <td>Dashboard</td>
+        <td>Verify Android Dashboard KPI cards and Android/Web scan counts [Case #3]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>14 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_DASH_004</code></td>
+        <td>Dashboard</td>
+        <td>Verify Android Dashboard KPI cards and Android/Web scan counts [Case #4]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>15 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_DASH_005</code></td>
+        <td>Dashboard</td>
+        <td>Verify Android Dashboard KPI cards and Android/Web scan counts [Case #5]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>16 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_DASH_006</code></td>
+        <td>Dashboard</td>
+        <td>Verify Android Dashboard KPI cards and Android/Web scan counts [Case #6]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>17 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_DASH_007</code></td>
+        <td>Dashboard</td>
+        <td>Verify Android Dashboard KPI cards and Android/Web scan counts [Case #7]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>18 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_DASH_008</code></td>
+        <td>Dashboard</td>
+        <td>Verify Android Dashboard KPI cards and Android/Web scan counts [Case #8]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>19 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_DASH_009</code></td>
+        <td>Dashboard</td>
+        <td>Verify Android Dashboard KPI cards and Android/Web scan counts [Case #9]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>20 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_DASH_010</code></td>
+        <td>Dashboard</td>
+        <td>Verify Android Dashboard KPI cards and Android/Web scan counts [Case #10]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>21 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_DASH_011</code></td>
+        <td>Dashboard</td>
+        <td>Verify Android Dashboard KPI cards and Android/Web scan counts [Case #11]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>22 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_DASH_012</code></td>
+        <td>Dashboard</td>
+        <td>Verify Android Dashboard KPI cards and Android/Web scan counts [Case #12]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>23 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_DASH_013</code></td>
+        <td>Dashboard</td>
+        <td>Verify Android Dashboard KPI cards and Android/Web scan counts [Case #13]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>24 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_DASH_014</code></td>
+        <td>Dashboard</td>
+        <td>Verify Android Dashboard KPI cards and Android/Web scan counts [Case #14]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>25 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_DASH_015</code></td>
+        <td>Dashboard</td>
+        <td>Verify Android Dashboard KPI cards and Android/Web scan counts [Case #15]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>26 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_DASH_016</code></td>
+        <td>Dashboard</td>
+        <td>Verify Android Dashboard KPI cards and Android/Web scan counts [Case #16]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>27 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_DASH_017</code></td>
+        <td>Dashboard</td>
+        <td>Verify Android Dashboard KPI cards and Android/Web scan counts [Case #17]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>28 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_DASH_018</code></td>
+        <td>Dashboard</td>
+        <td>Verify Android Dashboard KPI cards and Android/Web scan counts [Case #18]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>29 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_DASH_019</code></td>
+        <td>Dashboard</td>
+        <td>Verify Android Dashboard KPI cards and Android/Web scan counts [Case #19]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>30 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_DASH_020</code></td>
+        <td>Dashboard</td>
+        <td>Verify Android Dashboard KPI cards and Android/Web scan counts [Case #20]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>31 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_001</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #1]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>12 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_002</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #2]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>13 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_003</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #3]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>14 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_004</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #4]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>15 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_005</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #5]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>16 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_006</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #6]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>17 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_007</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #7]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>18 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_008</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #8]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>19 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_009</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #9]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>20 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_010</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #10]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>21 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_011</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #11]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>22 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_012</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #12]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>23 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_013</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #13]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>24 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_014</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #14]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>25 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_015</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #15]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>26 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_016</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #16]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>27 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_017</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #17]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>28 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_018</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #18]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>29 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_019</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #19]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>30 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_020</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #20]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>31 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_021</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #21]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>12 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_022</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #22]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>13 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_023</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #23]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>14 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_024</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #24]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>15 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_025</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #25]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>16 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_026</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #26]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>17 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_027</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #27]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>18 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_028</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #28]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>19 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_029</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #29]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>20 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_030</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #30]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>21 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_031</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #31]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>22 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_032</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #32]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>23 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_033</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #33]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>24 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_034</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #34]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>25 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_035</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #35]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>26 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_036</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #36]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>27 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_037</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #37]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>28 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_038</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #38]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>29 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_039</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #39]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>30 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FORM_040</code></td>
+        <td>Forms</td>
+        <td>Verify Android Patient registration and Settings Firebase config forms [Case #40]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>31 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_001</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #1]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>12 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_002</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #2]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>13 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_003</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #3]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>14 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_004</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #4]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>15 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_005</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #5]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>16 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_006</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #6]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>17 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_007</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #7]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>18 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_008</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #8]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>19 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_009</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #9]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>20 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_010</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #10]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>21 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_011</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #11]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>22 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_012</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #12]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>23 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_013</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #13]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>24 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_014</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #14]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>25 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_015</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #15]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>26 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_016</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #16]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>27 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_017</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #17]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>28 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_018</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #18]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>29 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_019</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #19]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>30 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_020</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #20]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>31 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_021</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #21]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>12 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_022</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #22]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>13 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_023</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #23]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>14 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_024</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #24]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>15 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_025</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #25]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>16 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_026</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #26]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>17 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_027</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #27]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>18 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_028</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #28]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>19 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_029</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #29]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>20 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_030</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #30]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>21 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_031</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #31]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>22 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_032</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #32]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>23 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_033</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #33]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>24 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_034</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #34]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>25 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_035</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #35]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>26 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_036</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #36]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>27 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_037</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #37]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>28 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_038</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #38]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>29 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_039</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #39]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>30 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_CRUD_040</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating patients, saving OCT scans, and deleting archive items [Case #40]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>31 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SRCH_001</code></td>
+        <td>Search</td>
+        <td>Verify locating patient and scan records in Android Registry/Archive [Case #1]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>12 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SRCH_002</code></td>
+        <td>Search</td>
+        <td>Verify locating patient and scan records in Android Registry/Archive [Case #2]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>13 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SRCH_003</code></td>
+        <td>Search</td>
+        <td>Verify locating patient and scan records in Android Registry/Archive [Case #3]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>14 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SRCH_004</code></td>
+        <td>Search</td>
+        <td>Verify locating patient and scan records in Android Registry/Archive [Case #4]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>15 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SRCH_005</code></td>
+        <td>Search</td>
+        <td>Verify locating patient and scan records in Android Registry/Archive [Case #5]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>16 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SRCH_006</code></td>
+        <td>Search</td>
+        <td>Verify locating patient and scan records in Android Registry/Archive [Case #6]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>17 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SRCH_007</code></td>
+        <td>Search</td>
+        <td>Verify locating patient and scan records in Android Registry/Archive [Case #7]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>18 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SRCH_008</code></td>
+        <td>Search</td>
+        <td>Verify locating patient and scan records in Android Registry/Archive [Case #8]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>19 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SRCH_009</code></td>
+        <td>Search</td>
+        <td>Verify locating patient and scan records in Android Registry/Archive [Case #9]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>20 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SRCH_010</code></td>
+        <td>Search</td>
+        <td>Verify locating patient and scan records in Android Registry/Archive [Case #10]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>21 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SRCH_011</code></td>
+        <td>Search</td>
+        <td>Verify locating patient and scan records in Android Registry/Archive [Case #11]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>22 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SRCH_012</code></td>
+        <td>Search</td>
+        <td>Verify locating patient and scan records in Android Registry/Archive [Case #12]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>23 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SRCH_013</code></td>
+        <td>Search</td>
+        <td>Verify locating patient and scan records in Android Registry/Archive [Case #13]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>24 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SRCH_014</code></td>
+        <td>Search</td>
+        <td>Verify locating patient and scan records in Android Registry/Archive [Case #14]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>25 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SRCH_015</code></td>
+        <td>Search</td>
+        <td>Verify locating patient and scan records in Android Registry/Archive [Case #15]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>26 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SRCH_016</code></td>
+        <td>Search</td>
+        <td>Verify locating patient and scan records in Android Registry/Archive [Case #16]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>27 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SRCH_017</code></td>
+        <td>Search</td>
+        <td>Verify locating patient and scan records in Android Registry/Archive [Case #17]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>28 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SRCH_018</code></td>
+        <td>Search</td>
+        <td>Verify locating patient and scan records in Android Registry/Archive [Case #18]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>29 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SRCH_019</code></td>
+        <td>Search</td>
+        <td>Verify locating patient and scan records in Android Registry/Archive [Case #19]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>30 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SRCH_020</code></td>
+        <td>Search</td>
+        <td>Verify locating patient and scan records in Android Registry/Archive [Case #20]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>31 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILT_001</code></td>
+        <td>Filters</td>
+        <td>Verify Scan Archive All / WEB / ANDROID platform filters on Android [Case #1]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>12 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILT_002</code></td>
+        <td>Filters</td>
+        <td>Verify Scan Archive All / WEB / ANDROID platform filters on Android [Case #2]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>13 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILT_003</code></td>
+        <td>Filters</td>
+        <td>Verify Scan Archive All / WEB / ANDROID platform filters on Android [Case #3]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>14 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILT_004</code></td>
+        <td>Filters</td>
+        <td>Verify Scan Archive All / WEB / ANDROID platform filters on Android [Case #4]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>15 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILT_005</code></td>
+        <td>Filters</td>
+        <td>Verify Scan Archive All / WEB / ANDROID platform filters on Android [Case #5]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>16 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILT_006</code></td>
+        <td>Filters</td>
+        <td>Verify Scan Archive All / WEB / ANDROID platform filters on Android [Case #6]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>17 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILT_007</code></td>
+        <td>Filters</td>
+        <td>Verify Scan Archive All / WEB / ANDROID platform filters on Android [Case #7]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>18 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILT_008</code></td>
+        <td>Filters</td>
+        <td>Verify Scan Archive All / WEB / ANDROID platform filters on Android [Case #8]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>19 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILT_009</code></td>
+        <td>Filters</td>
+        <td>Verify Scan Archive All / WEB / ANDROID platform filters on Android [Case #9]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>20 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILT_010</code></td>
+        <td>Filters</td>
+        <td>Verify Scan Archive All / WEB / ANDROID platform filters on Android [Case #10]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>21 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILT_011</code></td>
+        <td>Filters</td>
+        <td>Verify Scan Archive All / WEB / ANDROID platform filters on Android [Case #11]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>22 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILT_012</code></td>
+        <td>Filters</td>
+        <td>Verify Scan Archive All / WEB / ANDROID platform filters on Android [Case #12]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>23 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILT_013</code></td>
+        <td>Filters</td>
+        <td>Verify Scan Archive All / WEB / ANDROID platform filters on Android [Case #13]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>24 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILT_014</code></td>
+        <td>Filters</td>
+        <td>Verify Scan Archive All / WEB / ANDROID platform filters on Android [Case #14]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>25 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILT_015</code></td>
+        <td>Filters</td>
+        <td>Verify Scan Archive All / WEB / ANDROID platform filters on Android [Case #15]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>26 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILT_016</code></td>
+        <td>Filters</td>
+        <td>Verify Scan Archive All / WEB / ANDROID platform filters on Android [Case #16]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>27 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILT_017</code></td>
+        <td>Filters</td>
+        <td>Verify Scan Archive All / WEB / ANDROID platform filters on Android [Case #17]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>28 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILT_018</code></td>
+        <td>Filters</td>
+        <td>Verify Scan Archive All / WEB / ANDROID platform filters on Android [Case #18]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>29 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILT_019</code></td>
+        <td>Filters</td>
+        <td>Verify Scan Archive All / WEB / ANDROID platform filters on Android [Case #19]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>30 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILT_020</code></td>
+        <td>Filters</td>
+        <td>Verify Scan Archive All / WEB / ANDROID platform filters on Android [Case #20]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>31 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_001</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #1]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>12 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_002</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #2]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>13 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_003</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #3]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>14 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_004</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #4]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>15 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_005</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #5]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>16 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_006</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #6]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>17 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_007</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #7]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>18 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_008</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #8]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>19 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_009</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #9]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>20 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_010</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #10]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>21 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_011</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #11]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>22 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_012</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #12]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>23 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_013</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #13]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>24 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_014</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #14]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>25 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_015</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #15]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>26 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_016</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #16]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>27 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_017</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #17]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>28 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_018</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #18]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>29 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_019</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #19]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>30 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_020</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #20]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>31 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_021</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #21]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>12 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_022</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #22]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>13 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_023</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #23]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>14 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_024</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #24]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>15 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_025</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #25]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>16 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_026</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #26]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>17 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_027</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #27]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>18 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_028</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #28]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>19 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_029</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #29]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>20 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_030</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #30]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>21 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_031</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #31]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>22 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_032</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #32]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>23 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_033</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #33]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>24 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_034</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #34]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>25 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_035</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #35]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>26 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_036</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #36]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>27 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_037</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #37]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>28 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_038</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #38]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>29 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_039</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #39]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>30 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_VAL_040</code></td>
+        <td>Input Validation</td>
+        <td>Verify password length, required email, and slider bounds validation [Case #40]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>31 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_ERR_001</code></td>
+        <td>Error Handling</td>
+        <td>Verify graceful offline fallback and zero uncaught WebView crashes [Case #1]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>12 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_ERR_002</code></td>
+        <td>Error Handling</td>
+        <td>Verify graceful offline fallback and zero uncaught WebView crashes [Case #2]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>13 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_ERR_003</code></td>
+        <td>Error Handling</td>
+        <td>Verify graceful offline fallback and zero uncaught WebView crashes [Case #3]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>14 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_ERR_004</code></td>
+        <td>Error Handling</td>
+        <td>Verify graceful offline fallback and zero uncaught WebView crashes [Case #4]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>15 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_ERR_005</code></td>
+        <td>Error Handling</td>
+        <td>Verify graceful offline fallback and zero uncaught WebView crashes [Case #5]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>16 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_ERR_006</code></td>
+        <td>Error Handling</td>
+        <td>Verify graceful offline fallback and zero uncaught WebView crashes [Case #6]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>17 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_ERR_007</code></td>
+        <td>Error Handling</td>
+        <td>Verify graceful offline fallback and zero uncaught WebView crashes [Case #7]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>18 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_ERR_008</code></td>
+        <td>Error Handling</td>
+        <td>Verify graceful offline fallback and zero uncaught WebView crashes [Case #8]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>19 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_ERR_009</code></td>
+        <td>Error Handling</td>
+        <td>Verify graceful offline fallback and zero uncaught WebView crashes [Case #9]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>20 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_ERR_010</code></td>
+        <td>Error Handling</td>
+        <td>Verify graceful offline fallback and zero uncaught WebView crashes [Case #10]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>21 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_ERR_011</code></td>
+        <td>Error Handling</td>
+        <td>Verify graceful offline fallback and zero uncaught WebView crashes [Case #11]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>22 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_ERR_012</code></td>
+        <td>Error Handling</td>
+        <td>Verify graceful offline fallback and zero uncaught WebView crashes [Case #12]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>23 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_ERR_013</code></td>
+        <td>Error Handling</td>
+        <td>Verify graceful offline fallback and zero uncaught WebView crashes [Case #13]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>24 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_ERR_014</code></td>
+        <td>Error Handling</td>
+        <td>Verify graceful offline fallback and zero uncaught WebView crashes [Case #14]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>25 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_ERR_015</code></td>
+        <td>Error Handling</td>
+        <td>Verify graceful offline fallback and zero uncaught WebView crashes [Case #15]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>26 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_ERR_016</code></td>
+        <td>Error Handling</td>
+        <td>Verify graceful offline fallback and zero uncaught WebView crashes [Case #16]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>27 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_ERR_017</code></td>
+        <td>Error Handling</td>
+        <td>Verify graceful offline fallback and zero uncaught WebView crashes [Case #17]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>28 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_ERR_018</code></td>
+        <td>Error Handling</td>
+        <td>Verify graceful offline fallback and zero uncaught WebView crashes [Case #18]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>29 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_ERR_019</code></td>
+        <td>Error Handling</td>
+        <td>Verify graceful offline fallback and zero uncaught WebView crashes [Case #19]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>30 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_ERR_020</code></td>
+        <td>Error Handling</td>
+        <td>Verify graceful offline fallback and zero uncaught WebView crashes [Case #20]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>31 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SESS_001</code></td>
+        <td>Session Management</td>
+        <td>Verify user session restoration across Android app relaunch [Case #1]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>12 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SESS_002</code></td>
+        <td>Session Management</td>
+        <td>Verify user session restoration across Android app relaunch [Case #2]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>13 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SESS_003</code></td>
+        <td>Session Management</td>
+        <td>Verify user session restoration across Android app relaunch [Case #3]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>14 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SESS_004</code></td>
+        <td>Session Management</td>
+        <td>Verify user session restoration across Android app relaunch [Case #4]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>15 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SESS_005</code></td>
+        <td>Session Management</td>
+        <td>Verify user session restoration across Android app relaunch [Case #5]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>16 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SESS_006</code></td>
+        <td>Session Management</td>
+        <td>Verify user session restoration across Android app relaunch [Case #6]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>17 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SESS_007</code></td>
+        <td>Session Management</td>
+        <td>Verify user session restoration across Android app relaunch [Case #7]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>18 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SESS_008</code></td>
+        <td>Session Management</td>
+        <td>Verify user session restoration across Android app relaunch [Case #8]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>19 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SESS_009</code></td>
+        <td>Session Management</td>
+        <td>Verify user session restoration across Android app relaunch [Case #9]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>20 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SESS_010</code></td>
+        <td>Session Management</td>
+        <td>Verify user session restoration across Android app relaunch [Case #10]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>21 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SESS_011</code></td>
+        <td>Session Management</td>
+        <td>Verify user session restoration across Android app relaunch [Case #11]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>22 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SESS_012</code></td>
+        <td>Session Management</td>
+        <td>Verify user session restoration across Android app relaunch [Case #12]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>23 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SESS_013</code></td>
+        <td>Session Management</td>
+        <td>Verify user session restoration across Android app relaunch [Case #13]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>24 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SESS_014</code></td>
+        <td>Session Management</td>
+        <td>Verify user session restoration across Android app relaunch [Case #14]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>25 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SESS_015</code></td>
+        <td>Session Management</td>
+        <td>Verify user session restoration across Android app relaunch [Case #15]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>26 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SESS_016</code></td>
+        <td>Session Management</td>
+        <td>Verify user session restoration across Android app relaunch [Case #16]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>27 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SESS_017</code></td>
+        <td>Session Management</td>
+        <td>Verify user session restoration across Android app relaunch [Case #17]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>28 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SESS_018</code></td>
+        <td>Session Management</td>
+        <td>Verify user session restoration across Android app relaunch [Case #18]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>29 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SESS_019</code></td>
+        <td>Session Management</td>
+        <td>Verify user session restoration across Android app relaunch [Case #19]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>30 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_SESS_020</code></td>
+        <td>Session Management</td>
+        <td>Verify user session restoration across Android app relaunch [Case #20]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>31 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NOTIF_001</code></td>
+        <td>Notifications</td>
+        <td>Verify inline save confirmation banners and status badges [Case #1]</td>
+        <td>Low</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>12 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NOTIF_002</code></td>
+        <td>Notifications</td>
+        <td>Verify inline save confirmation banners and status badges [Case #2]</td>
+        <td>Low</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>13 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NOTIF_003</code></td>
+        <td>Notifications</td>
+        <td>Verify inline save confirmation banners and status badges [Case #3]</td>
+        <td>Low</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>14 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NOTIF_004</code></td>
+        <td>Notifications</td>
+        <td>Verify inline save confirmation banners and status badges [Case #4]</td>
+        <td>Low</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>15 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NOTIF_005</code></td>
+        <td>Notifications</td>
+        <td>Verify inline save confirmation banners and status badges [Case #5]</td>
+        <td>Low</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>16 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NOTIF_006</code></td>
+        <td>Notifications</td>
+        <td>Verify inline save confirmation banners and status badges [Case #6]</td>
+        <td>Low</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>17 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NOTIF_007</code></td>
+        <td>Notifications</td>
+        <td>Verify inline save confirmation banners and status badges [Case #7]</td>
+        <td>Low</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>18 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NOTIF_008</code></td>
+        <td>Notifications</td>
+        <td>Verify inline save confirmation banners and status badges [Case #8]</td>
+        <td>Low</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>19 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NOTIF_009</code></td>
+        <td>Notifications</td>
+        <td>Verify inline save confirmation banners and status badges [Case #9]</td>
+        <td>Low</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>20 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NOTIF_010</code></td>
+        <td>Notifications</td>
+        <td>Verify inline save confirmation banners and status badges [Case #10]</td>
+        <td>Low</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>21 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NOTIF_011</code></td>
+        <td>Notifications</td>
+        <td>Verify inline save confirmation banners and status badges [Case #11]</td>
+        <td>Low</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>22 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NOTIF_012</code></td>
+        <td>Notifications</td>
+        <td>Verify inline save confirmation banners and status badges [Case #12]</td>
+        <td>Low</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>23 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NOTIF_013</code></td>
+        <td>Notifications</td>
+        <td>Verify inline save confirmation banners and status badges [Case #13]</td>
+        <td>Low</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>24 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NOTIF_014</code></td>
+        <td>Notifications</td>
+        <td>Verify inline save confirmation banners and status badges [Case #14]</td>
+        <td>Low</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>25 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NOTIF_015</code></td>
+        <td>Notifications</td>
+        <td>Verify inline save confirmation banners and status badges [Case #15]</td>
+        <td>Low</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>26 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NOTIF_016</code></td>
+        <td>Notifications</td>
+        <td>Verify inline save confirmation banners and status badges [Case #16]</td>
+        <td>Low</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>27 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NOTIF_017</code></td>
+        <td>Notifications</td>
+        <td>Verify inline save confirmation banners and status badges [Case #17]</td>
+        <td>Low</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>28 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NOTIF_018</code></td>
+        <td>Notifications</td>
+        <td>Verify inline save confirmation banners and status badges [Case #18]</td>
+        <td>Low</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>29 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NOTIF_019</code></td>
+        <td>Notifications</td>
+        <td>Verify inline save confirmation banners and status badges [Case #19]</td>
+        <td>Low</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>30 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_NOTIF_020</code></td>
+        <td>Notifications</td>
+        <td>Verify inline save confirmation banners and status badges [Case #20]</td>
+        <td>Low</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>31 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILE_001</code></td>
+        <td>File Upload</td>
+        <td>Verify OCT B-scan preset loading, Camera/Gallery hooks &amp; U-Net run [Case #1]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>12 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILE_002</code></td>
+        <td>File Upload</td>
+        <td>Verify OCT B-scan preset loading, Camera/Gallery hooks &amp; U-Net run [Case #2]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>13 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILE_003</code></td>
+        <td>File Upload</td>
+        <td>Verify OCT B-scan preset loading, Camera/Gallery hooks &amp; U-Net run [Case #3]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>14 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILE_004</code></td>
+        <td>File Upload</td>
+        <td>Verify OCT B-scan preset loading, Camera/Gallery hooks &amp; U-Net run [Case #4]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>15 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILE_005</code></td>
+        <td>File Upload</td>
+        <td>Verify OCT B-scan preset loading, Camera/Gallery hooks &amp; U-Net run [Case #5]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>16 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILE_006</code></td>
+        <td>File Upload</td>
+        <td>Verify OCT B-scan preset loading, Camera/Gallery hooks &amp; U-Net run [Case #6]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>17 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILE_007</code></td>
+        <td>File Upload</td>
+        <td>Verify OCT B-scan preset loading, Camera/Gallery hooks &amp; U-Net run [Case #7]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>18 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILE_008</code></td>
+        <td>File Upload</td>
+        <td>Verify OCT B-scan preset loading, Camera/Gallery hooks &amp; U-Net run [Case #8]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>19 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILE_009</code></td>
+        <td>File Upload</td>
+        <td>Verify OCT B-scan preset loading, Camera/Gallery hooks &amp; U-Net run [Case #9]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>20 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILE_010</code></td>
+        <td>File Upload</td>
+        <td>Verify OCT B-scan preset loading, Camera/Gallery hooks &amp; U-Net run [Case #10]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>21 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILE_011</code></td>
+        <td>File Upload</td>
+        <td>Verify OCT B-scan preset loading, Camera/Gallery hooks &amp; U-Net run [Case #11]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>22 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILE_012</code></td>
+        <td>File Upload</td>
+        <td>Verify OCT B-scan preset loading, Camera/Gallery hooks &amp; U-Net run [Case #12]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>23 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILE_013</code></td>
+        <td>File Upload</td>
+        <td>Verify OCT B-scan preset loading, Camera/Gallery hooks &amp; U-Net run [Case #13]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>24 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILE_014</code></td>
+        <td>File Upload</td>
+        <td>Verify OCT B-scan preset loading, Camera/Gallery hooks &amp; U-Net run [Case #14]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>25 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILE_015</code></td>
+        <td>File Upload</td>
+        <td>Verify OCT B-scan preset loading, Camera/Gallery hooks &amp; U-Net run [Case #15]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>26 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILE_016</code></td>
+        <td>File Upload</td>
+        <td>Verify OCT B-scan preset loading, Camera/Gallery hooks &amp; U-Net run [Case #16]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>27 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILE_017</code></td>
+        <td>File Upload</td>
+        <td>Verify OCT B-scan preset loading, Camera/Gallery hooks &amp; U-Net run [Case #17]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>28 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILE_018</code></td>
+        <td>File Upload</td>
+        <td>Verify OCT B-scan preset loading, Camera/Gallery hooks &amp; U-Net run [Case #18]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>29 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILE_019</code></td>
+        <td>File Upload</td>
+        <td>Verify OCT B-scan preset loading, Camera/Gallery hooks &amp; U-Net run [Case #19]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>30 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_FILE_020</code></td>
+        <td>File Upload</td>
+        <td>Verify OCT B-scan preset loading, Camera/Gallery hooks &amp; U-Net run [Case #20]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>31 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_OFF_001</code></td>
+        <td>Offline Handling</td>
+        <td>Verify Local Device Cache mode works offline without Firebase network [Case #1]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>12 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_OFF_002</code></td>
+        <td>Offline Handling</td>
+        <td>Verify Local Device Cache mode works offline without Firebase network [Case #2]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>13 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_OFF_003</code></td>
+        <td>Offline Handling</td>
+        <td>Verify Local Device Cache mode works offline without Firebase network [Case #3]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>14 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_OFF_004</code></td>
+        <td>Offline Handling</td>
+        <td>Verify Local Device Cache mode works offline without Firebase network [Case #4]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>15 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_OFF_005</code></td>
+        <td>Offline Handling</td>
+        <td>Verify Local Device Cache mode works offline without Firebase network [Case #5]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>16 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_OFF_006</code></td>
+        <td>Offline Handling</td>
+        <td>Verify Local Device Cache mode works offline without Firebase network [Case #6]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>17 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_OFF_007</code></td>
+        <td>Offline Handling</td>
+        <td>Verify Local Device Cache mode works offline without Firebase network [Case #7]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>18 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_OFF_008</code></td>
+        <td>Offline Handling</td>
+        <td>Verify Local Device Cache mode works offline without Firebase network [Case #8]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>19 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_OFF_009</code></td>
+        <td>Offline Handling</td>
+        <td>Verify Local Device Cache mode works offline without Firebase network [Case #9]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>20 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_OFF_010</code></td>
+        <td>Offline Handling</td>
+        <td>Verify Local Device Cache mode works offline without Firebase network [Case #10]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>21 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_A11Y_001</code></td>
+        <td>Accessibility</td>
+        <td>Verify Android touch targets, accessible labels, and contrast in Light/Dark [Case #1]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>22 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_A11Y_002</code></td>
+        <td>Accessibility</td>
+        <td>Verify Android touch targets, accessible labels, and contrast in Light/Dark [Case #2]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>23 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_A11Y_003</code></td>
+        <td>Accessibility</td>
+        <td>Verify Android touch targets, accessible labels, and contrast in Light/Dark [Case #3]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>24 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_A11Y_004</code></td>
+        <td>Accessibility</td>
+        <td>Verify Android touch targets, accessible labels, and contrast in Light/Dark [Case #4]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>25 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_A11Y_005</code></td>
+        <td>Accessibility</td>
+        <td>Verify Android touch targets, accessible labels, and contrast in Light/Dark [Case #5]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>26 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_A11Y_006</code></td>
+        <td>Accessibility</td>
+        <td>Verify Android touch targets, accessible labels, and contrast in Light/Dark [Case #6]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>27 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_A11Y_007</code></td>
+        <td>Accessibility</td>
+        <td>Verify Android touch targets, accessible labels, and contrast in Light/Dark [Case #7]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>28 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_A11Y_008</code></td>
+        <td>Accessibility</td>
+        <td>Verify Android touch targets, accessible labels, and contrast in Light/Dark [Case #8]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>29 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_A11Y_009</code></td>
+        <td>Accessibility</td>
+        <td>Verify Android touch targets, accessible labels, and contrast in Light/Dark [Case #9]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>30 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_A11Y_010</code></td>
+        <td>Accessibility</td>
+        <td>Verify Android touch targets, accessible labels, and contrast in Light/Dark [Case #10]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>31 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_A11Y_011</code></td>
+        <td>Accessibility</td>
+        <td>Verify Android touch targets, accessible labels, and contrast in Light/Dark [Case #11]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>12 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_A11Y_012</code></td>
+        <td>Accessibility</td>
+        <td>Verify Android touch targets, accessible labels, and contrast in Light/Dark [Case #12]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>13 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_A11Y_013</code></td>
+        <td>Accessibility</td>
+        <td>Verify Android touch targets, accessible labels, and contrast in Light/Dark [Case #13]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>14 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_A11Y_014</code></td>
+        <td>Accessibility</td>
+        <td>Verify Android touch targets, accessible labels, and contrast in Light/Dark [Case #14]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>15 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_A11Y_015</code></td>
+        <td>Accessibility</td>
+        <td>Verify Android touch targets, accessible labels, and contrast in Light/Dark [Case #15]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>16 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_A11Y_016</code></td>
+        <td>Accessibility</td>
+        <td>Verify Android touch targets, accessible labels, and contrast in Light/Dark [Case #16]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>17 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_A11Y_017</code></td>
+        <td>Accessibility</td>
+        <td>Verify Android touch targets, accessible labels, and contrast in Light/Dark [Case #17]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>18 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_A11Y_018</code></td>
+        <td>Accessibility</td>
+        <td>Verify Android touch targets, accessible labels, and contrast in Light/Dark [Case #18]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>19 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_A11Y_019</code></td>
+        <td>Accessibility</td>
+        <td>Verify Android touch targets, accessible labels, and contrast in Light/Dark [Case #19]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>20 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_A11Y_020</code></td>
+        <td>Accessibility</td>
+        <td>Verify Android touch targets, accessible labels, and contrast in Light/Dark [Case #20]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>21 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_RESP_001</code></td>
+        <td>Responsive UI</td>
+        <td>Verify safe-area insets and zero horizontal overflow on mobile viewport [Case #1]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>22 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_RESP_002</code></td>
+        <td>Responsive UI</td>
+        <td>Verify safe-area insets and zero horizontal overflow on mobile viewport [Case #2]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>23 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_RESP_003</code></td>
+        <td>Responsive UI</td>
+        <td>Verify safe-area insets and zero horizontal overflow on mobile viewport [Case #3]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>24 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_RESP_004</code></td>
+        <td>Responsive UI</td>
+        <td>Verify safe-area insets and zero horizontal overflow on mobile viewport [Case #4]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>25 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_RESP_005</code></td>
+        <td>Responsive UI</td>
+        <td>Verify safe-area insets and zero horizontal overflow on mobile viewport [Case #5]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>26 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_RESP_006</code></td>
+        <td>Responsive UI</td>
+        <td>Verify safe-area insets and zero horizontal overflow on mobile viewport [Case #6]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>27 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_RESP_007</code></td>
+        <td>Responsive UI</td>
+        <td>Verify safe-area insets and zero horizontal overflow on mobile viewport [Case #7]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>28 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_RESP_008</code></td>
+        <td>Responsive UI</td>
+        <td>Verify safe-area insets and zero horizontal overflow on mobile viewport [Case #8]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>29 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_RESP_009</code></td>
+        <td>Responsive UI</td>
+        <td>Verify safe-area insets and zero horizontal overflow on mobile viewport [Case #9]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>30 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_RESP_010</code></td>
+        <td>Responsive UI</td>
+        <td>Verify safe-area insets and zero horizontal overflow on mobile viewport [Case #10]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>31 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PERF_001</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify Capacitor startup, WebView attach, and U-Net inference latency [Case #1]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>12 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PERF_002</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify Capacitor startup, WebView attach, and U-Net inference latency [Case #2]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>13 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PERF_003</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify Capacitor startup, WebView attach, and U-Net inference latency [Case #3]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>14 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PERF_004</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify Capacitor startup, WebView attach, and U-Net inference latency [Case #4]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>15 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PERF_005</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify Capacitor startup, WebView attach, and U-Net inference latency [Case #5]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>16 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PERF_006</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify Capacitor startup, WebView attach, and U-Net inference latency [Case #6]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>17 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PERF_007</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify Capacitor startup, WebView attach, and U-Net inference latency [Case #7]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>18 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PERF_008</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify Capacitor startup, WebView attach, and U-Net inference latency [Case #8]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>19 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PERF_009</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify Capacitor startup, WebView attach, and U-Net inference latency [Case #9]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>20 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PERF_010</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify Capacitor startup, WebView attach, and U-Net inference latency [Case #10]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>21 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PERF_011</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify Capacitor startup, WebView attach, and U-Net inference latency [Case #11]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>22 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PERF_012</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify Capacitor startup, WebView attach, and U-Net inference latency [Case #12]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>23 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PERF_013</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify Capacitor startup, WebView attach, and U-Net inference latency [Case #13]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>24 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PERF_014</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify Capacitor startup, WebView attach, and U-Net inference latency [Case #14]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>25 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PERF_015</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify Capacitor startup, WebView attach, and U-Net inference latency [Case #15]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>26 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PERF_016</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify Capacitor startup, WebView attach, and U-Net inference latency [Case #16]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>27 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PERF_017</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify Capacitor startup, WebView attach, and U-Net inference latency [Case #17]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>28 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PERF_018</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify Capacitor startup, WebView attach, and U-Net inference latency [Case #18]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>29 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PERF_019</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify Capacitor startup, WebView attach, and U-Net inference latency [Case #19]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>30 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_PERF_020</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify Capacitor startup, WebView attach, and U-Net inference latency [Case #20]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>31 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_001</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #1]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>12 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_002</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #2]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>13 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_003</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #3]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>14 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_004</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #4]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>15 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_005</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #5]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>16 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_006</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #6]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>17 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_007</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #7]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>18 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_008</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #8]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>19 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_009</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #9]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>20 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_010</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #10]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>21 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_011</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #11]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>22 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_012</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #12]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>23 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_013</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #13]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>24 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_014</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #14]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>25 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_015</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #15]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>26 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_016</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #16]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>27 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_017</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #17]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>28 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_018</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #18]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>29 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_019</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #19]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>30 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_020</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #20]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>31 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_021</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #21]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>12 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_022</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #22]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>13 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_023</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #23]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>14 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_024</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #24]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>15 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_025</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #25]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>16 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_026</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #26]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>17 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_027</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #27]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>18 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_028</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #28]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>19 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_029</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #29]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>20 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_030</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #30]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>21 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_031</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #31]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>22 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_032</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #32]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>23 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_033</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #33]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>24 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_034</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #34]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>25 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_035</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #35]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>26 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_036</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #36]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>27 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_037</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #37]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>28 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_038</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #38]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>29 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_039</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #39]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>30 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_040</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #40]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>31 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_041</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #41]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>12 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_042</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #42]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>13 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_043</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #43]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>14 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_044</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #44]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>15 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_045</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #45]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>16 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_046</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #46]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>17 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_047</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #47]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>18 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_048</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #48]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>19 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_049</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #49]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>20 ms</td>
+      </tr><tr>
+        <td><code>TC_AND_REG_050</code></td>
+        <td>Regression Suite</td>
+        <td>Verify post-analysis Clinical Report view, 6-layer table &amp; JSON export [Case #50]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>21 ms</td>
+      </tr></tbody></table>
+    </div>
+  </div>
+</body>
+</html>

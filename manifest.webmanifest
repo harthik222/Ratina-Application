@@ -1,0 +1,10 @@
+{
+  "name": "RetinaOCT U-Net",
+  "short_name": "RetinaOCT",
+  "description": "Automated Retinal Layer Segmentation in OCT Images Using Enhanced Preprocessing and U-Net Architecture",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#070b14",
+  "theme_color": "#06b6d4",
+  "orientation": "any"
+}

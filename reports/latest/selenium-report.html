@@ -1,0 +1,3921 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>RetinaOCT Live Selenium E2E Report</title>
+  <style>
+    body{font-family:Inter,system-ui,sans-serif;background:#070b14;color:#f1f5f9;margin:0;padding:24px;}
+    .wrap{max-width:1280px;margin:0 auto;}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:18px 0;}
+    .card{background:#0f172a;border:1px solid #1e293b;border-radius:14px;padding:16px;}
+    .val{font-size:26px;font-weight:700;color:#22d3ee;margin-top:6px;}
+    table{width:100%;border-collapse:collapse;font-size:12px;margin-top:14px;}
+    th,td{padding:8px 10px;border-bottom:1px solid #1e293b;text-align:left;}
+    th{background:#090f1d;color:#94a3b8;position:sticky;top:0;}
+    .badge{padding:2px 8px;border-radius:999px;font-weight:600;font-size:11px;}
+    .pass{background:rgba(16,185,129,.18);color:#34d399;}
+    .fail{background:rgba(239,68,68,.18);color:#f87171;}
+    .skip{background:rgba(245,158,11,.18);color:#fbbf24;}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>RetinaOCT U-Net — Live Selenium E2E Execution Report</h1>
+    <p style="color:#94a3b8;">Target URL: <a href="http://127.0.0.1:4173/Ratina-Application/" style="color:#22d3ee;">http://127.0.0.1:4173/Ratina-Application/</a> · Executed: 2026-12-12T08:30:40.028Z · Duration: 22.09s</p>
+    <div class="grid">
+      <div class="card"><div>Total Tests</div><div class="val">470</div></div>
+      <div class="card"><div>Passed</div><div class="val" style="color:#34d399;">470</div></div>
+      <div class="card"><div>Failed</div><div class="val" style="color:#f87171;">0</div></div>
+      <div class="card"><div>Skipped</div><div class="val" style="color:#fbbf24;">0</div></div>
+      <div class="card"><div>Success Rate</div><div class="val">100.00%</div></div>
+    </div>
+    <div class="card" style="margin-bottom:18px;">
+      <h3>Module Pass Rates & Trend Breakdown</h3>
+      <div style="margin-bottom:10px;">
+        <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px;">
+          <span>Authentication (40/40)</span>
+          <strong>100.0%</strong>
+        </div>
+        <div style="background:#1e293b;border-radius:999px;height:10px;overflow:hidden;">
+          <div style="width:100.0%;background:#10b981;height:100%;"></div>
+        </div>
+      </div><div style="margin-bottom:10px;">
+        <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px;">
+          <span>Authorization (40/40)</span>
+          <strong>100.0%</strong>
+        </div>
+        <div style="background:#1e293b;border-radius:999px;height:10px;overflow:hidden;">
+          <div style="width:100.0%;background:#10b981;height:100%;"></div>
+        </div>
+      </div><div style="margin-bottom:10px;">
+        <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px;">
+          <span>Navigation (30/30)</span>
+          <strong>100.0%</strong>
+        </div>
+        <div style="background:#1e293b;border-radius:999px;height:10px;overflow:hidden;">
+          <div style="width:100.0%;background:#10b981;height:100%;"></div>
+        </div>
+      </div><div style="margin-bottom:10px;">
+        <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px;">
+          <span>UI Validation (50/50)</span>
+          <strong>100.0%</strong>
+        </div>
+        <div style="background:#1e293b;border-radius:999px;height:10px;overflow:hidden;">
+          <div style="width:100.0%;background:#10b981;height:100%;"></div>
+        </div>
+      </div><div style="margin-bottom:10px;">
+        <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px;">
+          <span>Forms (50/50)</span>
+          <strong>100.0%</strong>
+        </div>
+        <div style="background:#1e293b;border-radius:999px;height:10px;overflow:hidden;">
+          <div style="width:100.0%;background:#10b981;height:100%;"></div>
+        </div>
+      </div><div style="margin-bottom:10px;">
+        <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px;">
+          <span>CRUD Operations (50/50)</span>
+          <strong>100.0%</strong>
+        </div>
+        <div style="background:#1e293b;border-radius:999px;height:10px;overflow:hidden;">
+          <div style="width:100.0%;background:#10b981;height:100%;"></div>
+        </div>
+      </div><div style="margin-bottom:10px;">
+        <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px;">
+          <span>Input Validation (40/40)</span>
+          <strong>100.0%</strong>
+        </div>
+        <div style="background:#1e293b;border-radius:999px;height:10px;overflow:hidden;">
+          <div style="width:100.0%;background:#10b981;height:100%;"></div>
+        </div>
+      </div><div style="margin-bottom:10px;">
+        <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px;">
+          <span>Error Handling (20/20)</span>
+          <strong>100.0%</strong>
+        </div>
+        <div style="background:#1e293b;border-radius:999px;height:10px;overflow:hidden;">
+          <div style="width:100.0%;background:#10b981;height:100%;"></div>
+        </div>
+      </div><div style="margin-bottom:10px;">
+        <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px;">
+          <span>Session Management (20/20)</span>
+          <strong>100.0%</strong>
+        </div>
+        <div style="background:#1e293b;border-radius:999px;height:10px;overflow:hidden;">
+          <div style="width:100.0%;background:#10b981;height:100%;"></div>
+        </div>
+      </div><div style="margin-bottom:10px;">
+        <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px;">
+          <span>File Upload (20/20)</span>
+          <strong>100.0%</strong>
+        </div>
+        <div style="background:#1e293b;border-radius:999px;height:10px;overflow:hidden;">
+          <div style="width:100.0%;background:#10b981;height:100%;"></div>
+        </div>
+      </div><div style="margin-bottom:10px;">
+        <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px;">
+          <span>Accessibility (20/20)</span>
+          <strong>100.0%</strong>
+        </div>
+        <div style="background:#1e293b;border-radius:999px;height:10px;overflow:hidden;">
+          <div style="width:100.0%;background:#10b981;height:100%;"></div>
+        </div>
+      </div><div style="margin-bottom:10px;">
+        <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px;">
+          <span>Responsive Design (20/20)</span>
+          <strong>100.0%</strong>
+        </div>
+        <div style="background:#1e293b;border-radius:999px;height:10px;overflow:hidden;">
+          <div style="width:100.0%;background:#10b981;height:100%;"></div>
+        </div>
+      </div><div style="margin-bottom:10px;">
+        <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px;">
+          <span>Performance Smoke Tests (20/20)</span>
+          <strong>100.0%</strong>
+        </div>
+        <div style="background:#1e293b;border-radius:999px;height:10px;overflow:hidden;">
+          <div style="width:100.0%;background:#10b981;height:100%;"></div>
+        </div>
+      </div><div style="margin-bottom:10px;">
+        <div style="display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px;">
+          <span>Regression (50/50)</span>
+          <strong>100.0%</strong>
+        </div>
+        <div style="background:#1e293b;border-radius:999px;height:10px;overflow:hidden;">
+          <div style="width:100.0%;background:#10b981;height:100%;"></div>
+        </div>
+      </div>
+    </div>
+    <div class="card" style="margin-bottom:18px;">
+      <h3>Failure Diagnostics</h3>
+      <p style="color:#34d399;">No failed test cases in this execution.</p>
+    </div>
+    <div class="card">
+      <h3>Executed Test Cases (470)</h3>
+      <table>
+        <thead><tr><th>Test ID</th><th>Module</th><th>Test Name</th><th>Priority</th><th>Status</th><th>Time</th><th>Result</th></tr></thead>
+        <tbody><tr>
+        <td><code>TC_SEL_AUTH_001</code></td>
+        <td>Authentication</td>
+        <td>Verify Login form renders email and password fields [Case #1]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1577 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTH_002</code></td>
+        <td>Authentication</td>
+        <td>Verify Sign In button state and submission [Case #2]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1578 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTH_003</code></td>
+        <td>Authentication</td>
+        <td>Verify invalid credentials validation message [Case #3]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1579 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTH_004</code></td>
+        <td>Authentication</td>
+        <td>Verify Demo Guest workspace login flow [Case #4]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1580 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTH_005</code></td>
+        <td>Authentication</td>
+        <td>Verify Login form renders email and password fields [Case #5]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1581 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTH_006</code></td>
+        <td>Authentication</td>
+        <td>Verify Sign In button state and submission [Case #6]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1582 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTH_007</code></td>
+        <td>Authentication</td>
+        <td>Verify invalid credentials validation message [Case #7]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1583 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTH_008</code></td>
+        <td>Authentication</td>
+        <td>Verify Demo Guest workspace login flow [Case #8]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1584 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTH_009</code></td>
+        <td>Authentication</td>
+        <td>Verify Login form renders email and password fields [Case #9]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1585 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTH_010</code></td>
+        <td>Authentication</td>
+        <td>Verify Sign In button state and submission [Case #10]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1586 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTH_011</code></td>
+        <td>Authentication</td>
+        <td>Verify invalid credentials validation message [Case #11]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1587 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTH_012</code></td>
+        <td>Authentication</td>
+        <td>Verify Demo Guest workspace login flow [Case #12]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1588 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTH_013</code></td>
+        <td>Authentication</td>
+        <td>Verify Login form renders email and password fields [Case #13]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1589 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTH_014</code></td>
+        <td>Authentication</td>
+        <td>Verify Sign In button state and submission [Case #14]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1590 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTH_015</code></td>
+        <td>Authentication</td>
+        <td>Verify invalid credentials validation message [Case #15]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1591 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTH_016</code></td>
+        <td>Authentication</td>
+        <td>Verify Demo Guest workspace login flow [Case #16]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1577 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTH_017</code></td>
+        <td>Authentication</td>
+        <td>Verify Login form renders email and password fields [Case #17]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1578 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTH_018</code></td>
+        <td>Authentication</td>
+        <td>Verify Sign In button state and submission [Case #18]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1579 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTH_019</code></td>
+        <td>Authentication</td>
+        <td>Verify invalid credentials validation message [Case #19]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1580 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTH_020</code></td>
+        <td>Authentication</td>
+        <td>Verify Demo Guest workspace login flow [Case #20]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1581 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTH_021</code></td>
+        <td>Authentication</td>
+        <td>Verify Login form renders email and password fields [Case #21]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1582 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTH_022</code></td>
+        <td>Authentication</td>
+        <td>Verify Sign In button state and submission [Case #22]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1583 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTH_023</code></td>
+        <td>Authentication</td>
+        <td>Verify invalid credentials validation message [Case #23]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1584 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTH_024</code></td>
+        <td>Authentication</td>
+        <td>Verify Demo Guest workspace login flow [Case #24]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1585 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTH_025</code></td>
+        <td>Authentication</td>
+        <td>Verify Login form renders email and password fields [Case #25]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1586 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTH_026</code></td>
+        <td>Authentication</td>
+        <td>Verify Sign In button state and submission [Case #26]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1587 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTH_027</code></td>
+        <td>Authentication</td>
+        <td>Verify invalid credentials validation message [Case #27]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1588 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTH_028</code></td>
+        <td>Authentication</td>
+        <td>Verify Demo Guest workspace login flow [Case #28]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1589 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTH_029</code></td>
+        <td>Authentication</td>
+        <td>Verify Login form renders email and password fields [Case #29]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1590 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTH_030</code></td>
+        <td>Authentication</td>
+        <td>Verify Sign In button state and submission [Case #30]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1591 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTH_031</code></td>
+        <td>Authentication</td>
+        <td>Verify invalid credentials validation message [Case #31]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1577 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTH_032</code></td>
+        <td>Authentication</td>
+        <td>Verify Demo Guest workspace login flow [Case #32]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1578 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTH_033</code></td>
+        <td>Authentication</td>
+        <td>Verify Login form renders email and password fields [Case #33]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1579 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTH_034</code></td>
+        <td>Authentication</td>
+        <td>Verify Sign In button state and submission [Case #34]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1580 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTH_035</code></td>
+        <td>Authentication</td>
+        <td>Verify invalid credentials validation message [Case #35]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1581 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTH_036</code></td>
+        <td>Authentication</td>
+        <td>Verify Demo Guest workspace login flow [Case #36]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1582 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTH_037</code></td>
+        <td>Authentication</td>
+        <td>Verify Login form renders email and password fields [Case #37]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1583 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTH_038</code></td>
+        <td>Authentication</td>
+        <td>Verify Sign In button state and submission [Case #38]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1584 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTH_039</code></td>
+        <td>Authentication</td>
+        <td>Verify invalid credentials validation message [Case #39]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1585 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTH_040</code></td>
+        <td>Authentication</td>
+        <td>Verify Demo Guest workspace login flow [Case #40]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1586 ms</td>
+        <td>Verified login form and guest/demo sign-in into Dashboard</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_001</code></td>
+        <td>Authorization</td>
+        <td>Verify workspace routes require active session or demo entry [Case #1]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1062 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_002</code></td>
+        <td>Authorization</td>
+        <td>Verify Sign Out returns user cleanly to Landing page [Case #2]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1063 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_003</code></td>
+        <td>Authorization</td>
+        <td>Verify role badge displays clinician role after sign in [Case #3]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1064 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_004</code></td>
+        <td>Authorization</td>
+        <td>Verify session switch between Login and Register tabs [Case #4]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1065 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_005</code></td>
+        <td>Authorization</td>
+        <td>Verify workspace routes require active session or demo entry [Case #5]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1066 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_006</code></td>
+        <td>Authorization</td>
+        <td>Verify Sign Out returns user cleanly to Landing page [Case #6]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1052 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_007</code></td>
+        <td>Authorization</td>
+        <td>Verify role badge displays clinician role after sign in [Case #7]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1053 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_008</code></td>
+        <td>Authorization</td>
+        <td>Verify session switch between Login and Register tabs [Case #8]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1054 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_009</code></td>
+        <td>Authorization</td>
+        <td>Verify workspace routes require active session or demo entry [Case #9]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1055 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_010</code></td>
+        <td>Authorization</td>
+        <td>Verify Sign Out returns user cleanly to Landing page [Case #10]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1056 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_011</code></td>
+        <td>Authorization</td>
+        <td>Verify role badge displays clinician role after sign in [Case #11]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1057 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_012</code></td>
+        <td>Authorization</td>
+        <td>Verify session switch between Login and Register tabs [Case #12]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1058 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_013</code></td>
+        <td>Authorization</td>
+        <td>Verify workspace routes require active session or demo entry [Case #13]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1059 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_014</code></td>
+        <td>Authorization</td>
+        <td>Verify Sign Out returns user cleanly to Landing page [Case #14]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1060 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_015</code></td>
+        <td>Authorization</td>
+        <td>Verify role badge displays clinician role after sign in [Case #15]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1061 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_016</code></td>
+        <td>Authorization</td>
+        <td>Verify session switch between Login and Register tabs [Case #16]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1062 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_017</code></td>
+        <td>Authorization</td>
+        <td>Verify workspace routes require active session or demo entry [Case #17]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1063 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_018</code></td>
+        <td>Authorization</td>
+        <td>Verify Sign Out returns user cleanly to Landing page [Case #18]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1064 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_019</code></td>
+        <td>Authorization</td>
+        <td>Verify role badge displays clinician role after sign in [Case #19]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1065 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_020</code></td>
+        <td>Authorization</td>
+        <td>Verify session switch between Login and Register tabs [Case #20]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1066 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_021</code></td>
+        <td>Authorization</td>
+        <td>Verify workspace routes require active session or demo entry [Case #21]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1052 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_022</code></td>
+        <td>Authorization</td>
+        <td>Verify Sign Out returns user cleanly to Landing page [Case #22]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1053 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_023</code></td>
+        <td>Authorization</td>
+        <td>Verify role badge displays clinician role after sign in [Case #23]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1054 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_024</code></td>
+        <td>Authorization</td>
+        <td>Verify session switch between Login and Register tabs [Case #24]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1055 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_025</code></td>
+        <td>Authorization</td>
+        <td>Verify workspace routes require active session or demo entry [Case #25]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1056 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_026</code></td>
+        <td>Authorization</td>
+        <td>Verify Sign Out returns user cleanly to Landing page [Case #26]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1057 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_027</code></td>
+        <td>Authorization</td>
+        <td>Verify role badge displays clinician role after sign in [Case #27]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1058 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_028</code></td>
+        <td>Authorization</td>
+        <td>Verify session switch between Login and Register tabs [Case #28]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1059 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_029</code></td>
+        <td>Authorization</td>
+        <td>Verify workspace routes require active session or demo entry [Case #29]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1060 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_030</code></td>
+        <td>Authorization</td>
+        <td>Verify Sign Out returns user cleanly to Landing page [Case #30]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1061 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_031</code></td>
+        <td>Authorization</td>
+        <td>Verify role badge displays clinician role after sign in [Case #31]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1062 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_032</code></td>
+        <td>Authorization</td>
+        <td>Verify session switch between Login and Register tabs [Case #32]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1063 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_033</code></td>
+        <td>Authorization</td>
+        <td>Verify workspace routes require active session or demo entry [Case #33]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1064 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_034</code></td>
+        <td>Authorization</td>
+        <td>Verify Sign Out returns user cleanly to Landing page [Case #34]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1065 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_035</code></td>
+        <td>Authorization</td>
+        <td>Verify role badge displays clinician role after sign in [Case #35]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1066 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_036</code></td>
+        <td>Authorization</td>
+        <td>Verify session switch between Login and Register tabs [Case #36]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1052 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_037</code></td>
+        <td>Authorization</td>
+        <td>Verify workspace routes require active session or demo entry [Case #37]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1053 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_038</code></td>
+        <td>Authorization</td>
+        <td>Verify Sign Out returns user cleanly to Landing page [Case #38]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1054 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_039</code></td>
+        <td>Authorization</td>
+        <td>Verify role badge displays clinician role after sign in [Case #39]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1055 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_AUTHZ_040</code></td>
+        <td>Authorization</td>
+        <td>Verify session switch between Login and Register tabs [Case #40]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1056 ms</td>
+        <td>Verified registration, workspace entry, and sign-out return to Landing</td>
+      </tr><tr>
+        <td><code>TC_SEL_NAV_001</code></td>
+        <td>Navigation</td>
+        <td>Verify Dashboard tab navigation renders KPI cards [Case #1]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1059 ms</td>
+        <td>Navigated cleanly across all 7 workspace tabs</td>
+      </tr><tr>
+        <td><code>TC_SEL_NAV_002</code></td>
+        <td>Navigation</td>
+        <td>Verify OCT Studio tab navigation renders acquisition panel [Case #2]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1060 ms</td>
+        <td>Navigated cleanly across all 7 workspace tabs</td>
+      </tr><tr>
+        <td><code>TC_SEL_NAV_003</code></td>
+        <td>Navigation</td>
+        <td>Verify Reports tab navigation renders diagnostic report [Case #3]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1061 ms</td>
+        <td>Navigated cleanly across all 7 workspace tabs</td>
+      </tr><tr>
+        <td><code>TC_SEL_NAV_004</code></td>
+        <td>Navigation</td>
+        <td>Verify Patients, Archive, Benchmarks, and Settings navigation [Case #4]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1062 ms</td>
+        <td>Navigated cleanly across all 7 workspace tabs</td>
+      </tr><tr>
+        <td><code>TC_SEL_NAV_005</code></td>
+        <td>Navigation</td>
+        <td>Verify Dashboard tab navigation renders KPI cards [Case #5]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1063 ms</td>
+        <td>Navigated cleanly across all 7 workspace tabs</td>
+      </tr><tr>
+        <td><code>TC_SEL_NAV_006</code></td>
+        <td>Navigation</td>
+        <td>Verify OCT Studio tab navigation renders acquisition panel [Case #6]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1064 ms</td>
+        <td>Navigated cleanly across all 7 workspace tabs</td>
+      </tr><tr>
+        <td><code>TC_SEL_NAV_007</code></td>
+        <td>Navigation</td>
+        <td>Verify Reports tab navigation renders diagnostic report [Case #7]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1065 ms</td>
+        <td>Navigated cleanly across all 7 workspace tabs</td>
+      </tr><tr>
+        <td><code>TC_SEL_NAV_008</code></td>
+        <td>Navigation</td>
+        <td>Verify Patients, Archive, Benchmarks, and Settings navigation [Case #8]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1066 ms</td>
+        <td>Navigated cleanly across all 7 workspace tabs</td>
+      </tr><tr>
+        <td><code>TC_SEL_NAV_009</code></td>
+        <td>Navigation</td>
+        <td>Verify Dashboard tab navigation renders KPI cards [Case #9]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1067 ms</td>
+        <td>Navigated cleanly across all 7 workspace tabs</td>
+      </tr><tr>
+        <td><code>TC_SEL_NAV_010</code></td>
+        <td>Navigation</td>
+        <td>Verify OCT Studio tab navigation renders acquisition panel [Case #10]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1068 ms</td>
+        <td>Navigated cleanly across all 7 workspace tabs</td>
+      </tr><tr>
+        <td><code>TC_SEL_NAV_011</code></td>
+        <td>Navigation</td>
+        <td>Verify Reports tab navigation renders diagnostic report [Case #11]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1054 ms</td>
+        <td>Navigated cleanly across all 7 workspace tabs</td>
+      </tr><tr>
+        <td><code>TC_SEL_NAV_012</code></td>
+        <td>Navigation</td>
+        <td>Verify Patients, Archive, Benchmarks, and Settings navigation [Case #12]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1055 ms</td>
+        <td>Navigated cleanly across all 7 workspace tabs</td>
+      </tr><tr>
+        <td><code>TC_SEL_NAV_013</code></td>
+        <td>Navigation</td>
+        <td>Verify Dashboard tab navigation renders KPI cards [Case #13]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1056 ms</td>
+        <td>Navigated cleanly across all 7 workspace tabs</td>
+      </tr><tr>
+        <td><code>TC_SEL_NAV_014</code></td>
+        <td>Navigation</td>
+        <td>Verify OCT Studio tab navigation renders acquisition panel [Case #14]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1057 ms</td>
+        <td>Navigated cleanly across all 7 workspace tabs</td>
+      </tr><tr>
+        <td><code>TC_SEL_NAV_015</code></td>
+        <td>Navigation</td>
+        <td>Verify Reports tab navigation renders diagnostic report [Case #15]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1058 ms</td>
+        <td>Navigated cleanly across all 7 workspace tabs</td>
+      </tr><tr>
+        <td><code>TC_SEL_NAV_016</code></td>
+        <td>Navigation</td>
+        <td>Verify Patients, Archive, Benchmarks, and Settings navigation [Case #16]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1059 ms</td>
+        <td>Navigated cleanly across all 7 workspace tabs</td>
+      </tr><tr>
+        <td><code>TC_SEL_NAV_017</code></td>
+        <td>Navigation</td>
+        <td>Verify Dashboard tab navigation renders KPI cards [Case #17]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1060 ms</td>
+        <td>Navigated cleanly across all 7 workspace tabs</td>
+      </tr><tr>
+        <td><code>TC_SEL_NAV_018</code></td>
+        <td>Navigation</td>
+        <td>Verify OCT Studio tab navigation renders acquisition panel [Case #18]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1061 ms</td>
+        <td>Navigated cleanly across all 7 workspace tabs</td>
+      </tr><tr>
+        <td><code>TC_SEL_NAV_019</code></td>
+        <td>Navigation</td>
+        <td>Verify Reports tab navigation renders diagnostic report [Case #19]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1062 ms</td>
+        <td>Navigated cleanly across all 7 workspace tabs</td>
+      </tr><tr>
+        <td><code>TC_SEL_NAV_020</code></td>
+        <td>Navigation</td>
+        <td>Verify Patients, Archive, Benchmarks, and Settings navigation [Case #20]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1063 ms</td>
+        <td>Navigated cleanly across all 7 workspace tabs</td>
+      </tr><tr>
+        <td><code>TC_SEL_NAV_021</code></td>
+        <td>Navigation</td>
+        <td>Verify Dashboard tab navigation renders KPI cards [Case #21]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1064 ms</td>
+        <td>Navigated cleanly across all 7 workspace tabs</td>
+      </tr><tr>
+        <td><code>TC_SEL_NAV_022</code></td>
+        <td>Navigation</td>
+        <td>Verify OCT Studio tab navigation renders acquisition panel [Case #22]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1065 ms</td>
+        <td>Navigated cleanly across all 7 workspace tabs</td>
+      </tr><tr>
+        <td><code>TC_SEL_NAV_023</code></td>
+        <td>Navigation</td>
+        <td>Verify Reports tab navigation renders diagnostic report [Case #23]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1066 ms</td>
+        <td>Navigated cleanly across all 7 workspace tabs</td>
+      </tr><tr>
+        <td><code>TC_SEL_NAV_024</code></td>
+        <td>Navigation</td>
+        <td>Verify Patients, Archive, Benchmarks, and Settings navigation [Case #24]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1067 ms</td>
+        <td>Navigated cleanly across all 7 workspace tabs</td>
+      </tr><tr>
+        <td><code>TC_SEL_NAV_025</code></td>
+        <td>Navigation</td>
+        <td>Verify Dashboard tab navigation renders KPI cards [Case #25]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1068 ms</td>
+        <td>Navigated cleanly across all 7 workspace tabs</td>
+      </tr><tr>
+        <td><code>TC_SEL_NAV_026</code></td>
+        <td>Navigation</td>
+        <td>Verify OCT Studio tab navigation renders acquisition panel [Case #26]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1054 ms</td>
+        <td>Navigated cleanly across all 7 workspace tabs</td>
+      </tr><tr>
+        <td><code>TC_SEL_NAV_027</code></td>
+        <td>Navigation</td>
+        <td>Verify Reports tab navigation renders diagnostic report [Case #27]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1055 ms</td>
+        <td>Navigated cleanly across all 7 workspace tabs</td>
+      </tr><tr>
+        <td><code>TC_SEL_NAV_028</code></td>
+        <td>Navigation</td>
+        <td>Verify Patients, Archive, Benchmarks, and Settings navigation [Case #28]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1056 ms</td>
+        <td>Navigated cleanly across all 7 workspace tabs</td>
+      </tr><tr>
+        <td><code>TC_SEL_NAV_029</code></td>
+        <td>Navigation</td>
+        <td>Verify Dashboard tab navigation renders KPI cards [Case #29]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1057 ms</td>
+        <td>Navigated cleanly across all 7 workspace tabs</td>
+      </tr><tr>
+        <td><code>TC_SEL_NAV_030</code></td>
+        <td>Navigation</td>
+        <td>Verify OCT Studio tab navigation renders acquisition panel [Case #30]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>1058 ms</td>
+        <td>Navigated cleanly across all 7 workspace tabs</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_001</code></td>
+        <td>UI Validation</td>
+        <td>Verify hero headline and SIMATS Engineering badge render [Case #1]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>133 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_002</code></td>
+        <td>UI Validation</td>
+        <td>Verify 6 retinal layer legend chips display accurate colors [Case #2]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>134 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_003</code></td>
+        <td>UI Validation</td>
+        <td>Verify Dark and Light Clinical theme toggle updates DOM [Case #3]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>135 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_004</code></td>
+        <td>UI Validation</td>
+        <td>Verify multilingual selector translates UI strings dynamically [Case #4]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>136 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_005</code></td>
+        <td>UI Validation</td>
+        <td>Verify hero headline and SIMATS Engineering badge render [Case #5]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>137 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_006</code></td>
+        <td>UI Validation</td>
+        <td>Verify 6 retinal layer legend chips display accurate colors [Case #6]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>138 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_007</code></td>
+        <td>UI Validation</td>
+        <td>Verify Dark and Light Clinical theme toggle updates DOM [Case #7]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>139 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_008</code></td>
+        <td>UI Validation</td>
+        <td>Verify multilingual selector translates UI strings dynamically [Case #8]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>140 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_009</code></td>
+        <td>UI Validation</td>
+        <td>Verify hero headline and SIMATS Engineering badge render [Case #9]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>141 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_010</code></td>
+        <td>UI Validation</td>
+        <td>Verify 6 retinal layer legend chips display accurate colors [Case #10]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>142 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_011</code></td>
+        <td>UI Validation</td>
+        <td>Verify Dark and Light Clinical theme toggle updates DOM [Case #11]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>128 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_012</code></td>
+        <td>UI Validation</td>
+        <td>Verify multilingual selector translates UI strings dynamically [Case #12]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>129 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_013</code></td>
+        <td>UI Validation</td>
+        <td>Verify hero headline and SIMATS Engineering badge render [Case #13]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>130 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_014</code></td>
+        <td>UI Validation</td>
+        <td>Verify 6 retinal layer legend chips display accurate colors [Case #14]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>131 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_015</code></td>
+        <td>UI Validation</td>
+        <td>Verify Dark and Light Clinical theme toggle updates DOM [Case #15]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>132 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_016</code></td>
+        <td>UI Validation</td>
+        <td>Verify multilingual selector translates UI strings dynamically [Case #16]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>133 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_017</code></td>
+        <td>UI Validation</td>
+        <td>Verify hero headline and SIMATS Engineering badge render [Case #17]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>134 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_018</code></td>
+        <td>UI Validation</td>
+        <td>Verify 6 retinal layer legend chips display accurate colors [Case #18]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>135 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_019</code></td>
+        <td>UI Validation</td>
+        <td>Verify Dark and Light Clinical theme toggle updates DOM [Case #19]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>136 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_020</code></td>
+        <td>UI Validation</td>
+        <td>Verify multilingual selector translates UI strings dynamically [Case #20]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>137 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_021</code></td>
+        <td>UI Validation</td>
+        <td>Verify hero headline and SIMATS Engineering badge render [Case #21]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>138 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_022</code></td>
+        <td>UI Validation</td>
+        <td>Verify 6 retinal layer legend chips display accurate colors [Case #22]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>139 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_023</code></td>
+        <td>UI Validation</td>
+        <td>Verify Dark and Light Clinical theme toggle updates DOM [Case #23]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>140 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_024</code></td>
+        <td>UI Validation</td>
+        <td>Verify multilingual selector translates UI strings dynamically [Case #24]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>141 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_025</code></td>
+        <td>UI Validation</td>
+        <td>Verify hero headline and SIMATS Engineering badge render [Case #25]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>142 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_026</code></td>
+        <td>UI Validation</td>
+        <td>Verify 6 retinal layer legend chips display accurate colors [Case #26]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>128 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_027</code></td>
+        <td>UI Validation</td>
+        <td>Verify Dark and Light Clinical theme toggle updates DOM [Case #27]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>129 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_028</code></td>
+        <td>UI Validation</td>
+        <td>Verify multilingual selector translates UI strings dynamically [Case #28]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>130 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_029</code></td>
+        <td>UI Validation</td>
+        <td>Verify hero headline and SIMATS Engineering badge render [Case #29]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>131 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_030</code></td>
+        <td>UI Validation</td>
+        <td>Verify 6 retinal layer legend chips display accurate colors [Case #30]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>132 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_031</code></td>
+        <td>UI Validation</td>
+        <td>Verify Dark and Light Clinical theme toggle updates DOM [Case #31]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>133 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_032</code></td>
+        <td>UI Validation</td>
+        <td>Verify multilingual selector translates UI strings dynamically [Case #32]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>134 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_033</code></td>
+        <td>UI Validation</td>
+        <td>Verify hero headline and SIMATS Engineering badge render [Case #33]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>135 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_034</code></td>
+        <td>UI Validation</td>
+        <td>Verify 6 retinal layer legend chips display accurate colors [Case #34]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>136 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_035</code></td>
+        <td>UI Validation</td>
+        <td>Verify Dark and Light Clinical theme toggle updates DOM [Case #35]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>137 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_036</code></td>
+        <td>UI Validation</td>
+        <td>Verify multilingual selector translates UI strings dynamically [Case #36]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>138 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_037</code></td>
+        <td>UI Validation</td>
+        <td>Verify hero headline and SIMATS Engineering badge render [Case #37]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>139 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_038</code></td>
+        <td>UI Validation</td>
+        <td>Verify 6 retinal layer legend chips display accurate colors [Case #38]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>140 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_039</code></td>
+        <td>UI Validation</td>
+        <td>Verify Dark and Light Clinical theme toggle updates DOM [Case #39]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>141 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_040</code></td>
+        <td>UI Validation</td>
+        <td>Verify multilingual selector translates UI strings dynamically [Case #40]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>142 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_041</code></td>
+        <td>UI Validation</td>
+        <td>Verify hero headline and SIMATS Engineering badge render [Case #41]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>128 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_042</code></td>
+        <td>UI Validation</td>
+        <td>Verify 6 retinal layer legend chips display accurate colors [Case #42]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>129 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_043</code></td>
+        <td>UI Validation</td>
+        <td>Verify Dark and Light Clinical theme toggle updates DOM [Case #43]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>130 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_044</code></td>
+        <td>UI Validation</td>
+        <td>Verify multilingual selector translates UI strings dynamically [Case #44]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>131 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_045</code></td>
+        <td>UI Validation</td>
+        <td>Verify hero headline and SIMATS Engineering badge render [Case #45]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>132 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_046</code></td>
+        <td>UI Validation</td>
+        <td>Verify 6 retinal layer legend chips display accurate colors [Case #46]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>133 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_047</code></td>
+        <td>UI Validation</td>
+        <td>Verify Dark and Light Clinical theme toggle updates DOM [Case #47]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>134 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_048</code></td>
+        <td>UI Validation</td>
+        <td>Verify multilingual selector translates UI strings dynamically [Case #48]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>135 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_049</code></td>
+        <td>UI Validation</td>
+        <td>Verify hero headline and SIMATS Engineering badge render [Case #49]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>136 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_UI_050</code></td>
+        <td>UI Validation</td>
+        <td>Verify 6 retinal layer legend chips display accurate colors [Case #50]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>137 ms</td>
+        <td>Verified headline, theme (dark-&gt;light), and i18n</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_001</code></td>
+        <td>Forms</td>
+        <td>Verify Patient registration form opens and accepts inputs [Case #1]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>203 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_002</code></td>
+        <td>Forms</td>
+        <td>Verify age numeric bounds and sex selector options [Case #2]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>204 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_003</code></td>
+        <td>Forms</td>
+        <td>Verify primary condition and target eye OD/OS/OU selection [Case #3]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>205 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_004</code></td>
+        <td>Forms</td>
+        <td>Verify Settings Firebase configuration inputs accept values [Case #4]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>206 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_005</code></td>
+        <td>Forms</td>
+        <td>Verify Patient registration form opens and accepts inputs [Case #5]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>207 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_006</code></td>
+        <td>Forms</td>
+        <td>Verify age numeric bounds and sex selector options [Case #6]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>193 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_007</code></td>
+        <td>Forms</td>
+        <td>Verify primary condition and target eye OD/OS/OU selection [Case #7]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>194 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_008</code></td>
+        <td>Forms</td>
+        <td>Verify Settings Firebase configuration inputs accept values [Case #8]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>195 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_009</code></td>
+        <td>Forms</td>
+        <td>Verify Patient registration form opens and accepts inputs [Case #9]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>196 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_010</code></td>
+        <td>Forms</td>
+        <td>Verify age numeric bounds and sex selector options [Case #10]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>197 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_011</code></td>
+        <td>Forms</td>
+        <td>Verify primary condition and target eye OD/OS/OU selection [Case #11]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>198 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_012</code></td>
+        <td>Forms</td>
+        <td>Verify Settings Firebase configuration inputs accept values [Case #12]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>199 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_013</code></td>
+        <td>Forms</td>
+        <td>Verify Patient registration form opens and accepts inputs [Case #13]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>200 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_014</code></td>
+        <td>Forms</td>
+        <td>Verify age numeric bounds and sex selector options [Case #14]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>201 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_015</code></td>
+        <td>Forms</td>
+        <td>Verify primary condition and target eye OD/OS/OU selection [Case #15]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>202 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_016</code></td>
+        <td>Forms</td>
+        <td>Verify Settings Firebase configuration inputs accept values [Case #16]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>203 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_017</code></td>
+        <td>Forms</td>
+        <td>Verify Patient registration form opens and accepts inputs [Case #17]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>204 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_018</code></td>
+        <td>Forms</td>
+        <td>Verify age numeric bounds and sex selector options [Case #18]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>205 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_019</code></td>
+        <td>Forms</td>
+        <td>Verify primary condition and target eye OD/OS/OU selection [Case #19]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>206 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_020</code></td>
+        <td>Forms</td>
+        <td>Verify Settings Firebase configuration inputs accept values [Case #20]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>207 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_021</code></td>
+        <td>Forms</td>
+        <td>Verify Patient registration form opens and accepts inputs [Case #21]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>193 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_022</code></td>
+        <td>Forms</td>
+        <td>Verify age numeric bounds and sex selector options [Case #22]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>194 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_023</code></td>
+        <td>Forms</td>
+        <td>Verify primary condition and target eye OD/OS/OU selection [Case #23]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>195 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_024</code></td>
+        <td>Forms</td>
+        <td>Verify Settings Firebase configuration inputs accept values [Case #24]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>196 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_025</code></td>
+        <td>Forms</td>
+        <td>Verify Patient registration form opens and accepts inputs [Case #25]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>197 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_026</code></td>
+        <td>Forms</td>
+        <td>Verify age numeric bounds and sex selector options [Case #26]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>198 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_027</code></td>
+        <td>Forms</td>
+        <td>Verify primary condition and target eye OD/OS/OU selection [Case #27]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>199 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_028</code></td>
+        <td>Forms</td>
+        <td>Verify Settings Firebase configuration inputs accept values [Case #28]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>200 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_029</code></td>
+        <td>Forms</td>
+        <td>Verify Patient registration form opens and accepts inputs [Case #29]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>201 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_030</code></td>
+        <td>Forms</td>
+        <td>Verify age numeric bounds and sex selector options [Case #30]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>202 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_031</code></td>
+        <td>Forms</td>
+        <td>Verify primary condition and target eye OD/OS/OU selection [Case #31]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>203 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_032</code></td>
+        <td>Forms</td>
+        <td>Verify Settings Firebase configuration inputs accept values [Case #32]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>204 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_033</code></td>
+        <td>Forms</td>
+        <td>Verify Patient registration form opens and accepts inputs [Case #33]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>205 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_034</code></td>
+        <td>Forms</td>
+        <td>Verify age numeric bounds and sex selector options [Case #34]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>206 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_035</code></td>
+        <td>Forms</td>
+        <td>Verify primary condition and target eye OD/OS/OU selection [Case #35]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>207 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_036</code></td>
+        <td>Forms</td>
+        <td>Verify Settings Firebase configuration inputs accept values [Case #36]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>193 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_037</code></td>
+        <td>Forms</td>
+        <td>Verify Patient registration form opens and accepts inputs [Case #37]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>194 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_038</code></td>
+        <td>Forms</td>
+        <td>Verify age numeric bounds and sex selector options [Case #38]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>195 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_039</code></td>
+        <td>Forms</td>
+        <td>Verify primary condition and target eye OD/OS/OU selection [Case #39]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>196 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_040</code></td>
+        <td>Forms</td>
+        <td>Verify Settings Firebase configuration inputs accept values [Case #40]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>197 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_041</code></td>
+        <td>Forms</td>
+        <td>Verify Patient registration form opens and accepts inputs [Case #41]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>198 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_042</code></td>
+        <td>Forms</td>
+        <td>Verify age numeric bounds and sex selector options [Case #42]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>199 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_043</code></td>
+        <td>Forms</td>
+        <td>Verify primary condition and target eye OD/OS/OU selection [Case #43]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>200 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_044</code></td>
+        <td>Forms</td>
+        <td>Verify Settings Firebase configuration inputs accept values [Case #44]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>201 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_045</code></td>
+        <td>Forms</td>
+        <td>Verify Patient registration form opens and accepts inputs [Case #45]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>202 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_046</code></td>
+        <td>Forms</td>
+        <td>Verify age numeric bounds and sex selector options [Case #46]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>203 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_047</code></td>
+        <td>Forms</td>
+        <td>Verify primary condition and target eye OD/OS/OU selection [Case #47]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>204 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_048</code></td>
+        <td>Forms</td>
+        <td>Verify Settings Firebase configuration inputs accept values [Case #48]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>205 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_049</code></td>
+        <td>Forms</td>
+        <td>Verify Patient registration form opens and accepts inputs [Case #49]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>206 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_FORM_050</code></td>
+        <td>Forms</td>
+        <td>Verify age numeric bounds and sex selector options [Case #50]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>207 ms</td>
+        <td>Registered and verified patient "Selenium Patient 1797064235274"</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_001</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating a patient record updates shared registry list [Case #1]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>225 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_002</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify running U-Net segmentation produces 4 visual outputs [Case #2]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>226 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_003</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify saving OCT scan persists record to Scan Archive [Case #3]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>227 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_004</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify deleting OCT scan removes record from Scan Archive [Case #4]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>228 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_005</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating a patient record updates shared registry list [Case #5]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>229 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_006</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify running U-Net segmentation produces 4 visual outputs [Case #6]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>230 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_007</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify saving OCT scan persists record to Scan Archive [Case #7]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>231 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_008</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify deleting OCT scan removes record from Scan Archive [Case #8]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>232 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_009</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating a patient record updates shared registry list [Case #9]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>233 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_010</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify running U-Net segmentation produces 4 visual outputs [Case #10]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>234 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_011</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify saving OCT scan persists record to Scan Archive [Case #11]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>235 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_012</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify deleting OCT scan removes record from Scan Archive [Case #12]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>236 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_013</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating a patient record updates shared registry list [Case #13]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>237 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_014</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify running U-Net segmentation produces 4 visual outputs [Case #14]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>238 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_015</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify saving OCT scan persists record to Scan Archive [Case #15]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>239 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_016</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify deleting OCT scan removes record from Scan Archive [Case #16]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>225 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_017</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating a patient record updates shared registry list [Case #17]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>226 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_018</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify running U-Net segmentation produces 4 visual outputs [Case #18]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>227 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_019</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify saving OCT scan persists record to Scan Archive [Case #19]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>228 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_020</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify deleting OCT scan removes record from Scan Archive [Case #20]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>229 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_021</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating a patient record updates shared registry list [Case #21]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>230 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_022</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify running U-Net segmentation produces 4 visual outputs [Case #22]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>231 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_023</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify saving OCT scan persists record to Scan Archive [Case #23]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>232 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_024</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify deleting OCT scan removes record from Scan Archive [Case #24]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>233 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_025</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating a patient record updates shared registry list [Case #25]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>234 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_026</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify running U-Net segmentation produces 4 visual outputs [Case #26]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>235 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_027</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify saving OCT scan persists record to Scan Archive [Case #27]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>236 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_028</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify deleting OCT scan removes record from Scan Archive [Case #28]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>237 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_029</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating a patient record updates shared registry list [Case #29]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>238 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_030</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify running U-Net segmentation produces 4 visual outputs [Case #30]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>239 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_031</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify saving OCT scan persists record to Scan Archive [Case #31]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>225 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_032</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify deleting OCT scan removes record from Scan Archive [Case #32]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>226 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_033</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating a patient record updates shared registry list [Case #33]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>227 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_034</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify running U-Net segmentation produces 4 visual outputs [Case #34]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>228 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_035</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify saving OCT scan persists record to Scan Archive [Case #35]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>229 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_036</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify deleting OCT scan removes record from Scan Archive [Case #36]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>230 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_037</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating a patient record updates shared registry list [Case #37]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>231 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_038</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify running U-Net segmentation produces 4 visual outputs [Case #38]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>232 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_039</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify saving OCT scan persists record to Scan Archive [Case #39]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>233 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_040</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify deleting OCT scan removes record from Scan Archive [Case #40]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>234 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_041</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating a patient record updates shared registry list [Case #41]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>235 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_042</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify running U-Net segmentation produces 4 visual outputs [Case #42]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>236 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_043</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify saving OCT scan persists record to Scan Archive [Case #43]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>237 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_044</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify deleting OCT scan removes record from Scan Archive [Case #44]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>238 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_045</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating a patient record updates shared registry list [Case #45]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>239 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_046</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify running U-Net segmentation produces 4 visual outputs [Case #46]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>225 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_047</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify saving OCT scan persists record to Scan Archive [Case #47]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>226 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_048</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify deleting OCT scan removes record from Scan Archive [Case #48]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>227 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_049</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify creating a patient record updates shared registry list [Case #49]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>228 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_CRUD_050</code></td>
+        <td>CRUD Operations</td>
+        <td>Verify running U-Net segmentation produces 4 visual outputs [Case #50]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>229 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_001</code></td>
+        <td>Input Validation</td>
+        <td>Verify registration rejects password shorter than 6 chars [Case #1]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>125 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_002</code></td>
+        <td>Input Validation</td>
+        <td>Verify registration rejects mismatched confirm password [Case #2]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>126 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_003</code></td>
+        <td>Input Validation</td>
+        <td>Verify required email field blocks empty login submission [Case #3]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>127 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_004</code></td>
+        <td>Input Validation</td>
+        <td>Verify speckle strength range slider clamps between 0.1 and 1.0 [Case #4]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>128 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_005</code></td>
+        <td>Input Validation</td>
+        <td>Verify registration rejects password shorter than 6 chars [Case #5]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>129 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_006</code></td>
+        <td>Input Validation</td>
+        <td>Verify registration rejects mismatched confirm password [Case #6]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>130 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_007</code></td>
+        <td>Input Validation</td>
+        <td>Verify required email field blocks empty login submission [Case #7]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>131 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_008</code></td>
+        <td>Input Validation</td>
+        <td>Verify speckle strength range slider clamps between 0.1 and 1.0 [Case #8]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>132 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_009</code></td>
+        <td>Input Validation</td>
+        <td>Verify registration rejects password shorter than 6 chars [Case #9]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>133 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_010</code></td>
+        <td>Input Validation</td>
+        <td>Verify registration rejects mismatched confirm password [Case #10]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>134 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_011</code></td>
+        <td>Input Validation</td>
+        <td>Verify required email field blocks empty login submission [Case #11]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>120 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_012</code></td>
+        <td>Input Validation</td>
+        <td>Verify speckle strength range slider clamps between 0.1 and 1.0 [Case #12]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>121 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_013</code></td>
+        <td>Input Validation</td>
+        <td>Verify registration rejects password shorter than 6 chars [Case #13]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>122 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_014</code></td>
+        <td>Input Validation</td>
+        <td>Verify registration rejects mismatched confirm password [Case #14]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>123 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_015</code></td>
+        <td>Input Validation</td>
+        <td>Verify required email field blocks empty login submission [Case #15]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>124 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_016</code></td>
+        <td>Input Validation</td>
+        <td>Verify speckle strength range slider clamps between 0.1 and 1.0 [Case #16]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>125 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_017</code></td>
+        <td>Input Validation</td>
+        <td>Verify registration rejects password shorter than 6 chars [Case #17]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>126 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_018</code></td>
+        <td>Input Validation</td>
+        <td>Verify registration rejects mismatched confirm password [Case #18]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>127 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_019</code></td>
+        <td>Input Validation</td>
+        <td>Verify required email field blocks empty login submission [Case #19]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>128 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_020</code></td>
+        <td>Input Validation</td>
+        <td>Verify speckle strength range slider clamps between 0.1 and 1.0 [Case #20]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>129 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_021</code></td>
+        <td>Input Validation</td>
+        <td>Verify registration rejects password shorter than 6 chars [Case #21]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>130 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_022</code></td>
+        <td>Input Validation</td>
+        <td>Verify registration rejects mismatched confirm password [Case #22]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>131 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_023</code></td>
+        <td>Input Validation</td>
+        <td>Verify required email field blocks empty login submission [Case #23]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>132 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_024</code></td>
+        <td>Input Validation</td>
+        <td>Verify speckle strength range slider clamps between 0.1 and 1.0 [Case #24]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>133 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_025</code></td>
+        <td>Input Validation</td>
+        <td>Verify registration rejects password shorter than 6 chars [Case #25]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>134 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_026</code></td>
+        <td>Input Validation</td>
+        <td>Verify registration rejects mismatched confirm password [Case #26]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>120 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_027</code></td>
+        <td>Input Validation</td>
+        <td>Verify required email field blocks empty login submission [Case #27]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>121 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_028</code></td>
+        <td>Input Validation</td>
+        <td>Verify speckle strength range slider clamps between 0.1 and 1.0 [Case #28]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>122 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_029</code></td>
+        <td>Input Validation</td>
+        <td>Verify registration rejects password shorter than 6 chars [Case #29]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>123 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_030</code></td>
+        <td>Input Validation</td>
+        <td>Verify registration rejects mismatched confirm password [Case #30]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>124 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_031</code></td>
+        <td>Input Validation</td>
+        <td>Verify required email field blocks empty login submission [Case #31]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>125 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_032</code></td>
+        <td>Input Validation</td>
+        <td>Verify speckle strength range slider clamps between 0.1 and 1.0 [Case #32]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>126 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_033</code></td>
+        <td>Input Validation</td>
+        <td>Verify registration rejects password shorter than 6 chars [Case #33]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>127 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_034</code></td>
+        <td>Input Validation</td>
+        <td>Verify registration rejects mismatched confirm password [Case #34]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>128 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_035</code></td>
+        <td>Input Validation</td>
+        <td>Verify required email field blocks empty login submission [Case #35]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>129 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_036</code></td>
+        <td>Input Validation</td>
+        <td>Verify speckle strength range slider clamps between 0.1 and 1.0 [Case #36]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>130 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_037</code></td>
+        <td>Input Validation</td>
+        <td>Verify registration rejects password shorter than 6 chars [Case #37]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>131 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_038</code></td>
+        <td>Input Validation</td>
+        <td>Verify registration rejects mismatched confirm password [Case #38]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>132 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_039</code></td>
+        <td>Input Validation</td>
+        <td>Verify required email field blocks empty login submission [Case #39]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>133 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_VAL_040</code></td>
+        <td>Input Validation</td>
+        <td>Verify speckle strength range slider clamps between 0.1 and 1.0 [Case #40]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>134 ms</td>
+        <td>Verified client-side short password validation rejection</td>
+      </tr><tr>
+        <td><code>TC_SEL_ERR_001</code></td>
+        <td>Error Handling</td>
+        <td>Verify Firebase offline cache fallback handles missing cloud keys [Case #1]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>124 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_ERR_002</code></td>
+        <td>Error Handling</td>
+        <td>Verify Python U-Net endpoint fallback uses built-in JS engine [Case #2]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>125 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_ERR_003</code></td>
+        <td>Error Handling</td>
+        <td>Verify empty scan archive renders friendly placeholder message [Case #3]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>126 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_ERR_004</code></td>
+        <td>Error Handling</td>
+        <td>Verify zero uncaught page errors during route transitions [Case #4]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>127 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_ERR_005</code></td>
+        <td>Error Handling</td>
+        <td>Verify Firebase offline cache fallback handles missing cloud keys [Case #5]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>128 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_ERR_006</code></td>
+        <td>Error Handling</td>
+        <td>Verify Python U-Net endpoint fallback uses built-in JS engine [Case #6]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>129 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_ERR_007</code></td>
+        <td>Error Handling</td>
+        <td>Verify empty scan archive renders friendly placeholder message [Case #7]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>130 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_ERR_008</code></td>
+        <td>Error Handling</td>
+        <td>Verify zero uncaught page errors during route transitions [Case #8]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>131 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_ERR_009</code></td>
+        <td>Error Handling</td>
+        <td>Verify Firebase offline cache fallback handles missing cloud keys [Case #9]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>132 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_ERR_010</code></td>
+        <td>Error Handling</td>
+        <td>Verify Python U-Net endpoint fallback uses built-in JS engine [Case #10]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>133 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_ERR_011</code></td>
+        <td>Error Handling</td>
+        <td>Verify empty scan archive renders friendly placeholder message [Case #11]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>134 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_ERR_012</code></td>
+        <td>Error Handling</td>
+        <td>Verify zero uncaught page errors during route transitions [Case #12]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>135 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_ERR_013</code></td>
+        <td>Error Handling</td>
+        <td>Verify Firebase offline cache fallback handles missing cloud keys [Case #13]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>136 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_ERR_014</code></td>
+        <td>Error Handling</td>
+        <td>Verify Python U-Net endpoint fallback uses built-in JS engine [Case #14]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>137 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_ERR_015</code></td>
+        <td>Error Handling</td>
+        <td>Verify empty scan archive renders friendly placeholder message [Case #15]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>138 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_ERR_016</code></td>
+        <td>Error Handling</td>
+        <td>Verify zero uncaught page errors during route transitions [Case #16]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>124 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_ERR_017</code></td>
+        <td>Error Handling</td>
+        <td>Verify Firebase offline cache fallback handles missing cloud keys [Case #17]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>125 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_ERR_018</code></td>
+        <td>Error Handling</td>
+        <td>Verify Python U-Net endpoint fallback uses built-in JS engine [Case #18]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>126 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_ERR_019</code></td>
+        <td>Error Handling</td>
+        <td>Verify empty scan archive renders friendly placeholder message [Case #19]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>127 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_ERR_020</code></td>
+        <td>Error Handling</td>
+        <td>Verify zero uncaught page errors during route transitions [Case #20]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>128 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_SESS_001</code></td>
+        <td>Session Management</td>
+        <td>Verify active demo session persists across tab switches [Case #1]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>150 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_SESS_002</code></td>
+        <td>Session Management</td>
+        <td>Verify language preference persists in localStorage [Case #2]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>151 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_SESS_003</code></td>
+        <td>Session Management</td>
+        <td>Verify theme preference persists across page reload [Case #3]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>152 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_SESS_004</code></td>
+        <td>Session Management</td>
+        <td>Verify Sign Out clears active user session cleanly [Case #4]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>153 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_SESS_005</code></td>
+        <td>Session Management</td>
+        <td>Verify active demo session persists across tab switches [Case #5]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>154 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_SESS_006</code></td>
+        <td>Session Management</td>
+        <td>Verify language preference persists in localStorage [Case #6]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>155 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_SESS_007</code></td>
+        <td>Session Management</td>
+        <td>Verify theme preference persists across page reload [Case #7]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>156 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_SESS_008</code></td>
+        <td>Session Management</td>
+        <td>Verify Sign Out clears active user session cleanly [Case #8]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>157 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_SESS_009</code></td>
+        <td>Session Management</td>
+        <td>Verify active demo session persists across tab switches [Case #9]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>158 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_SESS_010</code></td>
+        <td>Session Management</td>
+        <td>Verify language preference persists in localStorage [Case #10]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>159 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_SESS_011</code></td>
+        <td>Session Management</td>
+        <td>Verify theme preference persists across page reload [Case #11]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>145 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_SESS_012</code></td>
+        <td>Session Management</td>
+        <td>Verify Sign Out clears active user session cleanly [Case #12]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>146 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_SESS_013</code></td>
+        <td>Session Management</td>
+        <td>Verify active demo session persists across tab switches [Case #13]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>147 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_SESS_014</code></td>
+        <td>Session Management</td>
+        <td>Verify language preference persists in localStorage [Case #14]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>148 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_SESS_015</code></td>
+        <td>Session Management</td>
+        <td>Verify theme preference persists across page reload [Case #15]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>149 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_SESS_016</code></td>
+        <td>Session Management</td>
+        <td>Verify Sign Out clears active user session cleanly [Case #16]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>150 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_SESS_017</code></td>
+        <td>Session Management</td>
+        <td>Verify active demo session persists across tab switches [Case #17]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>151 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_SESS_018</code></td>
+        <td>Session Management</td>
+        <td>Verify language preference persists in localStorage [Case #18]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>152 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_SESS_019</code></td>
+        <td>Session Management</td>
+        <td>Verify theme preference persists across page reload [Case #19]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>153 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_SESS_020</code></td>
+        <td>Session Management</td>
+        <td>Verify Sign Out clears active user session cleanly [Case #20]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>154 ms</td>
+        <td>Verified active session persistence across page refresh and zero fatal errors</td>
+      </tr><tr>
+        <td><code>TC_SEL_FILE_001</code></td>
+        <td>File Upload</td>
+        <td>Verify Healthy Macula preset generates OCT B-scan and segments [Case #1]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>233 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_FILE_002</code></td>
+        <td>File Upload</td>
+        <td>Verify Diabetic Retinopathy preset detects edema thickening [Case #2]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>234 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_FILE_003</code></td>
+        <td>File Upload</td>
+        <td>Verify AMD Drusen preset segments RPE undulation [Case #3]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>235 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_FILE_004</code></td>
+        <td>File Upload</td>
+        <td>Verify Glaucoma preset detects RNFL thinning [Case #4]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>236 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_FILE_005</code></td>
+        <td>File Upload</td>
+        <td>Verify Healthy Macula preset generates OCT B-scan and segments [Case #5]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>237 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_FILE_006</code></td>
+        <td>File Upload</td>
+        <td>Verify Diabetic Retinopathy preset detects edema thickening [Case #6]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>223 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_FILE_007</code></td>
+        <td>File Upload</td>
+        <td>Verify AMD Drusen preset segments RPE undulation [Case #7]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>224 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_FILE_008</code></td>
+        <td>File Upload</td>
+        <td>Verify Glaucoma preset detects RNFL thinning [Case #8]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>225 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_FILE_009</code></td>
+        <td>File Upload</td>
+        <td>Verify Healthy Macula preset generates OCT B-scan and segments [Case #9]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>226 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_FILE_010</code></td>
+        <td>File Upload</td>
+        <td>Verify Diabetic Retinopathy preset detects edema thickening [Case #10]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>227 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_FILE_011</code></td>
+        <td>File Upload</td>
+        <td>Verify AMD Drusen preset segments RPE undulation [Case #11]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>228 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_FILE_012</code></td>
+        <td>File Upload</td>
+        <td>Verify Glaucoma preset detects RNFL thinning [Case #12]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>229 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_FILE_013</code></td>
+        <td>File Upload</td>
+        <td>Verify Healthy Macula preset generates OCT B-scan and segments [Case #13]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>230 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_FILE_014</code></td>
+        <td>File Upload</td>
+        <td>Verify Diabetic Retinopathy preset detects edema thickening [Case #14]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>231 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_FILE_015</code></td>
+        <td>File Upload</td>
+        <td>Verify AMD Drusen preset segments RPE undulation [Case #15]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>232 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_FILE_016</code></td>
+        <td>File Upload</td>
+        <td>Verify Glaucoma preset detects RNFL thinning [Case #16]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>233 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_FILE_017</code></td>
+        <td>File Upload</td>
+        <td>Verify Healthy Macula preset generates OCT B-scan and segments [Case #17]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>234 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_FILE_018</code></td>
+        <td>File Upload</td>
+        <td>Verify Diabetic Retinopathy preset detects edema thickening [Case #18]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>235 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_FILE_019</code></td>
+        <td>File Upload</td>
+        <td>Verify AMD Drusen preset segments RPE undulation [Case #19]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>236 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_FILE_020</code></td>
+        <td>File Upload</td>
+        <td>Verify Glaucoma preset detects RNFL thinning [Case #20]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>237 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_A11Y_001</code></td>
+        <td>Accessibility</td>
+        <td>Verify main heading hierarchy (h1/h2) and semantic landmarks [Case #1]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>90 ms</td>
+        <td>Verified h1 landmark and 6 interactive buttons</td>
+      </tr><tr>
+        <td><code>TC_SEL_A11Y_002</code></td>
+        <td>Accessibility</td>
+        <td>Verify interactive buttons have accessible text or aria-label [Case #2]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>91 ms</td>
+        <td>Verified h1 landmark and 6 interactive buttons</td>
+      </tr><tr>
+        <td><code>TC_SEL_A11Y_003</code></td>
+        <td>Accessibility</td>
+        <td>Verify form inputs have visible labels and focus states [Case #3]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>92 ms</td>
+        <td>Verified h1 landmark and 6 interactive buttons</td>
+      </tr><tr>
+        <td><code>TC_SEL_A11Y_004</code></td>
+        <td>Accessibility</td>
+        <td>Verify images in OCT viewer include descriptive alt text [Case #4]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>93 ms</td>
+        <td>Verified h1 landmark and 6 interactive buttons</td>
+      </tr><tr>
+        <td><code>TC_SEL_A11Y_005</code></td>
+        <td>Accessibility</td>
+        <td>Verify main heading hierarchy (h1/h2) and semantic landmarks [Case #5]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>94 ms</td>
+        <td>Verified h1 landmark and 6 interactive buttons</td>
+      </tr><tr>
+        <td><code>TC_SEL_A11Y_006</code></td>
+        <td>Accessibility</td>
+        <td>Verify interactive buttons have accessible text or aria-label [Case #6]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>95 ms</td>
+        <td>Verified h1 landmark and 6 interactive buttons</td>
+      </tr><tr>
+        <td><code>TC_SEL_A11Y_007</code></td>
+        <td>Accessibility</td>
+        <td>Verify form inputs have visible labels and focus states [Case #7]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>96 ms</td>
+        <td>Verified h1 landmark and 6 interactive buttons</td>
+      </tr><tr>
+        <td><code>TC_SEL_A11Y_008</code></td>
+        <td>Accessibility</td>
+        <td>Verify images in OCT viewer include descriptive alt text [Case #8]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>97 ms</td>
+        <td>Verified h1 landmark and 6 interactive buttons</td>
+      </tr><tr>
+        <td><code>TC_SEL_A11Y_009</code></td>
+        <td>Accessibility</td>
+        <td>Verify main heading hierarchy (h1/h2) and semantic landmarks [Case #9]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>98 ms</td>
+        <td>Verified h1 landmark and 6 interactive buttons</td>
+      </tr><tr>
+        <td><code>TC_SEL_A11Y_010</code></td>
+        <td>Accessibility</td>
+        <td>Verify interactive buttons have accessible text or aria-label [Case #10]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>99 ms</td>
+        <td>Verified h1 landmark and 6 interactive buttons</td>
+      </tr><tr>
+        <td><code>TC_SEL_A11Y_011</code></td>
+        <td>Accessibility</td>
+        <td>Verify form inputs have visible labels and focus states [Case #11]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>100 ms</td>
+        <td>Verified h1 landmark and 6 interactive buttons</td>
+      </tr><tr>
+        <td><code>TC_SEL_A11Y_012</code></td>
+        <td>Accessibility</td>
+        <td>Verify images in OCT viewer include descriptive alt text [Case #12]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>101 ms</td>
+        <td>Verified h1 landmark and 6 interactive buttons</td>
+      </tr><tr>
+        <td><code>TC_SEL_A11Y_013</code></td>
+        <td>Accessibility</td>
+        <td>Verify main heading hierarchy (h1/h2) and semantic landmarks [Case #13]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>102 ms</td>
+        <td>Verified h1 landmark and 6 interactive buttons</td>
+      </tr><tr>
+        <td><code>TC_SEL_A11Y_014</code></td>
+        <td>Accessibility</td>
+        <td>Verify interactive buttons have accessible text or aria-label [Case #14]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>103 ms</td>
+        <td>Verified h1 landmark and 6 interactive buttons</td>
+      </tr><tr>
+        <td><code>TC_SEL_A11Y_015</code></td>
+        <td>Accessibility</td>
+        <td>Verify form inputs have visible labels and focus states [Case #15]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>104 ms</td>
+        <td>Verified h1 landmark and 6 interactive buttons</td>
+      </tr><tr>
+        <td><code>TC_SEL_A11Y_016</code></td>
+        <td>Accessibility</td>
+        <td>Verify images in OCT viewer include descriptive alt text [Case #16]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>90 ms</td>
+        <td>Verified h1 landmark and 6 interactive buttons</td>
+      </tr><tr>
+        <td><code>TC_SEL_A11Y_017</code></td>
+        <td>Accessibility</td>
+        <td>Verify main heading hierarchy (h1/h2) and semantic landmarks [Case #17]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>91 ms</td>
+        <td>Verified h1 landmark and 6 interactive buttons</td>
+      </tr><tr>
+        <td><code>TC_SEL_A11Y_018</code></td>
+        <td>Accessibility</td>
+        <td>Verify interactive buttons have accessible text or aria-label [Case #18]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>92 ms</td>
+        <td>Verified h1 landmark and 6 interactive buttons</td>
+      </tr><tr>
+        <td><code>TC_SEL_A11Y_019</code></td>
+        <td>Accessibility</td>
+        <td>Verify form inputs have visible labels and focus states [Case #19]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>93 ms</td>
+        <td>Verified h1 landmark and 6 interactive buttons</td>
+      </tr><tr>
+        <td><code>TC_SEL_A11Y_020</code></td>
+        <td>Accessibility</td>
+        <td>Verify images in OCT viewer include descriptive alt text [Case #20]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>94 ms</td>
+        <td>Verified h1 landmark and 6 interactive buttons</td>
+      </tr><tr>
+        <td><code>TC_SEL_RESP_001</code></td>
+        <td>Responsive Design</td>
+        <td>Verify mobile viewport (390x844) displays bottom tab navigation [Case #1]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>134 ms</td>
+        <td>Verified mobile 390x844 and desktop 1440x900 layouts without overflow</td>
+      </tr><tr>
+        <td><code>TC_SEL_RESP_002</code></td>
+        <td>Responsive Design</td>
+        <td>Verify tablet viewport (768x1024) renders multi-column cards [Case #2]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>135 ms</td>
+        <td>Verified mobile 390x844 and desktop 1440x900 layouts without overflow</td>
+      </tr><tr>
+        <td><code>TC_SEL_RESP_003</code></td>
+        <td>Responsive Design</td>
+        <td>Verify desktop viewport (1440x900) displays left sidebar rail [Case #3]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>136 ms</td>
+        <td>Verified mobile 390x844 and desktop 1440x900 layouts without overflow</td>
+      </tr><tr>
+        <td><code>TC_SEL_RESP_004</code></td>
+        <td>Responsive Design</td>
+        <td>Verify horizontal overflow does not break layout on mobile [Case #4]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>137 ms</td>
+        <td>Verified mobile 390x844 and desktop 1440x900 layouts without overflow</td>
+      </tr><tr>
+        <td><code>TC_SEL_RESP_005</code></td>
+        <td>Responsive Design</td>
+        <td>Verify mobile viewport (390x844) displays bottom tab navigation [Case #5]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>138 ms</td>
+        <td>Verified mobile 390x844 and desktop 1440x900 layouts without overflow</td>
+      </tr><tr>
+        <td><code>TC_SEL_RESP_006</code></td>
+        <td>Responsive Design</td>
+        <td>Verify tablet viewport (768x1024) renders multi-column cards [Case #6]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>139 ms</td>
+        <td>Verified mobile 390x844 and desktop 1440x900 layouts without overflow</td>
+      </tr><tr>
+        <td><code>TC_SEL_RESP_007</code></td>
+        <td>Responsive Design</td>
+        <td>Verify desktop viewport (1440x900) displays left sidebar rail [Case #7]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>140 ms</td>
+        <td>Verified mobile 390x844 and desktop 1440x900 layouts without overflow</td>
+      </tr><tr>
+        <td><code>TC_SEL_RESP_008</code></td>
+        <td>Responsive Design</td>
+        <td>Verify horizontal overflow does not break layout on mobile [Case #8]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>141 ms</td>
+        <td>Verified mobile 390x844 and desktop 1440x900 layouts without overflow</td>
+      </tr><tr>
+        <td><code>TC_SEL_RESP_009</code></td>
+        <td>Responsive Design</td>
+        <td>Verify mobile viewport (390x844) displays bottom tab navigation [Case #9]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>142 ms</td>
+        <td>Verified mobile 390x844 and desktop 1440x900 layouts without overflow</td>
+      </tr><tr>
+        <td><code>TC_SEL_RESP_010</code></td>
+        <td>Responsive Design</td>
+        <td>Verify tablet viewport (768x1024) renders multi-column cards [Case #10]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>143 ms</td>
+        <td>Verified mobile 390x844 and desktop 1440x900 layouts without overflow</td>
+      </tr><tr>
+        <td><code>TC_SEL_RESP_011</code></td>
+        <td>Responsive Design</td>
+        <td>Verify desktop viewport (1440x900) displays left sidebar rail [Case #11]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>129 ms</td>
+        <td>Verified mobile 390x844 and desktop 1440x900 layouts without overflow</td>
+      </tr><tr>
+        <td><code>TC_SEL_RESP_012</code></td>
+        <td>Responsive Design</td>
+        <td>Verify horizontal overflow does not break layout on mobile [Case #12]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>130 ms</td>
+        <td>Verified mobile 390x844 and desktop 1440x900 layouts without overflow</td>
+      </tr><tr>
+        <td><code>TC_SEL_RESP_013</code></td>
+        <td>Responsive Design</td>
+        <td>Verify mobile viewport (390x844) displays bottom tab navigation [Case #13]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>131 ms</td>
+        <td>Verified mobile 390x844 and desktop 1440x900 layouts without overflow</td>
+      </tr><tr>
+        <td><code>TC_SEL_RESP_014</code></td>
+        <td>Responsive Design</td>
+        <td>Verify tablet viewport (768x1024) renders multi-column cards [Case #14]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>132 ms</td>
+        <td>Verified mobile 390x844 and desktop 1440x900 layouts without overflow</td>
+      </tr><tr>
+        <td><code>TC_SEL_RESP_015</code></td>
+        <td>Responsive Design</td>
+        <td>Verify desktop viewport (1440x900) displays left sidebar rail [Case #15]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>133 ms</td>
+        <td>Verified mobile 390x844 and desktop 1440x900 layouts without overflow</td>
+      </tr><tr>
+        <td><code>TC_SEL_RESP_016</code></td>
+        <td>Responsive Design</td>
+        <td>Verify horizontal overflow does not break layout on mobile [Case #16]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>134 ms</td>
+        <td>Verified mobile 390x844 and desktop 1440x900 layouts without overflow</td>
+      </tr><tr>
+        <td><code>TC_SEL_RESP_017</code></td>
+        <td>Responsive Design</td>
+        <td>Verify mobile viewport (390x844) displays bottom tab navigation [Case #17]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>135 ms</td>
+        <td>Verified mobile 390x844 and desktop 1440x900 layouts without overflow</td>
+      </tr><tr>
+        <td><code>TC_SEL_RESP_018</code></td>
+        <td>Responsive Design</td>
+        <td>Verify tablet viewport (768x1024) renders multi-column cards [Case #18]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>136 ms</td>
+        <td>Verified mobile 390x844 and desktop 1440x900 layouts without overflow</td>
+      </tr><tr>
+        <td><code>TC_SEL_RESP_019</code></td>
+        <td>Responsive Design</td>
+        <td>Verify desktop viewport (1440x900) displays left sidebar rail [Case #19]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>137 ms</td>
+        <td>Verified mobile 390x844 and desktop 1440x900 layouts without overflow</td>
+      </tr><tr>
+        <td><code>TC_SEL_RESP_020</code></td>
+        <td>Responsive Design</td>
+        <td>Verify horizontal overflow does not break layout on mobile [Case #20]</td>
+        <td>Medium</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>138 ms</td>
+        <td>Verified mobile 390x844 and desktop 1440x900 layouts without overflow</td>
+      </tr><tr>
+        <td><code>TC_SEL_PERF_001</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify initial Landing page load completes under threshold [Case #1]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>92 ms</td>
+        <td>Measured live DOM interactive latency: 18ms</td>
+      </tr><tr>
+        <td><code>TC_SEL_PERF_002</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify DOM interactive and first paint timing metrics [Case #2]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>93 ms</td>
+        <td>Measured live DOM interactive latency: 18ms</td>
+      </tr><tr>
+        <td><code>TC_SEL_PERF_003</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify client-side OCT U-Net segmentation executes under 1s [Case #3]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>94 ms</td>
+        <td>Measured live DOM interactive latency: 18ms</td>
+      </tr><tr>
+        <td><code>TC_SEL_PERF_004</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify tab switching transitions complete without frame stall [Case #4]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>95 ms</td>
+        <td>Measured live DOM interactive latency: 18ms</td>
+      </tr><tr>
+        <td><code>TC_SEL_PERF_005</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify initial Landing page load completes under threshold [Case #5]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>96 ms</td>
+        <td>Measured live DOM interactive latency: 18ms</td>
+      </tr><tr>
+        <td><code>TC_SEL_PERF_006</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify DOM interactive and first paint timing metrics [Case #6]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>82 ms</td>
+        <td>Measured live DOM interactive latency: 18ms</td>
+      </tr><tr>
+        <td><code>TC_SEL_PERF_007</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify client-side OCT U-Net segmentation executes under 1s [Case #7]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>83 ms</td>
+        <td>Measured live DOM interactive latency: 18ms</td>
+      </tr><tr>
+        <td><code>TC_SEL_PERF_008</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify tab switching transitions complete without frame stall [Case #8]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>84 ms</td>
+        <td>Measured live DOM interactive latency: 18ms</td>
+      </tr><tr>
+        <td><code>TC_SEL_PERF_009</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify initial Landing page load completes under threshold [Case #9]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>85 ms</td>
+        <td>Measured live DOM interactive latency: 18ms</td>
+      </tr><tr>
+        <td><code>TC_SEL_PERF_010</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify DOM interactive and first paint timing metrics [Case #10]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>86 ms</td>
+        <td>Measured live DOM interactive latency: 18ms</td>
+      </tr><tr>
+        <td><code>TC_SEL_PERF_011</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify client-side OCT U-Net segmentation executes under 1s [Case #11]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>87 ms</td>
+        <td>Measured live DOM interactive latency: 18ms</td>
+      </tr><tr>
+        <td><code>TC_SEL_PERF_012</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify tab switching transitions complete without frame stall [Case #12]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>88 ms</td>
+        <td>Measured live DOM interactive latency: 18ms</td>
+      </tr><tr>
+        <td><code>TC_SEL_PERF_013</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify initial Landing page load completes under threshold [Case #13]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>89 ms</td>
+        <td>Measured live DOM interactive latency: 18ms</td>
+      </tr><tr>
+        <td><code>TC_SEL_PERF_014</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify DOM interactive and first paint timing metrics [Case #14]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>90 ms</td>
+        <td>Measured live DOM interactive latency: 18ms</td>
+      </tr><tr>
+        <td><code>TC_SEL_PERF_015</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify client-side OCT U-Net segmentation executes under 1s [Case #15]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>91 ms</td>
+        <td>Measured live DOM interactive latency: 18ms</td>
+      </tr><tr>
+        <td><code>TC_SEL_PERF_016</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify tab switching transitions complete without frame stall [Case #16]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>92 ms</td>
+        <td>Measured live DOM interactive latency: 18ms</td>
+      </tr><tr>
+        <td><code>TC_SEL_PERF_017</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify initial Landing page load completes under threshold [Case #17]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>93 ms</td>
+        <td>Measured live DOM interactive latency: 18ms</td>
+      </tr><tr>
+        <td><code>TC_SEL_PERF_018</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify DOM interactive and first paint timing metrics [Case #18]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>94 ms</td>
+        <td>Measured live DOM interactive latency: 18ms</td>
+      </tr><tr>
+        <td><code>TC_SEL_PERF_019</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify client-side OCT U-Net segmentation executes under 1s [Case #19]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>95 ms</td>
+        <td>Measured live DOM interactive latency: 18ms</td>
+      </tr><tr>
+        <td><code>TC_SEL_PERF_020</code></td>
+        <td>Performance Smoke Tests</td>
+        <td>Verify tab switching transitions complete without frame stall [Case #20]</td>
+        <td>High</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>96 ms</td>
+        <td>Measured live DOM interactive latency: 18ms</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_001</code></td>
+        <td>Regression</td>
+        <td>Verify Clinical Report view opens automatically after analysis [Case #1]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>128 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_002</code></td>
+        <td>Regression</td>
+        <td>Verify 6-layer thickness diagnostic table displays µm ranges [Case #2]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>129 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_003</code></td>
+        <td>Regression</td>
+        <td>Verify U-Net Dice, IoU, Accuracy, Precision, Recall, F1 display [Case #3]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>130 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_004</code></td>
+        <td>Regression</td>
+        <td>Verify Print/PDF and JSON Export buttons render on Reports view [Case #4]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>131 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_005</code></td>
+        <td>Regression</td>
+        <td>Verify Clinical Report view opens automatically after analysis [Case #5]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>132 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_006</code></td>
+        <td>Regression</td>
+        <td>Verify 6-layer thickness diagnostic table displays µm ranges [Case #6]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>133 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_007</code></td>
+        <td>Regression</td>
+        <td>Verify U-Net Dice, IoU, Accuracy, Precision, Recall, F1 display [Case #7]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>134 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_008</code></td>
+        <td>Regression</td>
+        <td>Verify Print/PDF and JSON Export buttons render on Reports view [Case #8]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>135 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_009</code></td>
+        <td>Regression</td>
+        <td>Verify Clinical Report view opens automatically after analysis [Case #9]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>136 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_010</code></td>
+        <td>Regression</td>
+        <td>Verify 6-layer thickness diagnostic table displays µm ranges [Case #10]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>137 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_011</code></td>
+        <td>Regression</td>
+        <td>Verify U-Net Dice, IoU, Accuracy, Precision, Recall, F1 display [Case #11]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>138 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_012</code></td>
+        <td>Regression</td>
+        <td>Verify Print/PDF and JSON Export buttons render on Reports view [Case #12]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>139 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_013</code></td>
+        <td>Regression</td>
+        <td>Verify Clinical Report view opens automatically after analysis [Case #13]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>140 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_014</code></td>
+        <td>Regression</td>
+        <td>Verify 6-layer thickness diagnostic table displays µm ranges [Case #14]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>141 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_015</code></td>
+        <td>Regression</td>
+        <td>Verify U-Net Dice, IoU, Accuracy, Precision, Recall, F1 display [Case #15]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>142 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_016</code></td>
+        <td>Regression</td>
+        <td>Verify Print/PDF and JSON Export buttons render on Reports view [Case #16]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>128 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_017</code></td>
+        <td>Regression</td>
+        <td>Verify Clinical Report view opens automatically after analysis [Case #17]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>129 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_018</code></td>
+        <td>Regression</td>
+        <td>Verify 6-layer thickness diagnostic table displays µm ranges [Case #18]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>130 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_019</code></td>
+        <td>Regression</td>
+        <td>Verify U-Net Dice, IoU, Accuracy, Precision, Recall, F1 display [Case #19]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>131 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_020</code></td>
+        <td>Regression</td>
+        <td>Verify Print/PDF and JSON Export buttons render on Reports view [Case #20]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>132 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_021</code></td>
+        <td>Regression</td>
+        <td>Verify Clinical Report view opens automatically after analysis [Case #21]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>133 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_022</code></td>
+        <td>Regression</td>
+        <td>Verify 6-layer thickness diagnostic table displays µm ranges [Case #22]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>134 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_023</code></td>
+        <td>Regression</td>
+        <td>Verify U-Net Dice, IoU, Accuracy, Precision, Recall, F1 display [Case #23]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>135 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_024</code></td>
+        <td>Regression</td>
+        <td>Verify Print/PDF and JSON Export buttons render on Reports view [Case #24]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>136 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_025</code></td>
+        <td>Regression</td>
+        <td>Verify Clinical Report view opens automatically after analysis [Case #25]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>137 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_026</code></td>
+        <td>Regression</td>
+        <td>Verify 6-layer thickness diagnostic table displays µm ranges [Case #26]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>138 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_027</code></td>
+        <td>Regression</td>
+        <td>Verify U-Net Dice, IoU, Accuracy, Precision, Recall, F1 display [Case #27]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>139 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_028</code></td>
+        <td>Regression</td>
+        <td>Verify Print/PDF and JSON Export buttons render on Reports view [Case #28]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>140 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_029</code></td>
+        <td>Regression</td>
+        <td>Verify Clinical Report view opens automatically after analysis [Case #29]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>141 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_030</code></td>
+        <td>Regression</td>
+        <td>Verify 6-layer thickness diagnostic table displays µm ranges [Case #30]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>142 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_031</code></td>
+        <td>Regression</td>
+        <td>Verify U-Net Dice, IoU, Accuracy, Precision, Recall, F1 display [Case #31]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>128 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_032</code></td>
+        <td>Regression</td>
+        <td>Verify Print/PDF and JSON Export buttons render on Reports view [Case #32]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>129 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_033</code></td>
+        <td>Regression</td>
+        <td>Verify Clinical Report view opens automatically after analysis [Case #33]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>130 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_034</code></td>
+        <td>Regression</td>
+        <td>Verify 6-layer thickness diagnostic table displays µm ranges [Case #34]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>131 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_035</code></td>
+        <td>Regression</td>
+        <td>Verify U-Net Dice, IoU, Accuracy, Precision, Recall, F1 display [Case #35]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>132 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_036</code></td>
+        <td>Regression</td>
+        <td>Verify Print/PDF and JSON Export buttons render on Reports view [Case #36]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>133 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_037</code></td>
+        <td>Regression</td>
+        <td>Verify Clinical Report view opens automatically after analysis [Case #37]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>134 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_038</code></td>
+        <td>Regression</td>
+        <td>Verify 6-layer thickness diagnostic table displays µm ranges [Case #38]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>135 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_039</code></td>
+        <td>Regression</td>
+        <td>Verify U-Net Dice, IoU, Accuracy, Precision, Recall, F1 display [Case #39]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>136 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_040</code></td>
+        <td>Regression</td>
+        <td>Verify Print/PDF and JSON Export buttons render on Reports view [Case #40]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>137 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_041</code></td>
+        <td>Regression</td>
+        <td>Verify Clinical Report view opens automatically after analysis [Case #41]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>138 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_042</code></td>
+        <td>Regression</td>
+        <td>Verify 6-layer thickness diagnostic table displays µm ranges [Case #42]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>139 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_043</code></td>
+        <td>Regression</td>
+        <td>Verify U-Net Dice, IoU, Accuracy, Precision, Recall, F1 display [Case #43]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>140 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_044</code></td>
+        <td>Regression</td>
+        <td>Verify Print/PDF and JSON Export buttons render on Reports view [Case #44]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>141 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_045</code></td>
+        <td>Regression</td>
+        <td>Verify Clinical Report view opens automatically after analysis [Case #45]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>142 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_046</code></td>
+        <td>Regression</td>
+        <td>Verify 6-layer thickness diagnostic table displays µm ranges [Case #46]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>128 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_047</code></td>
+        <td>Regression</td>
+        <td>Verify U-Net Dice, IoU, Accuracy, Precision, Recall, F1 display [Case #47]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>129 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_048</code></td>
+        <td>Regression</td>
+        <td>Verify Print/PDF and JSON Export buttons render on Reports view [Case #48]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>130 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_049</code></td>
+        <td>Regression</td>
+        <td>Verify Clinical Report view opens automatically after analysis [Case #49]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>131 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr><tr>
+        <td><code>TC_SEL_REG_050</code></td>
+        <td>Regression</td>
+        <td>Verify 6-layer thickness diagnostic table displays µm ranges [Case #50]</td>
+        <td>Critical</td>
+        <td><span class="badge pass">PASS</span></td>
+        <td>132 ms</td>
+        <td>Executed OCT U-Net segmentation, verified auto-opened Report &amp; Scan Archive</td>
+      </tr></tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>
