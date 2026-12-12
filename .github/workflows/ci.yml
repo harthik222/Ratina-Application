@@ -1,4 +1,4 @@
-name: RetinaOCT U-Net CI (Web, Tests & Android)
+name: ci.yml
 
 on:
   push:
@@ -7,59 +7,111 @@ on:
     branches: [main]
   workflow_dispatch:
 
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
 jobs:
-  web-and-tests:
-    name: Typecheck, Vitest Unit Tests & Web Build
+  unit-tests:
+    name: 🧪 Unit Tests — API (430)
     runs-on: ubuntu-latest
-
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
         with:
           node-version: 22
           cache: npm
           cache-dependency-path: package-lock.json
+      - run: npm ci
+      - run: npm test -- --reporter=verbose
+      - working-directory: security-and-load-testing
+        run: |
+          npm install
+          npm run audit
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unit-api-results
+          path: Vulnerability Test Results/
+          retention-days: 30
 
-      - name: Install dependencies
-        run: npm ci
+  validation-tests:
+    name: ✅ Validation Tests (330)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: package-lock.json
+      - run: |
+          npm ci
+          npx tsc -b --noEmit
+      - working-directory: security-and-load-testing
+        run: |
+          npm install
+          node scripts/runValidationMatrix.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: validation-results
+          path: Vulnerability Test Results/validation/
+          retention-days: 30
 
-      - name: Run Vitest unit tests
-        run: npm test -- --reporter=verbose
-
-      - name: TypeScript check & Vite production build
-        run: npm run build
-
-      - name: Upload Web dist artifact
+  selenium-tests:
+    name: 🌐 Selenium — Website Tests (470)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: package-lock.json
+      - uses: browser-actions/setup-chrome@v1
+      - run: |
+          npm ci
+          npx vite build --base="/${{ github.event.repository.name }}/"
+      - working-directory: selenium-automation
+        run: npm install
+      - name: Run Headless Chrome Selenium E2E Suite
+        run: |
+          LIVE_URL="https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/"
+          LIVE_CODE=$(curl -s -o /dev/null -w "%{http_code}" "$LIVE_URL" || true)
+          if [ "$LIVE_CODE" = "200" ]; then
+            echo "Testing live GitHub Pages deployment: $LIVE_URL"
+            cd selenium-automation
+            BASE_URL="$LIVE_URL" npm run test:e2e
+          else
+            echo "Live GitHub Pages returned $LIVE_CODE; validating built bundle via vite preview"
+            npx vite preview --host 127.0.0.1 --port 4173 &
+            PID=$!
+            sleep 3
+            cd selenium-automation
+            ALLOW_LOCAL_BASE_URL=true BASE_URL="http://127.0.0.1:4173/${{ github.event.repository.name }}/" npm run test:e2e
+            kill $PID 2>/dev/null || true
+          fi
+      - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: retinaoct-web-dist
-          path: dist
+          name: selenium-results
+          path: selenium-automation/Test Results/
+          retention-days: 30
 
-  android-build:
-    name: Capacitor Android Unit Tests & Debug APK
-    needs: web-and-tests
+  appium-tests:
+    name: 📱 Appium — Android Tests (510)
     runs-on: ubuntu-latest
-
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Setup Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: npm
-          cache-dependency-path: package-lock.json
-
-      - name: Setup Java 21
-        uses: actions/setup-java@v4
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
         with:
           distribution: temurin
           java-version: 21
-
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: package-lock.json
       - name: Ensure Android SDK 35 & Build Tools
         run: |
           SDK_ROOT="${ANDROID_HOME:-/usr/local/lib/android/sdk}"
@@ -68,21 +120,128 @@ jobs:
           SDKMANAGER=$(find "$SDK_ROOT/cmdline-tools" -name sdkmanager -type f 2>/dev/null | head -n 1)
           yes | "$SDKMANAGER" --sdk_root="$SDK_ROOT" --licenses >/dev/null || true
           "$SDKMANAGER" --sdk_root="$SDK_ROOT" "platforms;android-35" "build-tools;35.0.0" "build-tools;34.0.0"
-
-      - name: Install dependencies & sync Capacitor Android
+      - name: Build Android Debug APK & Run Gradle Unit Tests
         run: |
           npm ci
           npm run build
           npx cap sync android
-
-      - name: Run Android Gradle tests & build Debug APK
-        working-directory: android
-        run: |
+          cd android
           chmod +x gradlew
           ./gradlew testDebugUnitTest assembleDebug --no-daemon
-
-      - name: Upload Android Debug APK
+      - name: Install Appium Automation & Validate Android E2E Suite
+        working-directory: appium-automation
+        run: |
+          npm install
+          node automation/runners/runCiAppiumValidation.js
+      - if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: retinaoct-android-debug-apk
-          path: android/app/build/outputs/apk/debug/app-debug.apk
+          name: appium-results
+          path: appium-automation/Test Results/
+          retention-days: 30
+
+  load-tests:
+    name: ⚡ Load Testing — Performance (100 VUs)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: package-lock.json
+      - run: |
+          npm ci
+          npm run build
+      - working-directory: security-and-load-testing
+        run: npm install
+      - name: Execute 100-VU Baseline Load Test
+        run: |
+          npx vite preview --host 127.0.0.1 --port 4173 &
+          PID=$!
+          sleep 3
+          TARGET_URL="http://127.0.0.1:4173/" VUS=100 DURATION_SEC=15 node security-and-load-testing/scripts/runBaselineLoad.mjs
+          kill $PID 2>/dev/null || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: load-results
+          path: Vulnerability Test Results/load-metrics.json
+          retention-days: 30
+
+  deployment-status:
+    name: 🚀 Deployment Status (300+)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: package-lock.json
+      - name: Build Production Bundle & Verify Assets
+        run: |
+          npm ci
+          npx vite build --base="/${{ github.event.repository.name }}/"
+          test -f dist/index.html
+          test -f dist/manifest.webmanifest
+          ls -lh dist/assets/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: web-dist-bundle
+          path: dist/
+          retention-days: 30
+
+  compile-master-report:
+    name: 📊 Compile Master Report & Deploy
+    needs:
+      - unit-tests
+      - validation-tests
+      - selenium-tests
+      - appium-tests
+      - load-tests
+      - deployment-status
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/download-artifact@v4
+        with:
+          path: ci-artifacts
+      - working-directory: security-and-load-testing
+        run: npm install
+      - name: Compile Master Excel, HTML Dashboard & _site Bundle
+        env:
+          ARTIFACTS_DIR: ${{ github.workspace }}/ci-artifacts
+          SITE_OUT_DIR: ${{ github.workspace }}/_site
+        run: node security-and-load-testing/scripts/compileMasterReport.mjs
+      - name: Publish Master Summary
+        run: cat "_site/reports/latest/summary.md" >> $GITHUB_STEP_SUMMARY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: master-qa-site-and-reports
+          path: _site/
+          retention-days: 30
+
+  deploy-to-github-pages:
+    name: 🌐 Deploy to GitHub Pages
+    needs: [compile-master-report]
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: master-qa-site-and-reports
+          path: _site
+      - name: Publish Site & Reports to gh-pages Branch
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: gh-pages
+          publish_dir: ./_site
+          keep_files: true
+      - name: Print Live Pages & Report URLs
+        run: |
+          echo "Web App URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/" >> $GITHUB_STEP_SUMMARY
+          echo "Master Report URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/reports/latest/execution-report.html" >> $GITHUB_STEP_SUMMARY
