@@ -58,7 +58,7 @@ jobs:
         working-directory: appium-automation
         run: |
           npm install
-          npm install -g appium@2
+          npm install -g appium
           appium driver install uiautomator2
 
       - name: Stage 6 to 17 - Boot Android Emulator, Start Appium & Execute 510 Tests

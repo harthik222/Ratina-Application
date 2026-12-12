@@ -17,6 +17,9 @@ jobs:
   deploy-reports:
     name: Publish Web + Latest & Historical Test Reports to GitHub Pages
     runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
 
     steps:
       - name: Checkout Repository
