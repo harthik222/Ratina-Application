@@ -5,12 +5,13 @@ import {
   collection,
   deleteDoc,
   doc,
+  getDoc,
   getDocs,
   getFirestore,
   limit,
   onSnapshot,
-  orderBy,
   query,
+  where,
   type Firestore,
 } from 'firebase/firestore';
 import { generateSyntheticOctDataUrl, RETINAL_LAYERS } from '../engine/octLayers';
@@ -23,8 +24,8 @@ import type {
 } from '../types/oct';
 
 const CONFIG_STORAGE_KEY = 'retinaoct_firebase_config_v1';
-const LOCAL_PATIENTS_KEY = 'retinaoct_local_patients_v1';
-const LOCAL_SCANS_KEY = 'retinaoct_local_scans_v1';
+const LOCAL_PATIENTS_PREFIX = 'retinaoct_local_patients_v2';
+const LOCAL_SCANS_PREFIX = 'retinaoct_local_scans_v2';
 const FIREBASE_APP_NAME = 'retinaoct-shared';
 
 const DEFAULT_CONFIG: CloudDbConfig = {
@@ -48,6 +49,14 @@ const DEFAULT_CONFIG: CloudDbConfig = {
 
 let cachedDb: Firestore | null = null;
 let cachedSignature = '';
+
+function getPatientsKey(ownerUid: string): string {
+  return `${LOCAL_PATIENTS_PREFIX}_${ownerUid}`;
+}
+
+function getScansKey(ownerUid: string): string {
+  return `${LOCAL_SCANS_PREFIX}_${ownerUid}`;
+}
 
 export function loadCloudConfig(): CloudDbConfig {
   try {
@@ -142,7 +151,7 @@ export function getFirebaseAppAndDb(): { app: FirebaseApp; db: Firestore } | nul
 
   cachedDb = getFirestore(app);
   cachedSignature = sig;
-  return { app, db: cachedDb };
+  return { app: existing ?? app, db: cachedDb };
 }
 
 export function getFirestoreDb(): Firestore | null {
@@ -196,10 +205,6 @@ export async function testFirebaseConnection(
   }
 }
 
-/**
- * Downscales large uploaded image Data URLs to max 384x224 JPEG/PNG so every
- * Firestore document remains well below Cloud Firestore's 1 MB document limit.
- */
 async function compactImageDataUrl(dataUrl: string): Promise<string> {
   if (!dataUrl || dataUrl.length < 180_000 || typeof document === 'undefined') {
     return dataUrl;
@@ -223,11 +228,14 @@ async function compactImageDataUrl(dataUrl: string): Promise<string> {
   }
 }
 
-function seedInitialLocalData(): { patients: PatientRecord[]; scans: OctScanRecord[] } {
+function seedDemoData(): { patients: PatientRecord[]; scans: OctScanRecord[] } {
   const now = Date.now();
+  const demoOwner = 'demo-guest';
+
   const patients: PatientRecord[] = [
     {
       id: 'pat-101',
+      ownerUid: demoOwner,
       patientCode: 'SIM-OCT-101',
       fullName: 'Ananya Krishnan',
       age: 54,
@@ -240,6 +248,7 @@ function seedInitialLocalData(): { patients: PatientRecord[]; scans: OctScanReco
     },
     {
       id: 'pat-102',
+      ownerUid: demoOwner,
       patientCode: 'SIM-OCT-102',
       fullName: 'Rajeshwar Nair',
       age: 67,
@@ -252,6 +261,7 @@ function seedInitialLocalData(): { patients: PatientRecord[]; scans: OctScanReco
     },
     {
       id: 'pat-103',
+      ownerUid: demoOwner,
       patientCode: 'SIM-OCT-103',
       fullName: 'Meera Sundaram',
       age: 42,
@@ -282,6 +292,7 @@ function seedInitialLocalData(): { patients: PatientRecord[]; scans: OctScanReco
   const scans: OctScanRecord[] = [
     {
       id: 'scan-seed-web-1',
+      ownerUid: demoOwner,
       patientId: 'pat-103',
       patientLabel: 'Meera Sundaram (SIM-OCT-103)',
       eyeSide: 'OD',
@@ -317,6 +328,7 @@ function seedInitialLocalData(): { patients: PatientRecord[]; scans: OctScanReco
     },
     {
       id: 'scan-seed-android-1',
+      ownerUid: demoOwner,
       patientId: 'pat-101',
       patientLabel: 'Ananya Krishnan (SIM-OCT-101)',
       eyeSide: 'OS',
@@ -336,7 +348,11 @@ function seedInitialLocalData(): { patients: PatientRecord[]; scans: OctScanReco
       overlayImageUrl: drImg,
       layerMeasurements: defaultLayers.map((m) =>
         m.layerId === 'INL' || m.layerId === 'OPL_ONL'
-          ? { ...m, meanThicknessUm: Number((m.meanThicknessUm * 1.28).toFixed(1)), status: 'Thickened' }
+          ? {
+              ...m,
+              meanThicknessUm: Number((m.meanThicknessUm * 1.28).toFixed(1)),
+              status: 'Thickened',
+            }
           : m,
       ),
       metrics: {
@@ -356,34 +372,47 @@ function seedInitialLocalData(): { patients: PatientRecord[]; scans: OctScanReco
     },
   ];
 
-  localStorage.setItem(LOCAL_PATIENTS_KEY, JSON.stringify(patients));
-  localStorage.setItem(LOCAL_SCANS_KEY, JSON.stringify(scans));
+  localStorage.setItem(getPatientsKey(demoOwner), JSON.stringify(patients));
+  localStorage.setItem(getScansKey(demoOwner), JSON.stringify(scans));
   return { patients, scans };
 }
 
-function getLocalPatients(): PatientRecord[] {
+function getLocalPatients(ownerUid: string): PatientRecord[] {
+  if (!ownerUid) return [];
   try {
-    const raw = localStorage.getItem(LOCAL_PATIENTS_KEY);
-    if (!raw) return seedInitialLocalData().patients;
-    return JSON.parse(raw) as PatientRecord[];
+    const raw = localStorage.getItem(getPatientsKey(ownerUid));
+    if (!raw) {
+      return ownerUid === 'demo-guest' ? seedDemoData().patients : [];
+    }
+    return (JSON.parse(raw) as PatientRecord[]).filter((p) => p.ownerUid === ownerUid);
   } catch {
     return [];
   }
 }
 
-function getLocalScans(): OctScanRecord[] {
+function getLocalScans(ownerUid: string): OctScanRecord[] {
+  if (!ownerUid) return [];
   try {
-    const raw = localStorage.getItem(LOCAL_SCANS_KEY);
-    if (!raw) return seedInitialLocalData().scans;
-    return JSON.parse(raw) as OctScanRecord[];
+    const raw = localStorage.getItem(getScansKey(ownerUid));
+    if (!raw) {
+      return ownerUid === 'demo-guest' ? seedDemoData().scans : [];
+    }
+    return (JSON.parse(raw) as OctScanRecord[]).filter((s) => s.ownerUid === ownerUid);
   } catch {
     return [];
   }
+}
+
+function sortByCreatedDesc<T extends { createdAt: string }>(items: T[]): T[] {
+  return [...items].sort(
+    (a, b) => new Date(b.createdAt).getTime() - new Date(a.createdAt).getTime(),
+  );
 }
 
 function mapPatientDoc(id: string, data: Record<string, unknown>): PatientRecord {
   return {
     id,
+    ownerUid: String(data.ownerUid ?? ''),
     patientCode: String(data.patientCode ?? ''),
     fullName: String(data.fullName ?? ''),
     age: Number(data.age ?? 0),
@@ -399,6 +428,7 @@ function mapPatientDoc(id: string, data: Record<string, unknown>): PatientRecord
 function mapScanDoc(id: string, data: Record<string, unknown>): OctScanRecord {
   return {
     id,
+    ownerUid: String(data.ownerUid ?? ''),
     patientId: data.patientId ? String(data.patientId) : null,
     patientLabel: String(data.patientLabel ?? ''),
     eyeSide: (data.eyeSide as 'OD' | 'OS') ?? 'OD',
@@ -421,16 +451,43 @@ function mapScanDoc(id: string, data: Record<string, unknown>): OctScanRecord {
   };
 }
 
-export async function fetchSharedData(): Promise<{
+export async function fetchSharedData(ownerUid?: string | null): Promise<{
   patients: PatientRecord[];
   scans: OctScanRecord[];
   status: DbStatus;
 }> {
+  if (!ownerUid) {
+    return {
+      patients: [],
+      scans: [],
+      status: {
+        mode: 'local-offline-cache',
+        connected: false,
+        lastSyncedAt: null,
+        errorMessage: null,
+      },
+    };
+  }
+
+  // Demo user stays isolated in its own local demo workspace
+  if (ownerUid === 'demo-guest') {
+    return {
+      patients: sortByCreatedDesc(getLocalPatients(ownerUid)),
+      scans: sortByCreatedDesc(getLocalScans(ownerUid)),
+      status: {
+        mode: getFirestoreDb() ? 'firebase-cloud' : 'local-offline-cache',
+        connected: Boolean(getFirestoreDb()),
+        lastSyncedAt: new Date().toISOString(),
+        errorMessage: null,
+      },
+    };
+  }
+
   const db = getFirestoreDb();
   if (!db) {
     return {
-      patients: getLocalPatients(),
-      scans: getLocalScans(),
+      patients: sortByCreatedDesc(getLocalPatients(ownerUid)),
+      scans: sortByCreatedDesc(getLocalScans(ownerUid)),
       status: {
         mode: 'local-offline-cache',
         connected: false,
@@ -441,16 +498,17 @@ export async function fetchSharedData(): Promise<{
   }
 
   try {
+    // Query strictly by ownerUid (and sort client-side so no composite Firestore index is required)
     const [pSnap, sSnap] = await Promise.all([
-      getDocs(query(collection(db, 'patients'), orderBy('createdAt', 'desc'))),
-      getDocs(query(collection(db, 'oct_scans'), orderBy('createdAt', 'desc'), limit(60))),
+      getDocs(query(collection(db, 'patients'), where('ownerUid', '==', ownerUid))),
+      getDocs(query(collection(db, 'oct_scans'), where('ownerUid', '==', ownerUid), limit(60))),
     ]);
 
-    const patients = pSnap.docs.map((d) =>
-      mapPatientDoc(d.id, d.data() as Record<string, unknown>),
+    const patients = sortByCreatedDesc(
+      pSnap.docs.map((d) => mapPatientDoc(d.id, d.data() as Record<string, unknown>)),
     );
-    const scans = sSnap.docs.map((d) =>
-      mapScanDoc(d.id, d.data() as Record<string, unknown>),
+    const scans = sortByCreatedDesc(
+      sSnap.docs.map((d) => mapScanDoc(d.id, d.data() as Record<string, unknown>)),
     );
 
     return {
@@ -465,8 +523,8 @@ export async function fetchSharedData(): Promise<{
     };
   } catch (err) {
     return {
-      patients: getLocalPatients(),
-      scans: getLocalScans(),
+      patients: sortByCreatedDesc(getLocalPatients(ownerUid)),
+      scans: sortByCreatedDesc(getLocalScans(ownerUid)),
       status: {
         mode: 'local-offline-cache',
         connected: false,
@@ -481,7 +539,7 @@ export async function createPatient(
   input: Omit<PatientRecord, 'id' | 'createdAt'>,
 ): Promise<{ record: PatientRecord; syncedToCloud: boolean }> {
   const createdAt = new Date().toISOString();
-  const db = getFirestoreDb();
+  const db = input.ownerUid !== 'demo-guest' ? getFirestoreDb() : null;
 
   if (db) {
     try {
@@ -494,7 +552,7 @@ export async function createPatient(
         syncedToCloud: true,
       };
     } catch {
-      // Fall back to local cache if Firestore write fails
+      // Fall back to user-scoped local cache
     }
   }
 
@@ -503,8 +561,8 @@ export async function createPatient(
     id: `pat-${Date.now()}`,
     createdAt,
   };
-  const current = getLocalPatients();
-  localStorage.setItem(LOCAL_PATIENTS_KEY, JSON.stringify([record, ...current]));
+  const current = getLocalPatients(input.ownerUid);
+  localStorage.setItem(getPatientsKey(input.ownerUid), JSON.stringify([record, ...current]));
   return { record, syncedToCloud: false };
 }
 
@@ -519,7 +577,7 @@ export async function saveOctScan(
     createdAt,
   };
 
-  const db = getFirestoreDb();
+  const db = input.ownerUid !== 'demo-guest' ? getFirestoreDb() : null;
   if (db) {
     try {
       const ref = await addDoc(collection(db, 'oct_scans'), payload);
@@ -528,7 +586,7 @@ export async function saveOctScan(
         syncedToCloud: true,
       };
     } catch {
-      // Fall back to local cache if Firestore write fails
+      // Fall back to user-scoped local cache
     }
   }
 
@@ -536,35 +594,47 @@ export async function saveOctScan(
     ...payload,
     id: `scan-${Date.now()}`,
   };
-  const current = getLocalScans();
-  localStorage.setItem(LOCAL_SCANS_KEY, JSON.stringify([record, ...current].slice(0, 40)));
+  const current = getLocalScans(input.ownerUid);
+  localStorage.setItem(
+    getScansKey(input.ownerUid),
+    JSON.stringify([record, ...current].slice(0, 40)),
+  );
   return { record, syncedToCloud: false };
 }
 
-export async function deleteOctScan(id: string): Promise<void> {
-  const db = getFirestoreDb();
+export async function deleteOctScan(id: string, ownerUid?: string | null): Promise<void> {
+  if (!ownerUid) return;
+  const db = ownerUid !== 'demo-guest' ? getFirestoreDb() : null;
   if (db) {
     try {
-      await deleteDoc(doc(db, 'oct_scans', id));
+      const docRef = doc(db, 'oct_scans', id);
+      const snap = await getDoc(docRef);
+      if (snap.exists() && snap.data()?.ownerUid === ownerUid) {
+        await deleteDoc(docRef);
+      }
       return;
     } catch {
-      // Fall through to local cleanup if needed
+      // Fall through to local cleanup
     }
   }
-  const filtered = getLocalScans().filter((s) => s.id !== id);
-  localStorage.setItem(LOCAL_SCANS_KEY, JSON.stringify(filtered));
+  const filtered = getLocalScans(ownerUid).filter((s) => s.id !== id);
+  localStorage.setItem(getScansKey(ownerUid), JSON.stringify(filtered));
 }
 
-export function subscribeToCloudChanges(onChange: () => void): () => void {
+export function subscribeToCloudChanges(
+  ownerUid: string | null | undefined,
+  onChange: () => void,
+): () => void {
+  if (!ownerUid || ownerUid === 'demo-guest') return () => {};
   const db = getFirestoreDb();
   if (!db) return () => {};
 
   const unsubScans = onSnapshot(
-    query(collection(db, 'oct_scans'), orderBy('createdAt', 'desc'), limit(60)),
+    query(collection(db, 'oct_scans'), where('ownerUid', '==', ownerUid), limit(60)),
     () => onChange(),
   );
   const unsubPatients = onSnapshot(
-    query(collection(db, 'patients'), orderBy('createdAt', 'desc')),
+    query(collection(db, 'patients'), where('ownerUid', '==', ownerUid)),
     () => onChange(),
   );
 

@@ -6,7 +6,7 @@ interface PatientsViewProps {
   platform: PlatformType;
   patients: PatientRecord[];
   onCreatePatient: (
-    patient: Omit<PatientRecord, 'id' | 'createdAt'>,
+    patient: Omit<PatientRecord, 'id' | 'ownerUid' | 'createdAt'>,
   ) => Promise<{ record: PatientRecord; syncedToCloud: boolean }>;
   onSelectForScan: (patientId: string) => void;
 }

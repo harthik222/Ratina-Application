@@ -55,6 +55,7 @@ export interface SegmentationMetrics {
 
 export interface PatientRecord {
   id: string;
+  ownerUid: string;
   patientCode: string;
   fullName: string;
   age: number;
@@ -68,6 +69,7 @@ export interface PatientRecord {
 
 export interface OctScanRecord {
   id: string;
+  ownerUid: string;
   patientId: string | null;
   patientLabel: string;
   eyeSide: 'OD' | 'OS';

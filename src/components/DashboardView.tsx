@@ -45,12 +45,12 @@ export function DashboardView({
   const meanDice =
     scans.length > 0
       ? (scans.reduce((acc, s) => acc + s.metrics.dice, 0) / scans.length) * 100
-      : 95.38;
+      : 0;
 
   const meanReaction =
     scans.length > 0
       ? scans.reduce((acc, s) => acc + s.reactionTimeMs, 0) / scans.length
-      : 31.81;
+      : 0;
 
   // Compute clinical condition distribution across scans & patients
   const conditionBuckets = [

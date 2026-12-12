@@ -14,29 +14,29 @@ export function BenchmarksView({ scans }: BenchmarksViewProps) {
 
   const webDataMs = avg(
     webScans.map((s) => s.dataConsumptionMs),
-    28.0,
+    0,
   );
   const androidDataMs = avg(
     androidScans.map((s) => s.dataConsumptionMs),
-    30.15,
+    0,
   );
 
   const webReactionMs = avg(
     webScans.map((s) => s.reactionTimeMs),
-    31.21,
+    0,
   );
   const androidReactionMs = avg(
     androidScans.map((s) => s.reactionTimeMs),
-    32.41,
+    0,
   );
 
   const webDice = avg(
     webScans.map((s) => s.metrics.dice),
-    0.958,
+    0,
   );
   const androidDice = avg(
     androidScans.map((s) => s.metrics.dice),
-    0.949,
+    0,
   );
 
   const maxMs = Math.max(webDataMs, androidDataMs, webReactionMs, androidReactionMs, 40);

@@ -36,7 +36,7 @@ interface SegmentationStudioProps {
   patients: PatientRecord[];
   preselectedPatientId?: string | null;
   onSaveScan: (
-    scan: Omit<OctScanRecord, 'id' | 'createdAt'>,
+    scan: Omit<OctScanRecord, 'id' | 'ownerUid' | 'createdAt'>,
   ) => Promise<{ syncedToCloud: boolean }>;
   onOpenReport: (draft: ReportScanInput) => void;
 }
@@ -126,7 +126,7 @@ export function SegmentationStudio({
   const buildReportInput = (
     result: PipelineOutput,
     imageSrc: string,
-  ): Omit<OctScanRecord, 'id' | 'createdAt'> => {
+  ): Omit<OctScanRecord, 'id' | 'ownerUid' | 'createdAt'> => {
     const patient = patients.find((p) => p.id === selectedPatientId);
     const patientLabel = patient
       ? `${patient.fullName} (${patient.patientCode})`

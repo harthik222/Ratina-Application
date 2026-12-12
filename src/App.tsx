@@ -109,25 +109,30 @@ export default function App() {
   const refreshData = useCallback(async () => {
     setLoading(true);
     try {
-      const res = await fetchSharedData();
+      const res = await fetchSharedData(user?.uid ?? null);
       setPatients(res.patients);
       setScans(res.scans);
       setDbStatus(res.status);
     } finally {
       setLoading(false);
     }
-  }, []);
+  }, [user?.uid]);
 
   useEffect(() => {
+    setPatients([]);
+    setScans([]);
+    setActiveReport(null);
+    setSelectedPatientForScan(null);
     void refreshData();
-    const unsubscribe = subscribeToCloudChanges(() => {
+    const unsubscribe = subscribeToCloudChanges(user?.uid ?? null, () => {
       void refreshData();
     });
     return unsubscribe;
-  }, [refreshData]);
+  }, [refreshData, user?.uid]);
 
-  const handleSaveScan = async (scan: Omit<OctScanRecord, 'id' | 'createdAt'>) => {
-    const res = await saveOctScan(scan);
+  const handleSaveScan = async (scan: Omit<OctScanRecord, 'id' | 'ownerUid' | 'createdAt'>) => {
+    const ownerUid = user?.uid ?? 'demo-guest';
+    const res = await saveOctScan({ ...scan, ownerUid });
     setActiveReport(res.record);
     await refreshData();
     return { syncedToCloud: res.syncedToCloud };
@@ -138,14 +143,17 @@ export default function App() {
     setActiveTab('reports');
   };
 
-  const handleCreatePatient = async (patient: Omit<PatientRecord, 'id' | 'createdAt'>) => {
-    const res = await createPatient(patient);
+  const handleCreatePatient = async (
+    patient: Omit<PatientRecord, 'id' | 'ownerUid' | 'createdAt'>,
+  ) => {
+    const ownerUid = user?.uid ?? 'demo-guest';
+    const res = await createPatient({ ...patient, ownerUid });
     await refreshData();
     return res;
   };
 
   const handleDeleteScan = async (id: string) => {
-    await deleteOctScan(id);
+    await deleteOctScan(id, user?.uid ?? null);
     await refreshData();
   };
 
@@ -155,6 +163,10 @@ export default function App() {
   };
 
   const handleAuthenticated = (profile: UserProfile, warning?: string) => {
+    setPatients([]);
+    setScans([]);
+    setActiveReport(null);
+    setSelectedPatientForScan(null);
     setUser(profile);
     setAuthNotice(warning ?? null);
     setScreen('workspace');
@@ -162,6 +174,10 @@ export default function App() {
   };
 
   const handleEnterDemo = () => {
+    setPatients([]);
+    setScans([]);
+    setActiveReport(null);
+    setSelectedPatientForScan(null);
     const demo = createDemoProfile(platform);
     setUser(demo);
     setAuthNotice(null);
@@ -172,6 +188,10 @@ export default function App() {
   const handleSignOut = async () => {
     await signOutUser();
     setUser(null);
+    setPatients([]);
+    setScans([]);
+    setActiveReport(null);
+    setSelectedPatientForScan(null);
     setAuthNotice(null);
     setScreen('landing');
   };
@@ -405,6 +425,7 @@ export default function App() {
           )}
           {activeTab === 'studio' && (
             <SegmentationStudio
+              key={user?.uid ?? 'anon'}
               platform={platform}
               patients={patients}
               preselectedPatientId={selectedPatientForScan}

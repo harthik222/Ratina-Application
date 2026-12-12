@@ -14,8 +14,9 @@ import {
 import { RETINAL_LAYERS } from '../engine/octLayers';
 import type { OctScanRecord, UserProfile } from '../types/oct';
 
-export type ReportScanInput = Omit<OctScanRecord, 'id' | 'createdAt'> & {
+export type ReportScanInput = Omit<OctScanRecord, 'id' | 'ownerUid' | 'createdAt'> & {
   id?: string;
+  ownerUid?: string;
   createdAt?: string;
 };
 
@@ -25,7 +26,7 @@ interface ReportsViewProps {
   user: UserProfile | null;
   onSelectScan: (scan: OctScanRecord) => void;
   onSaveDraftReport?: (
-    draft: Omit<OctScanRecord, 'id' | 'createdAt'>,
+    draft: Omit<OctScanRecord, 'id' | 'ownerUid' | 'createdAt'>,
   ) => Promise<{ syncedToCloud: boolean }>;
   onBackToStudio: () => void;
 }

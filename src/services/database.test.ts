@@ -29,9 +29,20 @@ function installMemoryLocalStorage() {
   });
 }
 
-describe('Shared Database Local Cache Fallback & Config', () => {
+describe('Shared Database Per-User Isolation & Config', () => {
   beforeEach(() => {
     installMemoryLocalStorage();
+    saveCloudConfig({
+      firebaseApiKey: '',
+      firebaseAuthDomain: '',
+      firebaseProjectId: '',
+      firebaseStorageBucket: '',
+      firebaseMessagingSenderId: '',
+      firebaseAppId: '',
+      firebaseMeasurementId: '',
+      pythonUnetUrl: 'http://localhost:8000',
+      engineMode: 'builtin-unet',
+    });
   });
 
   it('persists and reloads Firebase & U-Net configuration', () => {
@@ -53,38 +64,31 @@ describe('Shared Database Local Cache Fallback & Config', () => {
     expect(loaded.engineMode).toBe('builtin-unet');
   });
 
-  it('creates patients and saves/deletes OCT scans in local cache when cloud keys are unset', async () => {
-    saveCloudConfig({
-      firebaseApiKey: '',
-      firebaseAuthDomain: '',
-      firebaseProjectId: '',
-      firebaseStorageBucket: '',
-      firebaseMessagingSenderId: '',
-      firebaseAppId: '',
-      firebaseMeasurementId: '',
-      pythonUnetUrl: 'http://localhost:8000',
-      engineMode: 'builtin-unet',
-    });
+  it('gives every new user a completely fresh workspace and isolates data between users', async () => {
+    // 1. New User A starts completely fresh with 0 patients and 0 scans
+    const userAFresh = await fetchSharedData('user-a');
+    expect(userAFresh.status.mode).toBe('local-offline-cache');
+    expect(userAFresh.patients.length).toBe(0);
+    expect(userAFresh.scans.length).toBe(0);
 
-    const initial = await fetchSharedData();
-    expect(initial.status.mode).toBe('local-offline-cache');
-
-    const { record: patient, syncedToCloud } = await createPatient({
+    // 2. User A creates a patient and an OCT scan
+    const { record: patientA, syncedToCloud } = await createPatient({
+      ownerUid: 'user-a',
       patientCode: 'SIM-TEST-900',
-      fullName: 'Test Patient',
+      fullName: 'User A Patient',
       age: 48,
       sex: 'Male',
       clinicalCondition: 'Glaucoma',
       eyeSide: 'OD',
-      notes: 'Unit test patient',
+      notes: 'User A private patient',
       createdPlatform: 'web',
     });
     expect(syncedToCloud).toBe(false);
-    expect(patient.patientCode).toBe('SIM-TEST-900');
 
-    const { record: scan } = await saveOctScan({
-      patientId: patient.id,
-      patientLabel: `${patient.fullName} (${patient.patientCode})`,
+    const { record: scanA } = await saveOctScan({
+      ownerUid: 'user-a',
+      patientId: patientA.id,
+      patientLabel: `${patientA.fullName} (${patientA.patientCode})`,
       eyeSide: 'OD',
       diagnosisTag: 'Suspected Glaucomatous RNFL Thinning',
       platform: 'android',
@@ -113,15 +117,26 @@ describe('Shared Database Local Cache Fallback & Config', () => {
       reactionTimeMs: 31.4,
       imageWidth: 384,
       imageHeight: 224,
-      clinicianNotes: 'Unit test scan',
+      clinicianNotes: 'User A scan',
     });
 
-    const afterSave = await fetchSharedData();
-    expect(afterSave.patients.some((p) => p.id === patient.id)).toBe(true);
-    expect(afterSave.scans.some((s) => s.id === scan.id)).toBe(true);
+    // 3. New User B logs in: must start fresh with 0 patients & 0 scans (never see User A's data!)
+    const userBFresh = await fetchSharedData('user-b');
+    expect(userBFresh.patients.length).toBe(0);
+    expect(userBFresh.scans.length).toBe(0);
 
-    await deleteOctScan(scan.id);
-    const afterDelete = await fetchSharedData();
-    expect(afterDelete.scans.some((s) => s.id === scan.id)).toBe(false);
+    // 4. User B cannot delete User A's scan
+    await deleteOctScan(scanA.id, 'user-b');
+
+    // 5. Logging back in as User A restores ONLY User A's patient and scan
+    const userAReloaded = await fetchSharedData('user-a');
+    expect(userAReloaded.patients.length).toBe(1);
+    expect(userAReloaded.scans.length).toBe(1);
+    expect(userAReloaded.scans[0].id).toBe(scanA.id);
+
+    // 6. Demo guest keeps its own isolated seeded workspace
+    const demoData = await fetchSharedData('demo-guest');
+    expect(demoData.patients.length).toBeGreaterThan(0);
+    expect(demoData.scans.length).toBeGreaterThan(0);
   });
 });
